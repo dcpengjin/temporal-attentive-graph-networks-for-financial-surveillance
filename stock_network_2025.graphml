@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">0.13693228153538303</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">0.037467277124590165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">6.0076872262129</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">1.5924066863822184</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">0.008593450712281856</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">4.636982617062749</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">1.0033187204474827</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">5.582909943126878</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">0.5368374820316842</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">0.05999989676380762</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">0.5327908535173793</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">1.0900533134685617</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">0.05097047354408245</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">0.09893214026664383</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">1.0655399537517378</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">1.0661423858456334</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">1.0351878065725226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">0.02002876175267508</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">1.1294530522984891</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">0.02677498061650841</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">0.13592116279944738</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">4.127535827111824</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">0.5530616883465388</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">0.5435472395572366</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">0.5586529459408499</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">1.12425180442834</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">4.227448539745048</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">1.0379822704126163</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">1.0448696580062937</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">1.0192035342481356</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">1.0488564091938843</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">1.2239005082554912</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">0.6442854977099922</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">0.22149847436616438</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">0.05136926404320317</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">1.0341593220831724</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">0.7083281975133269</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">0.14085265660088575</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">0.5529060393097686</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">0.5599032822045225</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">1.0102588846155645</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">0.03079448206624389</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">4.1323638218540895</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.5645978877710637</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.5697257649040057</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">3.5585102453879385</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">1.0619736310566206</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">7.5416829768556815</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">1.098481942569554</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">1.5953467511357964</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">2.5427520994256207</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">1.1132982335514165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">0.021519917450272187</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">0.028559801418669782</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">4.594399564750088</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">2.04553993632299</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">5.633361979183928</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">0.02739372829838801</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.04008704278665394</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">0.5480119957625851</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.058003083576672915</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">0.03928037712416518</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">0.5016311095516552</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">1.0261510823826685</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">2.037993581867411</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">0.12665345821288643</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">2.5756853367411376</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">0.08454048580622764</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">7.095885160784537</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">0.5703564214430334</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">0.030844114151937944</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">1.0382266384063197</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">0.584806472775658</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">1.6296402256471474</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.1465455657598019</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">0.6903589331060621</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">3.128619292478059</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">5.631730065320416</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">1.097371411041571</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">1.0179697410351907</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">1.0579979829221386</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">1.0301731217737458</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">0.029395772060325932</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">0.5562726397126191</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">0.12530677041624397</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">0.5776962008229312</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">0.5403731700149582</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">1.5724382402682051</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">2.1483813088256114</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">1.088861826279184</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">1.0330047072813544</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">1.1212272018648886</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">0.038272037537994595</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">1.0970233511731398</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">1.636950197408779</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">0.10012536200193675</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.5694120570414992</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">6.079705445912371</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">1.033452885654894</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">0.018654242160718593</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">1.0682738770104818</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">1.567034314019144</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">0.0022864851523634465</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">3.6840081770844977</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">0.517888138962947</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">0.06017790267200573</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">0.5111921158153546</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">0.07071797189415605</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.5183568139446322</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.017585914769855403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.5546967471069718</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">0.15217744245165668</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">7.015817490054074</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.03327600783966551</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">6.555100181100773</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">0.009317935258795894</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">1.0256214480680814</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">0.5389421948611652</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">0.15415287472964204</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">0.0030734989512012307</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">0.04150531508381092</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">0.011553367779041283</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">0.6117007927919283</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">5.041312291735077</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">0.7112083052215808</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">1.1029971614395542</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">0.11159530207590507</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">0.5323655952052981</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">0.5379908455040187</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">4.596840872865302</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">1.0456386050664006</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">1.136856618792284</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">5.730637286958913</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">0.09519321652572431</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">0.019800942896262594</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.5622359197979248</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">1.0039583088782653</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">1.024266296561363</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.5055163546425633</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">6.04463381464022</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">1.0674616764313043</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">0.5202212417222493</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">0.18527064673876312</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">1.0153891958009924</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">1.1420198284066403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">6.726839991417512</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">0.0458588852761993</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">6.075392252535831</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">5.07791804580217</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">3.040449136954283</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">0.5978712402475452</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">1.0179999010284078</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.0007131302681265879</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.5094535793961674</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">1.0938422542002513</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">1.1316715156094477</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">0.03585068395990607</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">1.1790893529249915</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">4.183439969042368</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">0.6333101529564336</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">5.635411076613852</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">1.1245632433099304</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.2440523541800933</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">1.0260221150933473</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">0.5530074662335115</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">1.0214286806801876</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">0.086219002619316</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">0.5329231598669968</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">4.017762126389043</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">5.633167717371258</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">0.011173837740877837</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">2.0182756617450743</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">0.15493111356855838</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">1.0713758440612076</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.6506808921774013</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">1.0104361130543842</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.5560806485807979</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">0.07381589960652986</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">3.5637808822728023</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">0.5790130950385358</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">2.070393405593098</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">1.0801886257904834</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">0.07654355292608278</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">1.1021254732560315</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.5902197840046218</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">1.0742434181511866</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">0.09223717945868717</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">0.6188396491222453</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">0.5765340371068003</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">0.19226761780822466</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">1.6425406253231893</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">0.5010668799448075</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">0.6292678148242883</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">0.03221900400712196</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">1.540709012824274</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">1.0018274498590949</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">1.056365453846078</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">0.5604744940171916</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.5281479086908553</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">0.6787035524044632</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">0.16912084026615917</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.015447208640777513</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">0.09362374903447006</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">0.5576513468607799</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">0.09473071135091136</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">0.11281009887925757</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">1.0432008238395492</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">1.0717837081770007</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">0.5406287148207847</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">0.6171824138241171</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">1.066895075875278</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">0.5252078934545708</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">0.5043346622434204</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">2.6028518802034153</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">3.626160640294233</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">0.5121726093233805</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">0.554337763146773</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">0.055662155545355814</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">3.5063105197640443</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">2.116260262643099</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">7.135137472821449</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">0.5531595749339623</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">5.610414547330116</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.10647050564254139</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">1.054945986248161</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.5320506254566978</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">0.05526310684171412</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">0.5361224168255471</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">1.1542714055253616</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.08078822041341954</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">0.6166201525880204</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">1.0410500834589147</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">1.0232663241926556</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">5.537353573611203</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.03444753737765532</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">6.100885609124358</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">1.0820531111150413</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">4.529946628392811</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">1.0577718318890943</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">5.079044607538351</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">6.075777659333245</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">0.5644070585238514</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">0.622333624807913</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.018182359678410646</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">1.089004364816579</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">4.508525470080446</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">1.0596744748397564</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">0.033252292737820155</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">0.14502334590380506</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">0.04096269008183597</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">6.041801844008622</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">0.06758033403217022</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">0.04532205326999672</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">0.592070637236585</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">1.1630962392566446</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">5.140003147679335</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">1.0019684393115738</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">0.1445703508184539</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">5.595635291523566</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">0.556870410619085</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.5753489566149638</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">1.1662328047841188</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.5966827663217088</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">0.09677571791167405</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.10555484347804063</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">0.08992394651801514</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">1.059852518680871</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">1.1956084200531476</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">0.6283180192081801</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">0.0013615970063085641</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.5299936119961371</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">0.007354683445398663</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">1.0764658470976451</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">0.22418958310515433</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">1.0559242503183144</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">1.317576083055992</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.5110617192137407</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.2051892696909352</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">1.037060680666358</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">5.5091010737646275</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">0.6092100411252286</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">0.05418380686671543</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.5036627321726176</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">1.0188502197074911</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.11903245257731877</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">0.6341181945759906</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">0.07608755262926886</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">1.0591265519196527</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">0.022120562776195497</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">0.25407764320411014</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">0.11892613249715671</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">1.618546534567831</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">0.6276778059906931</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">0.038413875438903226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">1.0637795839670394</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">0.5732111648679769</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">0.07133641573285679</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">1.0265038444427395</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">1.1098861140962912</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">0.5516885386511827</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">1.1917977560831208</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">0.01284984992149121</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">0.03205351152952084</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">5.6070375174938825</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">1.068632924468794</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">1.1980743643624263</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">0.11371779937645482</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.5111927601143185</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">0.5264209382806027</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">1.0364760310130359</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">1.046124097845866</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">0.5063780422574325</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">0.039644243645562814</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">0.7199526342099427</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">1.0092737275827133</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">1.038919799612261</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">1.1463399772869618</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">1.0918558973341057</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">1.0440702629113177</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">0.04620397110323356</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">0.5051361633154294</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">0.5806293098667091</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">7.6280287947017476</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">1.0166401344487912</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">0.704182520089301</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">0.14376334426391696</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">0.005750117242124248</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">0.5868505031708389</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">0.009898511785225047</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">1.0521192359906482</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">0.09857556389812405</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">1.0314279146903982</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">0.07213449874018368</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">1.0988277293835464</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">0.6348736968887135</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">1.170136019464573</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.14396782345872455</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">4.007797449847825</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">1.12778120699554</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">1.0917210816235945</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">7.221101861718641</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">1.0049400509827997</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">0.08145499916403554</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">0.0005657092871117883</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">1.0442449266131106</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">1.0998848241006756</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">0.1228316183989164</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">1.1148347634264537</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">0.025317239437083746</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.6087098927870074</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">0.5390197762329282</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">1.0247729201690403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">1.04895585481005</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">4.0611385049790805</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">0.03858212653159205</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">1.0072714774239298</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.03468785814756157</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">1.138540641782491</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">0.09528010584377766</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">1.0886463666341928</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">0.5175565717917877</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">0.5454374624089626</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">1.0246251915230993</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">1.0963508852053523</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">0.04375720497502429</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">0.1908959844509178</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">1.1546651210955376</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">0.6241830416310976</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">0.6980955572007053</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">1.15908083708255</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">1.0489100242516631</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">1.123771853666469</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">0.2847779013069028</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">0.5630015215329307</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">1.0340380365960973</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">1.075996464309014</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">0.5433478844862683</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">6.009722852805691</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">1.0969369957729054</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">1.0555655592236761</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">4.529994892914106</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">1.0597041249000583</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">0.6389523627880724</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">0.5985653012965699</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">6.554006310454322</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">0.5782098991720638</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">1.0172367036949785</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">1.1691602490974677</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">2.0466961541607556</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">0.5492063834659071</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">1.087009121804751</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">1.0186195577665582</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">1.0933893665379202</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">1.0214690318346913</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.13088752349150937</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">0.6350964896604914</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">1.0828775259108276</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">1.0614196880430502</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">0.5922567999599192</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">0.09983391204802536</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">2.5455512260496884</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">0.0811414325553089</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.5772837565579287</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">0.5300300786292111</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">0.7963976481333455</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">1.1001177829093145</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5528984803153353</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">0.028488520735237683</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">0.521397875181526</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">0.13130497814427322</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">0.02951310324387057</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">0.0330337059855889</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">0.5638464471850783</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.14745460345084954</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">3.546066976030768</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">1.0555947238091328</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">1.6072923654790419</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">0.5033306317786825</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">0.01356446918760957</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">7.008856573432559</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">1.0485887242010403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">0.02187060099061078</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">0.11236257076947703</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">1.090160915337941</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">1.03431631175632</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.010587614120994569</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">1.1406503685319351</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">1.0231927857483134</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">1.216101830855493</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">0.5031453284779144</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">0.14865125424157055</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">1.01768560822047</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">0.604946363963915</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">0.5357060438322352</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">0.041190457005603316</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">1.0008973140354347</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">0.08248937533799029</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">1.0549627639282972</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">1.1496413202567983</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">2.06070370227733</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">0.006643417713595478</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">1.1386948052446604</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">0.562160039231488</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">0.019605857415400222</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">1.0176306546507816</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">1.1912811820596443</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">0.6531715688337661</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">0.5355444667933906</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">7.099562278538168</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">1.1091332311803195</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">5.0904416542927295</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">0.0066799258471275345</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">0.015601440868429614</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">1.0558631186248253</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">0.04941810832684794</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">0.01945526740193635</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.537680212006036</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">0.07340255273431816</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">0.561624278026829</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">1.0510335779105533</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">1.0882669473828719</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">0.02902793410855735</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">0.5300401322482701</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">0.0832412751430315</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">0.02336644275238716</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">0.6631558193063712</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">0.5304184037124782</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">0.5180102485708865</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">0.5390731335189773</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">0.5756528537368943</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">0.5836051282533062</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">5.011100041188396</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">1.1453616189623397</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">0.007561980271234348</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">1.0938425233338716</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">1.0242886034716385</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">1.0112471135064434</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">2.087902238244994</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.549803241274804</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">5.656668691773233</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">3.2077156580935715</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.6676922425276931</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">0.07081606453915143</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">0.05563482227335606</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">4.703552049060267</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">0.06466658727378212</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">0.13108490819726845</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">0.10582227979573547</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">0.03341008425477022</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">1.5589236463293916</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.5722627399549172</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">0.11715940546982292</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">0.07191537989431193</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">4.551142940041994</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.6448311510427327</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">0.5304688944090022</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">1.1148549812482629</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">0.6838015339766916</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">0.6555387701027422</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">1.125472176942218</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.0693580011591146</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">1.0358193355309318</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">0.55513512442228</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">0.613558031073291</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">7.018736803220289</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">0.18107073835222515</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">1.1530821818413737</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">0.5278624901767802</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">1.1600673540676543</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">0.048644008739640254</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">0.08119997112905566</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">0.6405973152064385</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">1.0450793579893445</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">1.0505842678810489</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">0.12450402671007656</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">0.0594346921725627</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">1.089837879204356</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">0.5156960985328324</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">0.5077023328836535</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">0.3188314413130709</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">3.031299322334327</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">0.5470125908547357</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">2.1753611108966417</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">1.0951212250494926</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">1.0121137641263045</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">0.0864272811255793</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">4.014733441296738</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">0.5374614260779387</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.6500311938456982</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">6.114357130878493</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">1.0023780737138914</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">0.17553671001266866</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">1.0564336983699896</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">1.112776088636594</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">1.1615992072494923</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">1.14169461812602</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">0.006928108567048586</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">0.01717457326687928</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">1.1169316696914602</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.5536817804154798</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">0.588826313639352</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.0187524085492214</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">1.1452242627462959</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">6.164288977882793</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">1.0025027919477942</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.581003265462334</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">0.11048224266918225</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">0.5283369271908651</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">1.1181585513592625</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">1.0895753200213474</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">0.12909828511938762</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">0.012979573028947294</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">0.16857434635034566</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">7.000585258778894</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">0.5134310670484725</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">6.661695986913717</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">1.0207779656212737</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">0.5390677200406329</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">0.22158013180520117</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">4.070062452125935</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">7.202365726875166</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">1.0120023381995378</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">7.541187671294692</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">1.1086993841396788</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">0.16453340668624425</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">1.0283874339485255</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">0.017217966814777164</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">0.02979647278128687</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">6.0923836098089295</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">0.5025291525126431</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">0.028058822503733604</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">1.1485272459718308</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.1438480152503056</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">1.0395587637384913</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">0.5491824790115796</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">0.03371762609179419</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">1.029458433039908</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.040418744877918036</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">0.6361425033504173</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.5489750267546745</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">0.04354014313849802</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.5491547802799414</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">1.0066701794354298</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.06474557459299415</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.5749121771346584</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">0.5064797300376691</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">0.5418970972606757</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">1.032138626582535</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">2.53820032322594</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">5.588840409416519</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">1.083742067429327</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">1.1790417184489412</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">1.1601431328005778</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">0.08396461097073357</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">0.09937284236038436</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">2.0448179955483576</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">2.6302365769964693</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">0.5177596100069173</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">3.5682700075596396</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">0.5956531743011709</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">0.07787234650875438</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">0.13193792726456463</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">0.12201373814190684</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">1.0864564317784395</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">0.5148548541779195</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">0.6818709332708385</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.09401183400947304</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">1.012569617216508</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">0.0883613638002758</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">0.6214125367181632</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">0.06347342882133676</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.5238644258203762</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">0.556411946968911</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.6093703737885658</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">1.1673201784116891</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.11576373041828796</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.08215620688437032</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">0.11617994034943041</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">1.139441525449092</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.05716455995157703</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">7.593784159715977</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">0.6845522030897948</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">1.1984119737320595</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">1.0244986877380344</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">1.0658718506195326</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">0.0805558978351538</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">1.0252007533886165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">0.14904927765006598</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">0.5909090521526529</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">0.5151419819916857</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">5.030874463811595</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">1.0428914075503053</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">1.0389356667469658</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">1.0487166952526175</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">1.0209061667514534</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.6220524543911863</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">0.5619854746369475</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">0.5884824891508578</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.5294746537124811</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">0.03772681149294351</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">5.049459540982187</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">0.5540765666747379</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">0.5465983226562403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">1.1083260915669793</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">1.0013061730792325</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">0.07885657032001746</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">0.5109503410228259</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">0.07588453464639962</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">3.686875118538129</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">1.158377492873123</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">1.1875503199264674</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">0.5292094563591809</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">1.0022777321464855</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">0.00985995629292428</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">0.6029678721545448</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">0.05715967882092853</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">0.16027701278389458</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">1.0653725540746064</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">0.1612595307331662</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">0.5127814417646774</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">1.105874956304189</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">0.08501484094613014</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">1.2479430863996988</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">0.01875708881280059</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">1.133518410524986</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">0.5702313832592916</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">0.6987706525717615</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">0.519819782591812</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.5546634640771932</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">2.5192120345425106</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">1.1918168509133542</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">0.600958268862982</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.5144734993564911</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">1.0047405506128826</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">0.020869929598204575</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">0.1132431831852085</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">2.548726603914098</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">1.0278382066633884</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">1.2226868656894547</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">1.0506541180986662</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">0.6121156787950086</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">1.5582150494530618</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">0.08870154065052907</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.5389360801929644</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">3.6135420972946832</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">0.03872616507295616</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.09587873988517664</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.08066513912805684</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.2003215211733239</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">0.5316321286724648</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.06293435443440704</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">0.03462646870090401</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">0.5078493086638319</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">0.517732189657963</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">0.13974012397295854</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">1.0939939474968197</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">0.19290626676625547</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.0588239124021865</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">1.0339135477090127</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">0.5940826877230907</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.05936803073709167</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">1.084843795884141</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">4.068460018799434</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.01030076537962709</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">0.7293133222296433</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">0.028109728335310665</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.626244154675524</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">0.10403214706507703</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">0.5796078464588074</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">0.5361437249772091</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">0.002416162173134398</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">1.5493914405259293</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">1.0860335006720996</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">3.537616172091578</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">5.597543466336617</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">0.5339279996772871</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.5160938962104221</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">0.2191287282371226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">1.0883510891029566</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">7.647582230480836</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">0.5658956502578437</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.5186979253894064</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.5715906784751594</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.6868254774535716</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">0.030106145635970156</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.667387682245534</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.037278055743441174</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">1.0381678423196459</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">0.5469465043285504</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">0.6402392738933245</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">1.167522072278562</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">7.013314735208853</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">1.0205129615639361</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">0.13132813129647683</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">0.5293367040797003</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">1.0392723219299977</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">6.512286673990084</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">0.08506132410049821</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">1.0732636956438395</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">0.043912151053502976</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">0.054933124263456305</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">0.10797430876045624</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">1.0634497563909104</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">1.1346286465085305</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">0.5978813246213689</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">6.0935198852172165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">0.5100479987371149</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">0.17716532757732195</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">1.0440425005757676</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">1.0113657755923477</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">1.1344433434425183</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.5686773759674141</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">0.5562588302660448</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">1.0078270238429663</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">0.12796742285878007</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">0.1573892258292033</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">0.06258343804384117</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">0.0531756025633756</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">0.1462053356397755</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">0.15423801447846777</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">3.5439496517193736</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">6.04616613874338</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">0.03579252985249986</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">5.599203848679052</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">7.546808911869049</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">4.563588292156261</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">1.085040910801479</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">5.002892312083676</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">0.038568363106830095</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">3.53936783729373</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">4.5220567440090775</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">0.031588863499243926</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">2.0641968587639834</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">1.0343233399350953</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">1.142824401701553</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">6.038194591609073</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">1.1033623236990817</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">1.0771690080900735</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">1.0271610462814937</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">0.5433870064072133</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">0.03427825868650216</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">0.6327289953462428</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">0.042353293254011805</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">7.067612553648808</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.5782216984527385</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">1.0414802704971016</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">5.032978359810309</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.04066692207276057</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.5317173474038567</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">0.09529073901153375</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">0.010884418862830652</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">4.023816405298699</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">0.500843313312344</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">0.5271963687791649</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">0.5106919811253015</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">4.034301562373348</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">5.6441215367431745</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">0.043131216861320106</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">6.569544818948833</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">2.549480134589315</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">0.5526826479123522</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">0.5896327779406563</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.6605722333378719</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">1.0291735034722587</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.5238225353808147</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">1.0859288601487533</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">4.029310558398102</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">0.07032232674187648</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">1.1273455244118744</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">1.2035333852121277</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">0.679894308581758</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">0.03887873147239028</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">0.015813832074481168</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.6042262091883179</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">2.5380618838752835</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">0.07145457031145863</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">0.5515317928761627</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">3.154948805045131</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">1.0040240882990463</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">7.016505929274154</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">1.0116999980872619</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">1.0534293133671013</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">1.5896225050169253</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">0.6299718184651808</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">4.017602073832356</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">0.2149398756739594</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">1.0852482169709272</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">1.0087683833453007</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">0.5676727086396623</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">0.6851266883497789</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">0.5823544750472026</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">7.155374220336684</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">1.1121351376222337</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">1.0110938246682226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">1.0812048641298362</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">1.0321757738637447</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">0.016720968960069492</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">1.0252286433763897</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">6.602654194813776</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">0.012243526109815132</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">0.029003458324359455</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">0.09001839184111579</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">0.07773410569556387</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">1.0715046262950412</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">0.5876820489377496</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">1.061830849520827</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">1.16943478002958</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">0.5429691869316935</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">1.023288346589721</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">3.155230732483402</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">0.547478418569622</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">2.6682132390037876</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">0.5408777773382282</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">0.556661462038882</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">1.1589496707328228</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">1.0331752160869125</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.5046703216388952</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">0.5067557510071532</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.15009538313256304</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">0.014050260060723905</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">2.532376237792113</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">0.5650920143341834</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">1.0694219507620344</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">1.067951121697048</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">1.1023019439851356</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">0.1634158769500586</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">0.5856100815682589</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.6031918308946365</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">1.1016511439309455</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">0.08744699936813423</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.5322284861262208</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">0.022317817737738128</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">0.5178016519110089</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.10272433248091026</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">4.70981171539779</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">0.5212907068209938</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">0.22760871184014164</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">1.0101595890247672</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">0.00010121620062434769</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">0.6550544907620068</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">1.0181926613966914</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">1.0652013928234714</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">4.671264112195962</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">0.5742655097570211</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">1.0381929628756614</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">1.0281781072622445</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">1.1959549357667174</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">0.048421078760278506</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">0.06659566624441011</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.5691735129798355</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">1.0743357207327917</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">0.02165950498999707</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">0.5846215165209181</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">0.6016122119977251</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">1.0220298290041285</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">0.037112221055358455</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">0.06131817322530371</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">4.061322573861165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">1.0674758021635682</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.5338335065522284</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">0.676517146589698</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">0.5135416180054618</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">1.1059658515738613</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">7.507718570847111</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">0.6506499928531093</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">1.1357036078513874</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">1.0204642617825856</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">1.0653087333972648</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">1.6014772686694232</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">2.079493489224698</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.5081410734991497</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">0.5200943205431888</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.0705989206994165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">0.03320550065170615</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">0.0736329235974039</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">1.0780217657015485</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">0.5348295216761552</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.5320043896208666</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">0.1281566101776068</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">0.01658512453238856</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">0.01716615738724739</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.04999613179753503</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">0.07787174216474921</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">1.0927681354984604</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">1.0538499802672716</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">0.18547490683847875</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">6.137327141768951</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">0.5136848990630647</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">2.513708018233081</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">1.0039288305145675</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">1.0315476289151153</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">0.019020880159585304</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">0.5369491692983549</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">1.0087839987875202</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.521785446157666</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">0.047518988688242864</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">1.5306355316173954</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">0.6258037392467807</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">1.03418796368285</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">1.0336332693258499</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">1.0880144251831059</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">1.0270171494316669</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">1.1351876938509902</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">1.070349668022232</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">0.09829891193491425</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">1.0677187698625903</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">1.047887007978881</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">0.5893396663725927</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">1.1442664270832348</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">0.1533720898631453</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">1.0430282987008952</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">1.2160071490974076</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">0.07030107692208273</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">0.15694744880939654</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">0.17667147342387055</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">1.00572719156025</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.5359534383787535</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.03138549403950226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">1.119076868593345</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">0.6014945847517397</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">1.1599327840382982</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">3.175802413450759</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">0.5390686183173845</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">0.645999267496286</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">0.5250272637254306</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.047112337662883925</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">1.0743133855959182</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">0.034600066779414955</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.04676059292572192</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">1.00356008442619</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.014379350090284402</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.6411218786958528</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">6.107835284023011</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">0.5037565572953789</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">1.0772020679920804</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">0.5272882756081525</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">0.6247550854777162</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">1.5658845186687043</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">0.5212042605920705</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.5980809843311515</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">0.5799855253515226</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">0.5137214038859941</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">0.5667001061670538</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">0.15692509560935433</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">0.5752044604735663</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">1.1441337681605641</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.018161965266790148</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">1.0110795906573813</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">1.0353729404235998</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">0.5121804367119551</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">0.0689580001953101</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">5.033538547607435</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">0.03223350695726147</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">0.5856380797913661</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">7.540313424552183</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">0.22264338331514247</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">1.020726473499168</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">1.0195599323211086</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">0.0023799621930312687</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.03881336467967065</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">3.068502227011954</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">1.0800888170508758</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">0.10221490594104059</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">1.1415062194279828</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">0.6196993114676638</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">1.1272855744295334</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">1.0936949112850711</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">1.1110795418549555</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">0.6517267437303207</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">1.0055952475596739</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">1.0353671334469043</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">0.023104600087383652</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.014023617295985207</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">0.5018539189645275</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.11075396648982899</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.03461439714986141</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">0.10600278139967141</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">0.15006740271820015</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">1.009914444120029</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">1.088778535667156</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">0.11799839869751151</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">0.6201020011313366</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">0.13934924931306109</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">0.563985393955523</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">0.039089599360467985</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">1.0369499153663322</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">0.00754447176800888</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">0.06461524842970319</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">0.6253003736049506</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">1.0087452675963</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">7.0214397641713004</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.05209527572819165</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">0.12977574664138108</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">1.0623520462038505</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">0.61810355422085</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">3.0398921779271166</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">7.057252054147585</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">0.5846715210433142</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">0.04540218870784085</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">0.062202515756428454</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">0.5802109307449607</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">3.5448597925377845</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">0.620366335343721</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">0.5115282171156957</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">1.159545425461261</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">0.05795443718003707</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">0.5490378180639387</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">1.0149535906913396</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.6585269449136091</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">0.6161551411796347</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.6186477645916546</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">1.0622368909840911</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">0.5045845408742162</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.63716724882064</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">0.5006842634679289</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">5.027541519393686</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">7.005321504579313</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">0.10650290134328955</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">4.092908092997974</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">1.030712124164163</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">0.011257872578490737</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">0.5771673934471971</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.12009471050880112</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">1.0200546094571774</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">0.6324488042191037</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">1.100107389609732</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">1.025874698725902</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">3.526573348847977</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">0.10102627930813314</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">0.5142021743561158</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">0.17704026099976178</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.6278013846913912</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">1.0646586705237793</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">4.590090103091778</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">5.208863898714741</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">2.0045897575231635</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">1.5787489131089945</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">0.11131853892045539</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">5.635589066170767</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">0.5187939780295139</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">0.06213472154802259</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">0.528122650569796</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">0.05415016027741352</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">1.0097768672214902</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.541944612956404</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">0.5565237574389318</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">2.0472434917737523</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">2.064655889301845</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">1.020975748101289</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">5.591588845797976</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">3.521293188335317</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">0.03801283358017364</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">0.5472598189225799</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">0.033862442942393094</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">0.06432951868672886</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">1.1169798469553873</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.5551460974992336</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">6.023854184085225</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">4.042330380308524</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.013148008737031652</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">0.052197177302400304</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.06412805385345766</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">1.094956713659352</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.05407938820673867</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">0.1839407244811174</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.05708565520404728</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">0.6220838792764627</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">0.10371362244018215</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">0.052453106195216224</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">0.5261924746872152</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">1.0708657000232067</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">0.051999664082008935</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">0.5590104326926485</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">0.5787444677900844</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">0.6127664005121951</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">0.6861317625072553</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">5.50672355599565</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">1.0539002419742531</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.5320020475562847</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">6.713182435100079</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">0.5292475603213403</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">0.03541210594768047</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">5.051757152433543</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">6.089079381189076</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">0.22391348880149733</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">0.5035102383642205</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">1.045361543743266</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.19611393944152367</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">0.6355539885515343</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">0.5183528680536656</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">0.03192560386932627</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">0.6702438827718487</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">1.1714923173743508</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">0.5805185467778232</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">5.55150573664643</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">2.6234813873731846</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">0.5079214396729843</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">0.6593636705569779</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">1.105999364355145</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">1.1168524793378976</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">0.13171385161702975</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.040677098656086</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">4.503058022177415</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">0.5037444769357831</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.16788349180575576</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">1.0794924947684368</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">1.0907993668577614</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">0.5756021388265224</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">0.6350507951817689</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">7.529562254541608</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">0.07005864672732345</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">0.5826283662785465</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">1.0514356572206933</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">0.5453875468834299</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">1.043991931862436</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.5015626103950863</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">1.049600647479859</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">0.08108867590618038</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">1.216539409052344</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">3.0047438016045027</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">7.565546580672664</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">0.19193784246313575</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">0.6463647980783784</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.026398873977131865</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">0.07858917089033095</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.5954235878580731</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">0.012469076262661546</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">0.5474037979961981</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">0.13614112685897903</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.5722572892680079</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">0.5109352458625038</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">1.0993105318474734</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">0.03598313916903925</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.5576928251115784</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">6.541166692826295</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">0.031187534932944603</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">0.5956352557627048</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">0.5456533403399099</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">1.134600905780904</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">1.0445068166872231</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">0.6782362304746312</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">0.02943541720827522</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">0.026230108208122545</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">0.6003134045436457</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">0.007251390221395086</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">2.5361713230503633</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">3.518396230199727</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">0.0007800763746908264</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">5.0804987185943205</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">0.6209196139725871</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">0.15240673502671914</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">7.009338314987906</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">3.526345088096912</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">0.7707190255313958</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">7.061669007888729</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">0.21645616271163212</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">2.5208265423442118</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">4.591995652256049</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">1.0396370787374918</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">0.5799544130493375</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">0.04483880975188009</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">0.5309986660287984</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">0.035171609501769</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">1.055647697454813</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">1.1015209811454698</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">1.0745579238878948</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">0.5511024473909405</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">1.1101658029647261</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">0.08370664746650869</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">0.5908136536210962</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">1.1049494918404197</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">0.05075253167120695</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">1.0755120219671228</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">1.7273441365101128</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">1.0316934521733052</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">0.14325557531104993</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">0.09323899727899423</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">2.628854181314342</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">3.062865993799389</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">0.030825954488680658</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">0.03307154094971224</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">2.5856666418835195</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">1.147147457674954</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">5.635024790106599</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">3.0331136132561816</data>
+  <data key="d4">2025</data>
+  <data key="d5">Year 2025</data>
+</edge>
+</graph></graphml>

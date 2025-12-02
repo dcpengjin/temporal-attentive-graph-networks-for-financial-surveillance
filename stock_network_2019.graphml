@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">1.056981162116397</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">2.6220651516283833</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">0.5309177147910545</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">2.0479495561604653</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">0.626496286233678</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">1.064285832795015</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">0.6972694358984374</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">0.5202212382825496</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">7.129757033983343</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">0.5062689888575506</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">1.1695453502313742</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.5606031984045761</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">0.0803590775209415</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">4.534263199576891</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">0.13398087980960519</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">0.016282613403660835</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">0.6819575918541594</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">0.00852450148309089</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">5.577802437848777</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">0.060819796627769124</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">1.080356917433557</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">0.02115175841052947</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">7.540536822543805</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">0.10252037232763912</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">1.2903006524207625</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">4.069506924698586</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">3.0920478119587904</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">4.5495632478209895</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">3.022242888502823</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">0.02486954815445249</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">0.17210385780399295</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">1.115535109630242</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">1.0915898320592023</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">0.14218112002365815</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">0.02483135804902209</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">0.006415332273611699</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">0.2116532773358005</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">6.018770959452716</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">1.1297970351072357</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">0.037324378127284966</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">0.12015584541958059</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">0.5262462722292082</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">0.5828858946780607</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.5480670566066489</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.6163242402741934</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.16808197230073052</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">0.5908493883853859</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">0.5034388188456548</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">0.2412909426755686</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">0.10610972878011503</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">1.5923353665808748</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">2.0124743747938085</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">5.519733465834594</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">0.5685379192240331</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">0.11502510219461164</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">0.053882133174111856</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">1.5431656557830307</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">0.060949317189028976</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.19302573785150076</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">1.0606698438870532</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.0008733082645394309</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">0.5957939369626388</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">1.0398520804246</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">0.540825290323315</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">0.028535007159067035</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">0.054761455492916375</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">1.0473507958012627</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">5.056079733203216</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">0.5797778541215662</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">1.552878477496616</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">0.04707236603278432</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">1.0011673020475953</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">0.00491494822693019</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">0.6081148115820303</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.12941833693876453</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">6.657787897075121</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">0.5047447206846305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">4.562892708823486</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">0.014333026598159796</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">0.05075343678672479</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">0.5547562658620444</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">0.5459402852113733</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">0.5637501512929659</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">0.030061198605352935</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">0.012348744282978205</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">1.031916547739165</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">0.6091908484994252</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.5141543609040994</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.5280487227026686</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">0.02035857177248685</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">1.0236648228854692</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">1.0402334943753548</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">0.6343299168256866</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">0.6235675867906545</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">1.0624009939527685</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">1.1026759326280382</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.6218399922932721</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">0.04454994493761084</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">1.191367751261831</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">5.036482762900559</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">3.0167047610956543</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">7.182713178308469</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">7.616349348898259</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">0.09959072184060243</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">0.13142266857222562</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">0.1264508106999603</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">6.173354535479781</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">1.0971895606406195</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">1.0441644485505823</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.6797123668309579</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.04616550297386857</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">7.610051362939403</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">1.0724769848288325</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.042662423296961814</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">0.15857100052768333</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">3.0174433884883305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">0.5003144946745137</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">1.040551071171548</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">0.6292983949792053</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">0.04189827343668197</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">0.060705832599583044</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">0.04223580723483217</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">1.0147721143140733</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">1.5345915664148069</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">1.0873908789199143</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">0.046814314830254576</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">1.0207445383501175</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">0.560232474507451</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">1.1008824841384195</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">0.24891706869851862</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">6.011617840769806</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">0.5241425107059695</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">0.5317549231203811</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">1.110821832646364</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">1.0648671310797782</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.5901543180813772</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">1.0383016663818168</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">7.067461117010618</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">1.02474794502527</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">1.0391780616637878</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">0.11274227833855147</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">0.6803089485589656</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">0.209220559501864</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.5657458033993501</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">5.0488780085393605</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">4.666355286816679</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">0.024098795322398853</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">5.015889167654689</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">2.1917697472166533</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">0.09280127375517012</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">0.10534840097124686</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">0.5507632695464539</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.5755422545137318</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.5584770065652306</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">0.05442344776989949</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">0.04024130054910771</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">0.024534067990991566</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">0.11328808118228935</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">1.1205266870793409</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">0.59767115936939</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">1.0622401314542698</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">2.511633003819217</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.5147832339067709</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">2.1241351677281943</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">3.638661649058219</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">0.07013245418123228</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">4.5173299994088225</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">6.003004064304434</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">0.05908260779642605</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">3.500203725027855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">0.7087475903777156</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">0.05752742883692631</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">0.07602671225475024</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">0.5253702513133992</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.5716528281028017</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">1.1362145624983044</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.5278192009755811</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">1.0546079999494082</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">0.5588367321201957</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">0.5932128999078325</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">0.5234736561210973</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">0.5863542391052816</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">4.02553373950334</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">0.032131635959623504</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.0654538604608997</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">0.04885220751025351</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">1.0489237618268759</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">0.1955801851491981</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">0.06319150703945985</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">0.5302822792525562</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">1.571669486102559</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">7.560282063247854</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">2.5035059791391143</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">6.54953487366006</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">7.58488137148484</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">1.0993759845120135</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">4.524655723626473</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">1.181325056548991</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.12887797673639168</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">0.5512269142357327</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">1.1972267887803674</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.004769848636301897</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">0.5325934712770805</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">0.6297479995890352</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">6.615549175922311</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">1.0619511998496336</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">3.01354800795486</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">5.057764298360644</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">0.03170837056159375</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">1.1440966992833508</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">0.2306361336149484</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">2.0515486649723513</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">1.0969302246639745</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">7.530409508678774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">1.0283234348318337</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">1.0987552561529603</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">1.0268170268044652</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">1.073273975938797</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">0.6051868528234919</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">3.521784770577242</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">1.135845558225692</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">0.6058259426597952</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">0.11530413401193246</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.5371239759003305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">0.6158898461746422</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.6765402762366459</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">5.654660558858284</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">0.029113165800240853</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">1.3149554149963976</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.5690478062934435</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">0.0521107096216538</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">0.24353998572233299</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">0.14182038046646456</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">0.5268463425960185</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.5856987441194484</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">4.073826569670009</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">7.54692930793394</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">5.658206498433922</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">2.0149794375379764</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">1.1783401379450724</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">0.04628619413953996</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">0.5704954653086136</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">0.010139255453117075</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.1271729640978872</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">6.538752359267961</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">1.066736518172272</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">5.583547862437194</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">0.6337591608203672</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">0.04060577884023092</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">7.015918812876313</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.5922115450633565</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">0.5700222404006012</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">1.0086119167899184</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">2.106077001811728</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">4.520313010433182</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">0.0974901775409277</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">0.6326501961098152</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">0.100807026006653</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">0.5538448994364539</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">2.5769621156567517</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.569937109717965</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">1.071267208514472</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.06640006876858996</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">0.04968379591682963</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.5200349265617841</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">0.10986551931418034</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">0.17065793386929035</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">0.0383682797177164</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">0.6713095545338789</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">0.05349352069525192</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.06521338978684332</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">1.088023537598609</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">0.0010113733510787666</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">1.069009162161662</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">1.0622098377671823</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">0.005230927824750014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.5951404479402231</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">0.5367708721669434</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">1.0166699805360253</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">3.569603893061328</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">3.0672043050039925</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">0.07979275049634023</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.5109981828599349</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">6.615929339979376</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.7002078738901243</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">1.0839895310980172</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">3.539390518416283</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">1.0289178335284916</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">4.505305816233538</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">0.6198765241088809</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">0.6195037986691402</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">1.0223034045935229</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">0.05724221975482359</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">1.0121063811184563</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">1.0040999792219727</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">0.056803329702715566</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">0.5363193275411506</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">5.0574473898973835</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">1.060645428936268</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">0.17390541114696473</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">0.519196259205896</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">0.5265260216388133</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">0.06302057093807917</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.5592022335019674</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">0.5144598710246419</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">1.1465820369190787</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">1.0249888841586794</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.5178365685152959</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">1.1444514681934863</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">0.004738667752224841</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">0.5599974742543146</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">1.1319041391034408</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">1.0274867029409314</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">1.0399156042587487</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">5.519743466226853</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">0.6014275678332491</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">1.078385815753148</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">0.5896061473014026</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">7.628868929886352</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">0.5563921909775961</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">1.5931168399624822</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">7.566868763704212</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">0.5676676555378689</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">1.0407945076761336</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">0.6021752827114484</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">1.0359183368601819</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">0.6060872075131494</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">1.1591556563922103</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">0.06862790061248265</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">1.0607117617443216</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">1.0668635139972362</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">1.2088024761794134</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">2.523884386134322</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">1.0177435127614154</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">0.5088329503793008</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">7.514600172920828</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.5768102761729997</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">0.6123091628322693</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">0.026013536406511332</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">0.1076766450401909</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">0.5100725944724612</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">0.08421234130115007</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">0.6097595402183346</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">0.5331708237030176</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">1.036275044174135</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">0.03475386510371334</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">0.09203839429912662</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">0.0957190672241617</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">0.6208033577261347</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.006391058453795605</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">0.17113889822575679</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">1.55898229710436</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">0.027054217632358244</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">0.5550133416666675</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">0.07461929935670092</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">0.0533832172852146</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.5254919720092265</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">0.5891559704973378</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">0.5923395319036668</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">0.6742742092843369</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">0.06283567029122811</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">0.5603411737209059</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">0.7387180230457362</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">0.08227089614724903</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">0.14816083480175166</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">0.5453047814009001</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">1.1119680493611506</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">0.5101062390769032</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">0.02710887188386741</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">0.5379974159340871</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">0.5582458731669113</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">0.5376326619637198</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">1.0461946706985221</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">0.5288066571773961</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">4.112804799617827</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">0.16202315138607024</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">1.033271751507683</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">0.10769089127308117</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">1.0193498376229841</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">1.151878113955014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">0.0014523303526675453</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">4.580574710631126</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">4.070497730732619</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">1.0258307308493673</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">0.10605614072007596</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">0.11081096502872499</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">1.0993533024029638</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">1.0323661537236026</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">0.07686301703412243</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">0.06657218609909855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">1.0977359653031253</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">1.0095514475868907</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">1.1165659818154006</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">0.11194121191359231</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.5975085806998669</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">1.0988205641182702</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">1.1632588885357877</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">0.0657086687703542</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">0.5477190319986851</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">1.058597152418078</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">1.1398459400167928</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">0.5348697141907981</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.00712265047275433</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">1.0001572437602875</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">1.0817973605251363</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">1.2538148383979686</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5842216146383099</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">1.1134754226641508</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">0.5933057803277203</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">5.579582231950847</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">0.033586652031174384</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">1.0484982944171142</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">1.049959020183564</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.16056857121304774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">0.5291797680535353</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">1.0170521459889625</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">0.5696585700708527</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">1.1212437552003562</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">1.1875338784077967</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">0.09339887257762565</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">4.168573300863095</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">0.5088201569923662</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">1.1336222449811968</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">0.014053454555934547</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">5.035246319483329</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.5751233370696949</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">0.5704850989808941</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">0.521941157244697</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">1.0560990047253294</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">0.104813578241371</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">0.6974013507122161</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">0.5917664814429299</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">1.122352971190681</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">0.7633344503346804</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">1.1133199328420795</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">0.8092641414639495</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">0.5687182415615386</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">1.0053833544627662</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">6.004144902687428</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">0.5432217541630902</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">1.0973898788683747</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">1.0486671395456701</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">1.0619218582525591</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">7.198010710312774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.05731780384245304</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">3.0124847667396106</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">0.517001691772516</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">7.025578541373859</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">3.6015316996721904</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">5.5264091951798955</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">0.7766176029079652</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">7.125929863642691</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">1.0349982124375798</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">1.1168604452717352</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">1.0919967691212147</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">1.0379421534076048</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.01822319647819908</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">0.6139865692225217</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">0.2063379241280954</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">0.553139747074288</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">0.03388219505373004</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">0.01612553302160446</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">3.0955950969799515</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">4.8216377133382435</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">0.10870087200613633</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">0.14493196800062685</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">1.6023469346751833</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">1.0705417315520356</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">1.0296431958621957</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">1.149563164211791</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">1.020726628960206</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">0.05072904964842389</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">0.13201052140492983</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">0.6057995106681182</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.06210826532521053</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">0.11817245339434594</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">0.10722804247933819</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">0.011306310694560732</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.6969529465528883</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">0.6187890481285803</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">1.0051418009843915</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.5588167863025609</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">0.030581312752925943</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">0.06950783786827357</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">1.1352584323578345</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">7.072734822600892</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">0.5991453018766837</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">1.0041068001784774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">0.1356079583084536</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">0.05677090206021946</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.582942827364445</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">0.5524369698909151</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">1.1082217769075409</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">4.07758996520317</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.08673462664751098</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">0.5513297957100683</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">0.5510299101744149</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">0.09730985626860968</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">0.6374573245322885</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">0.03984118447213218</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.5873244305729385</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">0.639943462637578</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">1.0111101474712116</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">0.03806809639502697</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">2.5882403270241463</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">1.1140642777723722</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">0.6392436774194072</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">1.0004835141863169</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">1.0076693243953394</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">0.13841405109559793</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">1.0519660564481808</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">0.01844973861547795</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">0.0750656653759708</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">1.133700294892252</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">0.007214622571829689</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">0.5207274096503886</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">1.0391442107694162</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">0.010892986811755937</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">0.5278111417021809</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">0.06289581403878068</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">1.2225483689367758</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">0.6396391193459805</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">5.5225375688617335</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">2.035334059592348</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">5.035094265089613</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">0.637736901347959</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">6.5671989247425735</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">0.07283072598121601</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.5146688256001334</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">1.1878975304110593</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">0.05836927381925986</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">5.682105590750126</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">1.1716503306625494</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">6.069505588743152</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">0.5096149967331126</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">0.5596170431704114</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">0.7572508307720296</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">6.611504316768868</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">0.018113620405642877</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.5099984514173223</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">0.03190666524425862</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.069948796714084</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">0.5715486526807954</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">0.07405420016918722</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">1.1808983957230301</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.6994929660047784</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">0.04794881603445347</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">1.0609866091932865</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">0.0965664836622313</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">0.5338744626108922</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">0.055149583483069774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">0.06628938792738504</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">1.0593914809328928</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">1.0470005153512587</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">1.0047040118831596</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">0.12480815174966628</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">0.07619254293731587</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">1.0537711357112258</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">6.5289788505613355</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">1.1212765256496948</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">2.0635022934892358</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">4.000129303349385</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">0.6067340834263617</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">1.0985082837758235</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">0.5907473229179734</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">0.11894018607117379</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">0.5690599113441384</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">0.6119758153490996</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">0.5472874248475832</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">0.08259543061179707</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">0.5379422638421691</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">0.5089464846471368</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.08778416413414375</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">0.5965005684849803</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">6.128998248094266</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">4.019418939347669</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">4.077981458395404</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.6496917183014994</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">0.5410410315043058</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">7.64471904245976</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">0.6387435714812353</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.5579745337023251</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">1.026781945668093</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.1710563287312509</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.07446906614195266</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">0.08693116942218747</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">5.504633179486542</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">0.029405525211913898</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">1.1752169879567458</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">0.521296620582305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">0.570320549744947</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">7.150710330963792</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">0.6124734096714506</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">1.0868540228655945</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">1.0553833961231252</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">1.1589142100695657</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">7.003155280436855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">5.055520731206995</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">0.1582795051240466</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">0.5295318684184145</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">0.02791806235580865</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">1.0033099725733101</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">0.06902858926068682</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.13629600623644855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">0.04401747734178989</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">1.0172637918387268</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">4.06199408339071</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">0.6238356862632894</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">0.05711247247533062</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">1.045154951035674</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">1.1082944956819436</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.003128037052677731</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">0.5878956887019774</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">7.084325914808596</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">0.5786376654848139</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.14008985936122015</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.036234434365039606</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">0.6663053136104561</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">0.55177562077192</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.01846891577261193</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">1.1189612352902396</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">5.520489643906354</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">0.030446086612734086</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">1.0107003807874513</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">0.1304541019205298</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">1.0281969879036117</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">1.20166755382538</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">0.05131576848867804</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">0.024471561575291224</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">6.083758524492964</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">4.074660615220946</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">2.0971950859150503</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">0.09543728408686955</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">0.5927653006516144</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">1.0559001939932222</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">1.1725261800204403</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">0.5270358246907673</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">0.02113673319355467</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.08547370965433587</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">6.190938505168207</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">0.0003689891411956517</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">1.1307577801646913</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">1.072571503994718</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">0.5831002050640454</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">0.5374355106096584</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">0.06756304755672313</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">1.0050807788304406</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">6.64808593085439</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">0.5707507096289605</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">0.6339210199025282</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">0.05343197021782141</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">1.0502099033515995</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">0.21524224114518595</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">0.5815355617749359</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">0.6437567543993334</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">0.521828269731115</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">1.134918723670597</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">0.6080710376383538</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">1.069406175579307</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">0.5024816666178469</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">7.694543135477762</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">1.0960691138678544</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">1.0317906143078606</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">1.0033518165579138</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">6.616317062579881</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">1.0558467689249018</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">0.6126066805561374</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">1.0411850732897499</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.5412054948111027</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">1.1721429493385411</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">0.07475403133189275</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">3.1527736845173853</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.0573101599374931</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">3.085409185736952</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">1.1069885008891875</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">0.6373521421207053</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">0.10432188998011462</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">1.0500101276960376</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">0.6958267410253571</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">1.1379910213294184</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">1.0127155546273439</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">1.1368830624277044</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">3.501151836966922</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.06750126490358106</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">0.5178158591083225</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">0.09526113764962836</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.6575053955645642</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.1703502154298372</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.5492336688901596</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">0.5887097058551697</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.5511760570195414</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">0.05485203667197194</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">1.0135277540799839</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">1.0087222878201008</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">0.5137128556897899</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">0.02007920072824357</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">0.6027127110797118</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.040075011411475</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">6.68179467986692</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">0.022809163076836635</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.5587619161438349</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">1.0060535888324516</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">0.5051579799384169</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.005200275330237433</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">1.1505583380701916</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">0.6548067171667571</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.0921987147300649</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">0.0009895734624703067</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">0.11259642423342951</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">0.013894967659798961</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">7.035840719658529</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">0.5423602956682205</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">5.039123942050513</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">1.0262642012663619</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">0.5231292746394621</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">1.080363067879011</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.0353003686716449</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">1.0055258970890948</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">3.096705546740717</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">0.5618398406349245</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">0.0768005700215167</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">1.1281237063348475</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.05990974578095547</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.5439882196729768</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">1.0695683249447065</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.5658012168602242</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.5692218677489369</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">0.648323109696618</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">0.06846617932336503</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">0.6106196102937603</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">1.129976370671913</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">4.538325566437258</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">0.6300579933062196</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">0.705903964992634</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">1.106216482984946</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">0.05296213652506086</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">0.11620944829841658</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">0.5237867045000535</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">0.10241519185703277</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">0.10027291238752305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">0.603176222883064</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">0.5886268887692034</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">1.076751429434887</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">0.5144767392675705</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">0.10019549244348198</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">0.13940363004955675</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">0.5328949108806055</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">0.5998137805283077</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">0.6567618460079738</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">0.6601876794886576</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">1.014169664385405</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.5804941611612495</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">1.009027639360269</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">0.04825233753259223</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">0.6332437438056422</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">1.3030422243002473</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">1.0634212770217057</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">0.5120651080718484</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">1.0578209867058261</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">1.0584583878561131</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">6.570792093992337</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">1.0264712309898918</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">0.15160920400025277</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">0.5199246749127843</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">5.011573102548348</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">0.5760406408141324</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">2.523870028348042</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">0.10263077856837083</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">0.07265731067779285</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">0.5415694291387346</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">1.0745280744753243</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">6.11661336132453</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">0.6693844661356431</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">0.5223558911844723</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">0.697183192998924</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">0.5016865992163569</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">1.0707915025717583</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">7.071456880133206</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">1.0444130956585387</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">0.5172877829954975</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">1.0036074605735177</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">1.1323694160821258</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">0.06856440781205018</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">0.060159156182096156</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.6219283785966875</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">1.1156053938019304</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">0.21463581691084643</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.029494233960490758</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.504252736131009</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">1.05239346791984</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">0.7440740808820986</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">0.0010760111909202362</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">0.14205667169934535</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">0.013285627137911885</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">1.0136254109438438</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">0.5888402240760392</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">2.0859336528131776</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">1.5662128589869193</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">0.5001149549342953</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.11423342506717014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">1.0332356382276653</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">0.5186564380236126</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.00876974069173725</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">4.124476663729768</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.604693100975691</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">0.022123786688351063</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">0.05287632366297877</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">0.016389456033849944</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.03302613101735237</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">1.027546010997482</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">0.02837087890277497</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">1.023397716359754</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">0.18864901879268609</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.1756595064233673</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">7.580967544811233</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">0.5633463874460501</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">0.525632315778801</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">1.0669965749227133</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">0.040342066662914365</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">2.0395539427966196</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">0.6255701644338433</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">0.1392225202041324</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.6426775518634072</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">6.5438603163757945</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">1.1284558066835841</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">7.546999704337575</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.13215790201075195</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">0.0667633434685701</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">2.1011696210474904</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">0.11506695886376486</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">0.043822698695155524</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">0.5189088950473535</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">1.1545663013342942</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">6.038001077893311</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">1.1138114906793246</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">0.5973542984214181</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">1.0188147034993886</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">0.5015796989343168</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">1.011353290850809</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">0.6468292694503447</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">0.5928315590823524</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">1.1868817502454583</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">0.045033272306382745</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">0.02513610554228112</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">0.20441978341077988</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">1.1060962204054778</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">0.03729748407684741</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">0.5497344743462715</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">7.043355028776222</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">2.055108959547392</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">2.0037244554628524</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">0.6112994611413214</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">3.0576521116326223</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">1.0661123660014937</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">0.042996491112552826</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">0.15600606899039485</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">1.0066021411380344</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">4.56809822954786</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">1.1170681915950378</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">1.0526933234217528</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">0.1405525975122476</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">0.07630193080933428</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">1.1430839768711336</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">1.0354597118083049</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">1.040401750837158</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">1.079116706867355</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">3.6611753878922766</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.516096117259097</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">0.5166632255025677</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">1.198728108983222</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.5160753411645723</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">1.010011827931456</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">1.0339227677516987</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.6181202401244956</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">3.5112881053864893</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">0.7841178733267062</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">1.5852018454642485</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">0.5250723604743786</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">1.0571336591201912</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">0.050270161358961736</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">1.2012734800936415</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">0.5020194890423733</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">0.06052752140048162</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">0.6794423812899417</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">1.2216516348701656</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">0.5587461882119518</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">0.1732402842182803</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">0.037247044154708815</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">0.028274747367628843</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.6070893105566948</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">4.531598329136045</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">5.014744025017602</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">0.5671858944772371</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">0.14641934384767014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">3.5281033887691</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">1.0453561213706768</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">0.13587568471983133</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">0.036200240777975685</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">2.0009948506388717</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.5593742154535238</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">0.07718276165128661</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">3.112080904088047</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">5.513318619089072</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">5.593459195635186</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">5.1453260104720036</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">1.0641862189079296</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">1.0282057240455507</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">0.6302288359395072</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">0.17264466056179625</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">0.08862265014392687</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.5501963772971387</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">0.5022108884924117</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.5429953379140016</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">0.07971749412751639</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">1.0157403622002064</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">4.533233767036852</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">6.564093487846805</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.6686690822276117</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">0.028216535240588054</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">0.038427935588033986</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">4.527848924081128</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.06177063884537014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">1.0217718556210937</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">0.5066511294089361</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">0.5922570797428995</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">1.0343359973732233</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">2.0721944568808333</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">1.0796346161289472</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">1.0321804158663415</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">0.6797751905645575</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">0.013364651907377444</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">1.0840350534644272</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">3.655538577627647</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">0.5372063156388447</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.5444643692696796</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">1.0118336994506458</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">0.5586614944681672</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">0.5025750296876808</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">0.020740000996889416</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">0.1554706224573912</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.7179490498307013</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">0.5309142428302625</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">0.17796589853709244</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">1.104345468204001</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">0.5916453878186981</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">0.08136226073103828</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">4.056549520257326</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">0.19931491626297324</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">0.5454878704294068</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">5.14256111886511</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">1.0411357659589089</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">0.5612548257820167</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">1.0373010880318152</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">0.6162144533802651</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">1.0755120212501508</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">0.04000781475586017</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">1.0737883287225058</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">4.56052053688395</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">6.540046818429355</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">6.594905932408047</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">0.12554713342947577</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">1.1068494444245474</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">0.09106537883186884</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">1.0259591975373483</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">1.0410442373974331</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.5829825235521494</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">1.0902481293604618</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">1.0844075079467304</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.5363841981359946</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">7.045473854249053</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.13259675502437068</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.5317380800046808</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">5.5308798716818535</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">4.060091824346039</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">0.14073718822917342</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">1.1168381653801895</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">0.5923234174210242</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">1.222036550676833</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">0.060566457781335355</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.6605418224039658</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">1.0535407275616746</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">1.0309126845183152</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">0.05066233139980699</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">6.517907181173733</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">0.5218661436091236</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">0.5346233756487305</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.08485869067802684</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">0.2666909096180052</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">1.0008369015280667</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">0.03363220985766208</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">1.0336548158471837</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">1.0726227992420863</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">0.5029104553652068</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">1.0956199764834984</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">7.000072782814527</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">0.6917327668490595</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">1.0468227968909687</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">0.010138803224023298</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">0.06086459221387181</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.06063647785883206</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">0.5591070506136797</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">0.04693372098459483</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">5.032835308949855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">0.5893017685658577</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">0.6045247895010507</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">0.5472636917096851</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">0.6179129332335958</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">1.070251147336124</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">1.0331623860384327</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.509336160147188</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">0.5093573829501983</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">1.009171465167266</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.5662424377451447</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">1.0478024337851055</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.09160927216625955</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.058293052449325415</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">0.1134251069083043</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">7.017477078384344</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">0.5875622277536522</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">1.1349999754687505</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">0.6171116100087003</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">1.0370922086477965</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">0.07941812325544464</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">0.005929640426265473</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">0.5287150240576223</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">4.542195012991168</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">5.018234473108213</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">0.06039255005825496</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">1.0458953634200325</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">1.0141774158682837</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">0.0532781350534737</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">1.0694343665011912</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">1.0186049824540724</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">1.0087013784462793</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">0.7131467855792731</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">0.011642902125672764</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">0.005033999831606195</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">0.1851813756038842</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">0.5407792016156792</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">0.6322290220103282</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">4.104681279475471</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">6.052935861865686</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">0.5774729697820261</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">3.042799297381599</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">0.07504357274329956</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">1.236035032763797</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">1.1837687979266769</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">1.087829163588263</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.521541403867543</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">0.5389506859370536</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">1.0046836384816633</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">0.5703091467404728</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">1.0714579236004977</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">1.0104312225049137</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">3.0777930862043195</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">2.1473491706836323</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">0.5296520696739212</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">3.5169697367570594</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">1.1328435971340332</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">0.5636502821529531</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">5.548147730923119</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">0.6297193658907405</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.6032760347443885</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">0.6706406988242811</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">1.6471085002730117</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">7.019533989503623</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">0.7307735101407468</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">1.203846670054931</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">0.02794839079042355</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">0.06616470812637938</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">1.0054897305477892</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.514365072212773</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">0.027679077615250177</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">0.005431009682943868</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">3.0372009140314318</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">0.5453096721479659</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">0.06699279249728674</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">2.042411166549782</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">0.13432644690348375</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">6.666569255286356</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">1.0066490295843267</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">1.017960270016073</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">0.6529863650549765</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">0.5527138504831373</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.5887807035782047</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">0.07779188730944435</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">1.081330419899993</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">0.6153063330751004</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">1.0715658374462953</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">1.5066541647893976</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">1.0021099952750598</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">0.06220941288081014</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">6.554216054836773</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">2.5751319686950946</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">2.086089172207995</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">6.534406390395388</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.006507894243142892</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">0.5374217733880081</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">0.0005203735434419317</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.5114469925670533</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">0.6663578687174557</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.18252892422883205</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">0.05632839272718875</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.07142547653271855</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">1.1766366347780441</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.6453837755767318</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">5.553260404674678</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">0.5294037922057827</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">4.054389586493389</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">1.0856002883216962</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">0.014890489506781564</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">0.02016831372841462</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">1.108207591266858</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">0.5945922777098549</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">0.08460772327596328</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">0.009600104415391749</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">3.5753185784472072</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">1.0565768198829675</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.03592293667480913</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">1.1987365942424224</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">0.5606170985198391</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">0.5340495952554782</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">1.0035453461545252</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">0.5550270956786323</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">0.5609115473000641</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">0.5235785557361918</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">0.6325227990326894</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.06726220478331023</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">0.5332720073087187</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">0.6965745168911626</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">0.5375581502262575</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">1.0516227470930886</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">0.5352370734489351</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">0.0229143641723985</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">1.0875932260849253</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">0.5263398671831333</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">1.5831946909237768</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">0.1864160387038742</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">1.0605883609052853</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">0.5593064352880248</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">0.511852769372846</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.0251009414248635</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">6.598824978083652</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">1.001068872637507</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">1.0540569075723731</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">0.5566212698150234</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">0.5980136410435211</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">3.627397646126562</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">7.010220809755459</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">0.5179125405627037</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">1.0587835135459354</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">0.6394511112456128</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">0.020420343122138356</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">0.0057061826675330754</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">0.24902148187738368</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.08254328447431032</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">0.15101588043267794</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">1.0766329316487007</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">0.5264326706879991</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">2.7318558344564785</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">1.1357202248150364</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">0.5509084999551104</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">0.013329321391259504</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.0950299736266356</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">7.636372677362607</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.6783903922386966</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">1.0833673048129926</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">0.5995348520794038</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">1.0949904752113184</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.06919517978144613</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">0.5401876331485436</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">1.145725712036735</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">0.08486251156722867</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">1.0722615959451738</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">1.1024380632766975</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">1.0882083749898017</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">0.06453904996364648</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">0.130146184735269</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">1.046466101053198</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">0.6221945163687329</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">7.087035647944713</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">0.06792439764561446</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">1.1018346426647945</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">0.5140895534841687</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">7.085917068115697</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">5.5299213711116835</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">7.036809110106333</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">0.11955582892809939</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">3.5697423267472654</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">5.220686983841472</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">1.0279083718591435</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">1.1240875008840423</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">1.1634693450936728</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">1.1046810027342822</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">0.6547810777177595</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">4.551560273966438</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">1.0191209640764658</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">1.1654534447996379</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">1.0813238752144803</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">1.0505589218543532</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">4.19476681554285</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">1.0380014401533186</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">0.11543033688917621</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">0.5613576261355245</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">0.5762099201327439</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">0.5812660629093633</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">0.5570169734683293</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.09301353177594035</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">0.10314617666833123</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">0.015059956583396256</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">7.586650476037032</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">0.057616753973162536</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">0.5470161128615507</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">2.5888424896463103</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">7.094229408250696</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">0.055237794414780904</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">1.0275695118034736</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">0.5868361266773681</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">7.562670212080581</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">0.6453497427683753</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">0.5013179578222197</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">0.24707861175551837</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.013463000001459372</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">1.1943342094453564</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">2.5479712216715247</data>
+  <data key="d4">2019</data>
+  <data key="d5">Year 2019</data>
+</edge>
+</graph></graphml>

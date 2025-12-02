@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">7.029249974166157</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">7.54038106199661</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">7.094990124607358</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">3.0484562857633826</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">3.007825714229935</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">0.10378835192231377</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">0.07907310431227492</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">0.013242227008946644</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">1.539394033748194</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">0.5754874326026419</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">1.6270189025897308</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.5063508581294502</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">0.6249069424470741</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">5.07748000471485</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">1.003188343283048</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">0.5403056712878671</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">0.0632821155839519</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">0.05678042719689349</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">1.0797174053849803</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">1.158072562789581</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">1.2174784266959962</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">1.1739833292464057</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">0.20812039111501576</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">0.5191020964628169</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">5.0577452370221785</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">0.5469740068343727</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">5.586282067923766</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">0.16918975021275887</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">0.6746246276775036</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">1.0009354779984438</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">1.0958325259455899</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">3.116336855928661</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">0.13600622609305837</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">0.06238014955502381</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">7.666195202152217</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">1.0758606024558115</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">0.5815913422466373</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">7.510180600701541</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">0.6048068115749192</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">1.050129626626726</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">1.0069451430521719</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">1.056527107867757</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">0.5247860384126268</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">1.0657762078096176</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.1428360684929867</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.5811441978948478</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">1.1403759498569654</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">0.5737402158767193</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">1.073343922781104</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">0.10643087886858689</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">2.0914004583405714</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">2.564913666149487</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">2.557531065083649</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">0.556248512908183</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">6.060916129254888</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">1.0203401022378997</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">1.5309726638012444</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">1.0559576793519878</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">1.0231138592601945</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">0.04111986063563868</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.04474034786974854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">4.5563821659793255</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">0.6195947227193164</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">0.0484160968328359</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">0.5656371339585378</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">1.1214893035736562</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">4.538136470096089</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">3.0577089766298284</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">6.017845636022448</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">0.5590286214502365</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">1.0802971286611078</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">0.05944452372799981</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">1.0547486251975235</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">1.1476324607175319</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.5467036371439057</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">1.041207340420743</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">0.615918420517323</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">0.5343032619308782</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">1.05143808395111</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">0.5585194897400424</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">1.1698034247782754</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">0.618189532630614</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">1.0581154089042113</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">1.009120343723324</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">1.0619385706361646</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">0.013686129769301269</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">1.0822952666119048</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.032823311497014555</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.13941618456768737</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">0.6321490098402821</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">0.05515812947923127</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">0.6686484324338684</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">1.0186082160773344</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">1.0109956376470584</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">0.20929890585894703</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">1.0213587177052412</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.5305501450277168</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">1.0780251341898317</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">0.025306826251881267</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">1.0306628666386728</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">2.038946622843623</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">7.0212527498315565</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">1.5634474419380033</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">5.052757233716138</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">0.09299074308600468</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">1.024345481852359</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">0.017160974793579448</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">0.603079523800642</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.03510613168850854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.10656633845923406</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.5358292668209472</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">0.565796624171152</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">1.022871416557273</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.5168498310285061</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">6.596813722276431</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">0.5778330452963494</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">4.5559685352402814</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">0.06259944128526097</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">1.02458299735524</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">0.5119903750756162</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">2.5369695572875446</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">0.6015581495123838</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">0.6549011747513516</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">1.0635564381462963</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">0.6242270003071086</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">1.017256371071444</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">0.027145594213247092</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">0.5897681034395676</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">0.5461417365198581</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">0.663389376755983</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">0.5157237960795854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">1.0387005476239057</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">1.096346828452237</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">0.047592585139198694</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">1.1464104476346308</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.5360574937041518</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">0.009505018387641012</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">0.6239282947669949</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.05241969142467357</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">0.5107514088314017</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">0.5950713460865991</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">0.07848576374196657</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">0.06166244783750096</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.051578877386054024</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">6.6318078485909</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">0.6511925153437869</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">0.06110063916582102</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">1.6297147794166356</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">7.679995029161369</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">5.0459782125934325</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">1.00511424191044</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">0.08649231983021573</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.519551882602496</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">1.0310017200783796</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">7.0338920054760425</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">1.01917594804187</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">6.043383994448378</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">5.076559735347119</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">2.0476434598184046</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">1.053166350841718</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">1.0442997177023758</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">0.18184076463077822</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">1.0193435381872915</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">7.5642778732670255</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">7.140598721816336</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">0.6570233859649467</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">0.5518980016255927</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">0.11777230664777202</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">7.5279610407496165</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">0.03432931037904783</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">0.6082151918452203</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">0.6700433244166923</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">1.0887959266567504</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">2.0049474306266095</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.5434520144125053</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">0.6485429201743176</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.5372667813105064</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">2.637766111187315</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">6.692062214222831</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">1.1641111669472615</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">1.605553269606988</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">0.005310551705692395</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">1.0706920011747447</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">1.0130749773069776</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">1.137582679220307</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">0.5670712018331067</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">0.5372926749402712</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">0.6278937200863854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">1.0532805388147666</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">7.034983266623937</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">1.0035289979793134</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">2.084726327447611</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">7.123531067175778</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">4.091160398519454</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">2.0130303195214823</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">0.04724373944367285</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">0.6133596473751628</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">0.0182841130110407</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.5642421327218002</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">0.6297451869546032</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">1.1715468249959071</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.006294705417688349</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">0.036271133840939114</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">1.1182832909429377</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">1.017700505268742</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">1.0731535117499276</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">1.1453516938353854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">1.1778340101135913</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">0.017419416144197418</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">7.568310538173108</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">3.1634951827007205</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">0.5893403917756589</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">0.598952212491964</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">0.0834008732647877</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">1.1453980592519006</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">0.6537151431525536</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">0.525614823581781</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">1.1699838900918929</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">1.143982883451041</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">0.0838134589778637</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">0.03650822711276805</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">1.0930685027895544</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">4.543530127080983</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.08962832706383765</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">4.5070422174548925</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.13026047102210175</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">0.535633295289246</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">0.6149246093725916</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">0.5179173391590307</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.6460734811882323</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">0.039297267231698</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">1.1685579544725282</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">0.1790646475151098</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">0.5509355818685133</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">7.082728260390704</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">0.181959320893928</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">4.580070505461298</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">6.069956101230054</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">0.5626056280343745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">0.008131138401519722</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">0.038079862744588064</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">0.05087896502434301</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">1.009166552720808</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.14915266011289968</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">0.6986658396017301</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">0.6380092592342721</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">0.014722127306149545</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">0.5562987213734303</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">1.00213233739059</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">1.1786541616988215</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.504323791046192</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">0.6149900696421983</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">5.520612040265631</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">1.1108648263024137</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">0.5934851526403127</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">7.569053156968364</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">4.620040842236666</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">2.0221366808925882</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">0.5855666228278219</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">0.04050076506243927</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">5.0913276622924695</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">1.0497061371594183</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.026757070265934428</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">0.6185522227074315</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.07919561374845595</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">0.051183771290367434</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">0.6254302189520848</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">1.0759280498770765</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">0.03394010508334595</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">1.0178340897813962</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.51827302039436</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">0.6177435206033657</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">0.5185557954431695</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">1.0020446949537036</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">1.029288267753846</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">1.5982411846284692</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">1.0747029268077202</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.0850969334008387</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">0.1324721638472492</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">3.1449643899130253</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">4.570825555975444</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">0.6080160940227073</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.5983215552631529</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">0.07527087536442338</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.5216337374420731</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">1.0611758481991596</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">5.552258662885606</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">1.1268343545585393</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">3.5080934429145976</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">1.0145794997631923</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">1.080719652805732</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">1.0267079886508288</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">0.6619672839887911</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">1.0769758953748858</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">1.0596138255265342</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">1.551123620189475</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">1.6600253551523463</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">0.1624006412365387</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">1.1131137338113315</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">1.508190257527633</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">0.007176289630289299</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">0.5954669395451229</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">0.5100584253499172</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.5077632153196231</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">0.635831038114115</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">1.0518572000939423</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">1.0524437895769259</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.5754833678286809</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">3.096490788116397</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">1.0908265436970006</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">0.6277146693180744</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">0.5035161910130183</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">1.0005752022465777</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">1.041975970387429</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">1.0441744238524957</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">0.5189253033492025</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">0.049448015062923005</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">6.527570373927355</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">0.01271281465183745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">0.5563039880717475</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">1.0884676536648683</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">4.6158945626462025</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">4.083379474862745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">3.033946148895541</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">0.6243442508062175</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">0.6882050485060587</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">0.1277707518103197</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">1.511903122261111</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">1.0794899886589522</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">0.6603154304331055</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">0.03932539108527463</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">1.0563562869029803</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">5.060062503057921</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">2.1185249112788864</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">1.001190913669034</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">1.080411010416165</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.015985241613410348</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">2.52131665096128</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">3.607135297743355</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">2.004700801670634</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">4.50164037855019</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">0.594340901887627</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">2.0119583245781834</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">1.0349113992565764</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">0.6478905300128797</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">0.07183323259002651</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">0.10411358686056761</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">0.5434401874047892</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">7.5698567601610955</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.14206613292927897</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">0.6175031981264367</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">0.05420350581579794</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">0.6203325896309755</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">7.604378002914285</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">0.04355916752732344</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">6.520370041500374</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.04143012580917234</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">0.590775918545202</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">0.621927744947311</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">1.0419426701662515</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">0.5155627293767775</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">0.03569632846879339</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">0.1334569008844482</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">1.0209491151625316</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">0.06971124035226996</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">7.6706547838516075</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">0.00010095515466135826</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">0.5326723943910219</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">0.6130928277892398</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">0.6115731011156648</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">0.05595332151149632</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">0.6224961779397621</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">1.1223078880943984</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">5.604709766514464</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">0.6712540950446787</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">1.0275471757255483</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">1.175441569752766</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">6.023334612275371</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">0.017411100555354924</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">2.529572801207504</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">1.0748964554410518</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">0.5635659972246049</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">1.0363437193568454</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">0.05353540623256788</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">3.0092571090894746</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">1.1693154846846898</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">4.604811899805432</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">0.5966584406738806</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">0.549323413158616</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">4.6125552578368945</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">0.05959165421341365</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">0.10697818084573585</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">0.6721267900667653</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">1.2164589518428202</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.5136581084518874</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">0.5401885275377908</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">1.2519684127639874</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">1.1837430127147726</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">0.6008019647940648</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">0.5293138779516061</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">1.139950436923028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">0.05655079523427432</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.804494280952892</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">1.0464256658507518</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">1.0910687784674709</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">0.03713526586276429</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5102640105805366</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">0.02286915839585551</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">0.5860450075465691</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">0.08918167131914395</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">1.2026707819281413</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">3.1928055507002666</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">1.1142450770037267</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.010769518329772172</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">1.0247831935898772</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">0.1288030411412911</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">0.01996101025085933</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">1.050948417875539</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">0.5522199554793163</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">0.015661965155556082</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">0.5230366196901426</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">6.622643933140224</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">6.506719109756938</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">0.047608630795797344</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">1.109832058048257</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.5223463471119276</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">0.0114627993280939</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">0.018478927082922526</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">1.0283532735405223</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">2.0417962888541594</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">0.5087100358042295</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">0.5650601706301587</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">0.022661421243305918</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">0.5215767334480358</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">0.5172700321521697</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">0.06360320355243498</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">2.032074512407324</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">0.08857563999309769</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">4.1224915882566435</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">0.6145835789931716</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">5.0875285556814385</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">0.09429929478911363</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">0.6408675398384711</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">1.0525164771595596</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.5238515503355112</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">0.61294791246184</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">0.05523263592422533</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">7.50648576273386</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">3.5384448956836767</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">6.073102966752817</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">5.6483922420653645</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">7.599233121030956</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">0.596221050036028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">1.0552617744150437</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">1.135851377412359</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">6.543878117558069</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.518814709913252</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">0.5545118594752685</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">1.2245506033642581</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">1.0339427284019471</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">1.0335223354596907</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">0.5556625645359716</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">0.10942554647137283</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">0.0841135227858519</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">1.0899597340457843</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">0.07365713253269293</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">1.061442236531081</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">1.0212797459191834</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">0.5140922010367888</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">0.06432714831855471</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">0.5221350743557731</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">0.04625229318531683</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">0.09676416941230488</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">0.6068747029963684</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.009173770713928027</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">0.5712030693891121</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">0.6696476025862088</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">1.1066781922897588</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">1.2377312763003774</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">0.15283489776322215</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">0.6032011985316301</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.6361457989524024</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">1.037390850408158</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">0.5584697538886596</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">0.04420615756432131</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">0.10962623224867404</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">3.0270860554891734</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">1.0687725380184874</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">0.6222750679968478</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">5.059945919932416</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.5824058431113824</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">0.701459847592778</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">1.071299550694462</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">0.13228726271262414</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.6485174693486792</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">1.039326035910685</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">1.1597455933688359</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">1.040679501326855</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">1.1151054695842912</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">1.114607864379455</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.658645497533058</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">0.5225353574644898</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">0.012634400739480182</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">0.08867744849823216</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">0.5015487128249411</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">0.025437195715256124</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">0.5317203916636438</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">0.5849480339741984</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">0.6379519744963211</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">0.05089339207189036</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">0.5408569864559528</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">1.0367677222620122</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">0.5852295009731289</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">1.0079734216104388</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">1.0006631916791808</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">1.0723398611518933</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">1.0347218071098359</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">1.029226981533257</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">1.035312279711411</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">1.1417225339382633</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">5.078319553348704</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">0.028513220033724848</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">3.0084310224299493</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">1.5363769699185823</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">3.5778071992645537</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">7.007171759253947</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">0.11194707433346233</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">1.0444394355727116</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.5349980419625437</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">0.5628631395323619</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">0.5734042845333192</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">1.0524156250680705</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">0.5896144590666975</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">0.058059276959444475</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">0.6226582961793927</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">0.5495317840832888</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">0.058722132215347826</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">0.07419631961766646</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">1.149995047103224</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.6905843367403519</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">0.06485181151300846</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.0331915338669417</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">0.15603246017480396</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">0.06865569940013584</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">0.6028697991892525</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">1.0871800307178854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">0.12742661691011556</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">0.5156532479351852</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">3.607611074695274</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">1.018328863241801</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">6.107130228770474</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">0.559600544384948</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">0.6408309453116617</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">0.5869416076488208</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">0.04900129828329167</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">1.0630550710499371</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">0.5228215822163391</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">1.111429303139531</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">6.041470506896605</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">1.0086913692122155</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">1.105235346037987</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">0.016439383316822473</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">1.5980181565452565</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">0.5600394303840059</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">0.09850392516569684</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">1.0764521867526622</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">1.0195567922594293</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">1.0002365148669994</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">5.1158335077370305</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">4.664731154540801</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">5.134684669986462</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">0.5570673744707634</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.5261766422464693</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">0.10236140147772228</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">0.18592578875466106</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">1.1532060771847061</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">0.5793305751740474</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.5747311454643041</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">6.5305976856868</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.1820914714424822</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">1.0182631509407187</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.5699336223552364</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">4.567642574589309</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.5135004680364803</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.10520202788673251</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">0.515031263961215</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">0.6557686326461079</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">0.043093859481854374</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">0.5928386974328373</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">0.5547481801740954</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">1.0095955975020043</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">0.21032315298318444</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">0.6940176397685497</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">5.095727619115387</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">1.1962033815656452</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">6.1610601278495025</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">5.102182111411773</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">1.041263072465972</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">1.1346321704316393</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">0.5280283063693507</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">0.6502478433548123</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">0.30877209176316295</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">1.1080490275375499</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.08831525322098409</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">0.5646344247064006</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">0.677918045239573</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.08878194489943529</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">0.05363590233227933</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">0.007109836484069189</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">0.14777535701879377</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">0.5580281850907771</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.5532833653899643</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">0.6312612319439742</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.7079611919459909</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">0.0987797698925649</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.54401789597599</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.6606297506967873</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">1.0980280717195976</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">1.13122145702213</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">6.143835872363688</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">0.568428563614241</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">1.0117505562964624</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">1.0323682373550385</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">1.1170819389519646</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">0.5273718775349742</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">1.0809291119844675</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">0.16454675280811576</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">0.5085761793904879</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">0.5616901029195231</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">0.5537889940395313</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">5.07389021519131</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">0.012266501705145443</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">4.069853285016992</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">0.025523804153975708</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">0.5556022647894787</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.08483038325062062</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">1.0811098192688475</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">1.0173473763281535</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.5165841648828542</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">1.18604485316141</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">1.1867948594201603</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">1.0254182502744873</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">0.5053133924851245</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">1.0848001262283493</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">0.04060529232434984</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">0.5863661580040425</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">0.21503147859444996</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">1.1974348312421959</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">5.051601600719208</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">0.5014275495328117</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">0.5171516117396094</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">6.014627081860881</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">0.02154338326027953</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">6.576588079305757</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">0.04430461678228648</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">0.7353669849074206</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">1.0183833977487011</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">1.1186338071357584</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">0.5722188693122275</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">5.514020117799543</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">5.153720590160215</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">0.6213324783843699</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">0.04835472680101305</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">0.02772857429109902</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">4.698359542640807</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">3.612692946760208</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">0.659940386316063</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">1.2144124131204943</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.5418717169207549</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">1.087647279156175</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">0.011957048128939352</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">0.12548808194466604</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.04755207277643567</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">5.532929889777791</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">1.0983992538558187</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">0.07357906872707028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">0.5936968817616386</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">0.5582617200488307</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">0.030428663245924355</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">0.08759066148370535</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">0.5992190773547207</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">1.003092478741069</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">0.0023917021742321147</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.5664463818674116</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">1.050967541227928</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">1.0322496730172475</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">1.0950221821667128</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.5846443762168679</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.5239208145632142</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">0.22973508335355083</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.5348275694401686</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">0.564801343303299</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">0.5453897734235983</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">1.0343796717427138</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">3.0891102514682203</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">1.0125745139047597</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">0.07230662616938746</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">0.553561814322983</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">0.7180102508463819</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">0.5104543240376331</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.1007642122133033</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">0.06405772824438911</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">2.2113088251312023</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.7033347189244885</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">0.0038525717363851503</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">0.2047659136295084</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.27563778567613206</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">0.23642421652929568</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">1.06837373523955</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">1.1366834960355727</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">0.5276814473269861</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">0.0657405926154635</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">1.0672701094602985</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">0.18405452198323763</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">0.5714030918753483</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">1.1109984489693536</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.11001419776534331</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">0.6007433582170087</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">5.641330695983326</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">0.5776206169478942</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">0.5111901756185635</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.5105584693505132</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.05367761591261782</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">1.1759625326623633</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">1.1152318545712434</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.5098272525414964</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.02821399620591607</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">0.548968586434667</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">1.1384288985608146</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">0.5943890310683188</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">4.647089136258503</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">2.149444361128929</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">0.05317153487876861</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">1.0431098719322698</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">1.5154998362013001</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">0.11610400494971607</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">1.0350076300539457</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">7.565017387564864</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">0.23396761546390923</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">0.602758626335164</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">1.10709713739845</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">1.1183807658863618</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">0.5751804966302347</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">0.5071443283867697</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">0.09505295163095143</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">0.03246656801221638</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">0.0633975124606487</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">0.008873077058968625</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">0.5196601972292922</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">3.553160344121079</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">0.05650670106054778</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.6390377830014271</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">1.0862329663944577</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">1.047908199807191</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">1.1849270002598578</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">1.0207682727438323</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">0.039001529729152044</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">1.140862719348271</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">0.6434928933779289</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">1.009432561605356</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">1.0829947792404118</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">3.132778063197604</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">0.626680681407602</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">6.580179626520988</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">0.5273899237341024</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">0.09632835895346033</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">5.542976698399603</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">7.545447500031709</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">1.201716192136891</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">6.094076606508562</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">6.018214511245636</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">1.1203966822518756</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">0.532019743111465</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">0.22599550535424415</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">4.002557426067036</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">4.010666339058829</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">0.5357861270968651</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">0.5906820076951823</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">0.07410668398870705</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">1.050715590077236</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">0.5750906119338315</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">0.002047086780009929</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">0.1072791595847821</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">0.6138064496595054</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">7.600799735627844</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">0.05102381590472514</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">6.116943203199835</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.010243159404856417</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">1.0940488051318888</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">0.7467449523137365</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">2.196255181971893</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">1.018892443937943</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">0.5071379373512268</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">1.0174227446652142</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">3.5626124379878528</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">0.6368187841202558</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">3.0018342171701766</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">0.0084380113317637</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">0.525328872521542</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.5299103114747055</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">1.0310299967106427</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">1.06255944708387</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.5478120080224507</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">3.162516741361131</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.6050145566986684</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">0.5448580272941274</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">0.12019666715463014</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">1.1826501438859964</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.6713127919625022</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">0.05146181283762183</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">1.0115852118123094</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">0.5845344796344618</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">0.03532609942453834</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.5751369938352674</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">0.6531505518943745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">1.0066246893813688</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">0.045993281174390346</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">6.0660066648106055</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">0.07122416856766434</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">5.11817893533699</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">7.633199529196307</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">0.5276358568068109</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.06067690439496361</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">0.10859124489139084</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">1.158842319949226</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">1.5807042623906546</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.04296705018739856</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">0.536361944539295</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">1.0514474272350176</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">1.1404394116366592</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">0.06604216993219585</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">1.0138156914361727</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">0.5437545267739354</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">0.5071991620692353</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">1.0674483710253169</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">0.06689224219074387</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">0.5044352631024487</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">0.6114460120661729</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">0.5195178465667828</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">0.03951247084337149</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">0.030229721106430324</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">1.0610805891875743</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">7.031560165092057</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">0.7051702181674255</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">0.028966981967099275</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">0.08525368378349577</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">1.6377880272572867</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">0.5982976780797237</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">0.013936584535149557</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">2.5707998655459794</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">1.0719174634347006</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">5.638732461081243</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">2.135230677085483</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">3.537867149315793</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">0.5491408026912749</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">0.006176593847813246</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.1733803000993924</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">0.5100448277543724</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.5231022114215577</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">0.5063952471178131</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">0.022553625227659458</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">1.1483421238890585</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">0.04769300121386293</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">0.05338478202126517</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">0.04726838242260248</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">1.04983365312642</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">1.0030756584043825</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">1.0561798862671943</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">0.11468863160317568</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">0.7281909034981409</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.024766814071324476</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">0.6655350088049891</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">0.726475622552131</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.0716565426119915</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">1.1776115398475118</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">1.2682556719877591</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">0.00892983615379808</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">0.03972908760317</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">0.5865756741096145</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">0.010546611780910141</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">0.15077454436447826</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">6.016766015284151</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">0.5108644330460596</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">3.51083470710844</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">0.01097175656833378</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">0.576225125857179</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">1.0999060621431764</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">0.04382451954878437</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">1.016737727800912</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.03792106461118599</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">0.07442721943004352</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">0.6559261475718667</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">0.5514946711558624</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">0.04861796750123324</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">0.5484194255734157</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">0.24902249290489864</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">0.14872340098814052</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">0.6815561724086014</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">5.505339314253121</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.11356087142133665</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">0.12181619739980906</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">0.20142979859136012</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">0.517355779399237</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">0.591328891540199</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">7.634347520851712</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">1.0594073671618962</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">0.12124136994605747</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">1.0465124272482795</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">0.2164536813407616</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">1.0931259397174902</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.519195430572805</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">5.038552034836905</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.5742650499028907</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">1.04892400197431</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">0.19258833868140954</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">3.5142885108088975</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">0.6243972150163427</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.16692774234821722</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">0.5097265577918074</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">1.1534740071739258</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">1.0812308647994593</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.01640822081857335</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">1.1403669095898956</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">1.052958194133532</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">0.05948989249749739</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">0.054833786374524886</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">4.505154561677834</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">0.08063751543037855</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">1.0090900594283032</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">0.019940512508139576</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">0.014382835303846094</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">0.0541496503579976</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">0.12150824674560702</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">0.09145713656605543</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">1.00856983797881</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">0.11671787150693719</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">0.581509522605901</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">0.007277495132821084</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">0.5508941632021952</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">0.01949749787578037</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.01306133148284872</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">1.073831605265697</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">0.03692017508756063</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">0.08683422802957727</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">0.028292835961709714</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">1.140416346538432</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">0.574610308100137</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">1.035203879079298</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">0.5351922948296266</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">1.5253199366387096</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">0.11996724361102558</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">0.03603315391820812</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">1.1502169328026073</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">2.17836545746854</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">0.019263123369914436</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">0.11059002660243926</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.5857335532504898</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.5760132508926005</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">0.6517228742636672</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">0.008362448921264221</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">0.08556904643910473</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">1.1065160118245885</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">0.5323261711790223</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">0.5413372501800944</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">1.014939599511558</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.02757140305692533</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">0.022212896148683457</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">0.06427245505732637</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">1.0672368842260205</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">0.5928384506100511</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">3.5414148485242234</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.0009972504946312076</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">1.1316297671662403</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">3.10129901106663</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">0.11343555092298609</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">1.0759487097258673</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">5.671344392261866</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">0.13617303436497372</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">1.0081432878852485</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.5163524793019619</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">0.5851131376120257</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">0.13425205796625045</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">1.0368770640872937</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">0.011018194616626025</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">1.1117815201196275</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">6.675157915243129</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.6376241299354027</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">0.05488013521639487</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">1.023013777054709</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">6.554507540219578</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">1.0795623146077706</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">1.028948236923848</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">0.5673347745954175</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">0.6427862984117599</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">1.0096601290739877</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">1.5677169108825706</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">0.035469412514767616</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">0.0856137766997205</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">1.04597891970065</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.5373865342379355</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">1.0040381162667373</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">0.6117747986603416</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">0.7138572148498616</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">0.09657289385823464</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">0.6596918287680015</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">0.5064797225387965</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">0.04384625510829103</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">1.0568978257687132</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">0.048713904155907393</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.0026963292698028445</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">0.0712862693077886</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">3.675301693461746</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.03267081985045292</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">1.110271399795868</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.5538989686080653</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.09811324150734456</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">0.050324951867024625</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">1.100604726047458</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">6.573278520589041</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">7.582937415695577</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">1.0422030586460678</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">1.6177163641778232</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">1.5289132765482478</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">1.0380662783934955</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">0.09737019421007029</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">1.1810845016328102</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">0.5101220010850573</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">0.06362847814316211</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">0.08618352228576555</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">1.1814082584563232</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">0.5387505724448338</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.5225838401401852</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">1.181844842821564</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">0.5886671172201572</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">1.0700843824690471</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">3.5390006151675184</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">0.2525504955898268</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">1.6129184850652294</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">4.563868931009898</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">0.5278217991073467</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">1.5525995956814178</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">1.0649814152126797</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">2.027542567267159</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">0.5138051316754613</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">0.652991193546163</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">1.167328152858836</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">0.5592749662069768</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">0.5796034282981996</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.19449885730030125</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">0.16484956861395275</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.5326055717390813</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">1.1698231146285063</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">0.6721395195839165</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.6112074086027836</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">0.02919368089966626</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">0.11018736526230745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">2.6736665681857135</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">0.5506502065056484</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">4.0520188686996015</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">5.559300881287547</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">3.603056001633776</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">0.02437178190890321</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.04631081833381267</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">0.5778761438150658</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">1.1967196679341965</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">3.023460886265388</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">0.5693470832312637</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">1.0889762056845567</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">0.5299915112518028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">1.0245422993126518</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">0.5216722740864367</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.5783335086900356</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">4.051282999366014</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">0.12897004668299422</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">7.056937315249413</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">0.5813234343466179</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">2.5913743049173408</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">5.578991663181188</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">1.0591192450346496</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">0.5042742369648956</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">1.1044874065275077</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">0.5762760132454752</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">0.0028046535907415336</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">0.07298876310765018</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">1.0302681225260826</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">1.0734698304719783</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">1.0212609317302719</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">0.5211635630947792</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">0.06130626767467753</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">1.6805801759940389</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">2.108287249900579</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">1.0539319066168715</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">0.026891609378786395</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">0.024298172514310233</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">5.5013495895713795</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">1.0458837125187526</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.04240662665962247</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">0.15550191716962639</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">0.025033785725271523</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.5161047668613823</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">0.6442362004255362</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.508658640383591</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">0.5154548588586534</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.6832745972191498</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">0.5207933621112768</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.573083837204062</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">0.11903107326838316</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">6.062338625168995</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">5.02550632336246</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">0.5429662540844632</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">0.1974821502475418</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">0.054365603747864935</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">1.0591679529403906</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">1.0050227358699808</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">1.0439677529295908</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">0.014748398900845325</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">1.018927865883431</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">1.1130148808847957</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.0563965969447254</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">1.0556661641572926</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">0.13814720608216097</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">0.5744772280596344</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">0.6247911540700022</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">0.713214340326841</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">1.0265061586546207</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">0.5547932466805837</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">0.08461415001706914</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">6.081324159513512</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">4.669568347151497</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">0.551781814032637</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">0.5461002643912319</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">1.086776969515477</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">1.1782462976478585</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">0.5581768655820093</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">0.07071833792202122</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">5.019953574151778</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">0.03749277628282406</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">1.0392551050536358</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">0.12681245184939344</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">1.139630495257875</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">0.5246076198233649</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">0.026563402579080287</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">2.0861630029058325</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">0.5753485707290609</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.04812334196470028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">1.1063252615292551</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">0.6812719528880065</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">0.5625012478346814</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">2.0484698211890597</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">0.07082202541910293</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">7.5182172730449315</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">3.061294032351937</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">0.5871586608214918</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">0.04709569423924026</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">0.11818125875247482</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.06460426447097033</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">1.1352088334852097</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">1.1097894955556133</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">0.5912830617004938</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">0.5807606329521702</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">1.0854784897076035</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">2.6407200360802627</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">1.1465557788465592</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.7160969937620014</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">7.532427715081396</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.5289899968545736</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">2.5168447266363665</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">0.6063117845333523</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">1.1765932910240222</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.5211524742702874</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">1.043579539875551</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">1.0394337485051715</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">0.523620421302368</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.0981545002599713</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">0.10097175964893214</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">1.2325686676753191</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">3.6094376970433206</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">1.0328613404714158</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">1.1349129965159794</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">0.5279831566524418</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">0.03055776702372378</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">0.6236441403563745</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">0.08955204391506712</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">1.0436913288893266</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">0.08238402503675114</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">0.5060762299165094</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">1.1030649845819283</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">7.582123982586074</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">0.11893690746255892</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">1.162894720264897</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">7.529702520588294</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">0.007108202475059052</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">0.04858444673157173</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">0.5462078737102215</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">1.1146961821887507</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">0.021471442032069226</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">1.1223249970087628</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">4.636076463243383</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">3.0129247035741904</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">0.5218640642095977</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">0.5753524466599295</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">1.167260876152318</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">1.0196496509196151</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">1.1261052316871303</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">2.037249889639486</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">1.0604212032171432</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">0.12815943869969673</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.5053186498338725</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">1.1156523087265156</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">0.6144614370127259</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">0.5398758509805438</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">0.500897147208521</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">0.6376166639316987</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">0.6784942870099208</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">1.0834008312725891</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">0.7143449589516845</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">0.09596699119861028</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">2.532119731891239</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">2.510488013141653</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">7.028898662882636</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">1.0387122638601947</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">1.120097286456874</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.15262794260686383</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">3.568647546696027</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">0.6631574560008444</data>
+  <data key="d4">2023</data>
+  <data key="d5">Year 2023</data>
+</edge>
+</graph></graphml>

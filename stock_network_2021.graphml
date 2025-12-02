@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">0.1358037835077402</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">1.074528364059138</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">1.017352878766031</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">4.565945642132987</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">2.534184263587602</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">1.0199195021071432</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">0.5224033231698094</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">5.579633736803492</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">0.5605222899780491</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">1.0342434742682236</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">0.0203234860365682</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.030925842435218048</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">0.5861661417044753</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">0.5338923237183486</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">1.055022826516241</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">1.0271810581145158</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">4.107208746323438</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">1.0607424106859882</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">0.049809091214761354</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">7.541495447713148</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">7.059871019922089</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">1.1639532090695663</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">0.0066507433551443165</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">1.1482026037781201</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">0.07190965787797854</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">1.0304847891193778</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">0.1295888432380961</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">1.1356948600263446</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">0.058952297496768565</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">0.5283999285211789</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">0.12027714248984946</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">0.5147528884881722</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">1.0060773859540542</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">0.07120396730999663</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">0.014709909461978553</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">1.122395247417098</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">0.5913310023800489</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">1.0194249739904213</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">1.0120505229880108</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">0.08797943304184974</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">3.5862735222610342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">0.5613838742516948</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">1.022124673349055</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.5725564129431981</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.04449993472791204</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.5299897028053545</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">0.03916689942518925</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">1.019146793502568</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">1.3270490108478792</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">6.018695844769974</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">2.579454508603519</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">0.007029973820343502</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">1.1375568755879064</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">4.1997416542539145</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">6.046272054077619</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">5.646412553582188</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">0.6830854703116436</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">5.141497374570674</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.5999703630845983</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">0.06935309822649835</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.0790788468768938</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">0.017051205595184506</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">7.504029573795667</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">6.563281499948808</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">0.024852409801949887</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">6.004200335847217</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">0.5191974328889452</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">0.5848236196359468</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">1.0401019311952227</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">0.5902510013658562</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">0.5174057732112256</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">0.7312152386267492</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">7.050652436189592</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">1.0304527929247602</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.21101563789039965</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">0.20031716153091642</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">0.6003695080461113</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">5.021627307741731</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">5.007160645310189</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">6.027252789602279</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">0.5303527857424393</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">0.056862779440015325</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">6.578262143350991</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">0.5385038914937399</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">0.11972599144883136</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">0.5618648067145077</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">1.689365854959916</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.6295684076088925</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.04660652146824395</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">0.5207539094531619</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">1.0927604382581655</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">1.1393520693306056</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">0.006685702354278319</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">3.524872385324431</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">1.0135330443414612</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">1.0799335190545598</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.5573103898922621</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">5.588416171486497</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">1.0296821189280152</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">4.1012216235367305</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">5.562864914101158</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">1.0766563396704314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">7.028374101689415</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">1.0286228872279815</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">1.0875475804894323</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">0.65191824139392</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">0.14243852119915704</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">1.1037403400448276</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.5683224160834627</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.5388231236240865</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.6208751756291058</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">0.08508763137940997</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">5.592888671049524</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.555854465395265</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">1.1179094440670996</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">0.6237670738888841</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">0.5330039017559041</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">0.0645777667845087</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">6.718104519461991</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">3.0108830763459205</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">0.06923235097980403</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">0.5814935368511157</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">2.5190631741630956</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">1.0843717338957777</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">1.0264512474350749</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">1.1068264395851855</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">0.588285579361651</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">2.577929962309548</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">1.0178151285360129</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">1.2505496077892213</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">1.1123078170283995</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">1.0530898151962542</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">6.10805688686847</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">0.08155022623944558</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">1.0905261719346397</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.09384089000889377</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">3.634313812759466</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">5.030818639209284</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.6977889035263538</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">0.5976454846645349</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">0.682484913038656</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">1.033527959755903</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">6.509638675999923</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.5690489164448205</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">5.527336590676601</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">1.6804137211754944</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">0.0384240267756633</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">5.107720590140143</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">3.020907577359888</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">3.058636521063845</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">0.5843681106312623</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">1.0331342325628554</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.02484449411105479</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.044796233735694566</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">0.03502439522733226</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">0.5265680525336062</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">1.1990820684266528</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">0.696073429892274</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">5.037576559654919</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">0.5057105604391314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">0.6269785033122439</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">0.061529004603124035</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.5376234808510777</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">0.6647645965279461</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">0.07001766940459517</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">0.08440745810118706</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">1.0632114767734095</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">0.5288978496351108</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">0.016599311712382686</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">0.005390035516885685</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">0.5496504862496572</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">0.05645743145326294</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">1.0156685991862455</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">0.7100158848378342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.6180218371576424</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">1.0627083624059985</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.6185049065766883</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">0.028321236047456295</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">0.09770842556149183</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">0.15566949044003187</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">6.513970099473235</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">0.5688332637457432</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">0.00940768671884272</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">0.5813668247969296</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.03259280889374161</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">0.14215660354248508</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">1.0614674138076314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">6.521739869133547</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">4.036948310363191</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">4.678899390628249</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">1.020174571220339</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">4.587150953652078</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">0.16215240736457004</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">1.044806502807423</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">6.610576389689779</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">0.5688305743031156</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">1.0749933554678452</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">1.075601788242419</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.059623923825032774</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">1.047687590210926</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">0.09533651021758964</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">1.0783419676876402</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">1.0171144910367003</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">7.53337296126946</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">1.5419067813814449</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">0.5731730684990521</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">1.0515888500689068</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">3.552301646748296</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">0.05777616412635293</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">0.5185065495403336</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">0.5030968904585295</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">0.10276999163937149</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">3.0808985431222067</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">0.057070041186595886</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">3.6136717296565153</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">0.5265511202739935</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">1.0301849242512535</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">1.0057402019050048</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">0.13274276417123285</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">0.6036568143263179</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">0.5736287682578763</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">1.0949241430717953</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">1.1278694853232822</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.5769970868288149</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">0.030351852142667286</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.5062565036829176</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">0.221326812956077</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">7.010973396643625</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">0.08922267847161838</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.17058666704311157</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">0.6529289881580845</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">0.11162425821056354</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">0.5347998571118967</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">0.2038825644749522</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.5107279232752321</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">1.0550929758166483</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">3.5492703710352806</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">5.579232482496033</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">0.09101643072407155</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">0.5256090937184937</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">1.0665648913403556</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">0.13719670197834888</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">0.5292123302836567</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">3.0485554233988483</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">0.6564801828394717</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">0.5357678492846042</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">0.012930316572399838</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">0.09848199613126708</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">0.16690409338456733</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">1.5582205640819864</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.10001101166877652</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">1.0458743618292832</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">0.23009632985841405</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">3.5385781534344654</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">0.6367200042713679</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">0.6087459161533838</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">0.5992221922460959</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">4.1183874096120086</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">0.6118783022708484</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">3.0390335463036084</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.01938844305430542</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">0.07069795501158288</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.018430879303662367</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">1.5121422868987342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">1.1462477492621035</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">0.07428585224615786</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">1.1217529795343344</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">0.5428986585384811</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">0.6312430187264251</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">1.0274413097020114</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.5276795522592311</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">0.07893537045538614</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">1.0548162281167286</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">0.12088423105734296</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">0.5707134721038021</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">0.25970625746679404</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.6430953252345097</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.0129443341650008</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">1.201214096072248</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">0.10883844001496977</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">0.042335688556804814</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">7.63668461613476</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.138311132137721</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">0.5160041404945903</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.08144475886268171</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">1.060265271777183</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">0.6351338849573833</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">1.22010474194715</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">1.0328905379335345</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">0.05421191033075741</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">0.5116771948268914</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">5.030435684399556</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">0.5493990481445143</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">0.21649994407979148</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">4.008030514378126</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">1.185697432844015</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">0.5276973595486137</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">0.07513496363101961</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">7.546707940284341</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">0.774611287179692</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">0.6654050044582598</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">0.5912061574536843</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">1.0460161491351296</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.1404565148748704</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">0.15884099792612677</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">0.5743122115990874</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">0.5562917529362603</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">4.542205345797277</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">1.1222920508118874</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">0.04624133056886402</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">7.602883744255513</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">1.0248858928041407</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">0.5463074810013262</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">0.6189022680704744</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">5.095786336094727</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">0.05231471864562615</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">0.6074741897954192</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">0.14933890187427923</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">1.0936214933124448</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">1.0137938056923486</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">0.5313558139413115</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">1.1130017867760746</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">6.560334462274749</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">3.156719532697178</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">2.550021045766961</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">0.058368283982588295</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">0.5240243586109312</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">0.5584384951503928</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">3.090845153506405</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">1.0141164140245544</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">0.08261535149117058</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">0.009041759987136733</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">3.0582936961122344</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">1.197491615930703</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">0.5151159492095024</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">0.07040699780281272</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.5059563766931952</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">0.11897095254616577</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">4.004196142369255</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">5.572559512951406</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">1.193654226333416</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">1.1047232229008588</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">5.142065816794806</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">0.18526467714952363</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">1.145317210819692</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">1.0404876472595648</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">1.5177100006770088</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">0.608362783823077</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">0.6223571242906496</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.0853982081181962</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">1.0021410131002673</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">0.5776495244528744</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">1.1404666827447665</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">0.6941080400869277</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">0.09749888890531813</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">0.07259192053870488</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.04640254957861775</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">1.0721380679923982</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">1.0481648945532493</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">1.0292768114376944</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">4.082174706009156</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">5.137286937895687</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">1.0189215523014792</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">0.02627868964091701</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">6.522753017027049</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">1.164937027754334</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">0.5771878652976911</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">0.5092199445851009</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">1.0931019171593364</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">0.03548521868520221</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">1.0471612792264349</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">0.5093458451166782</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">1.0755961437404344</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">4.501865275615747</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">0.6017971857595902</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">7.147635005061687</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">7.5120797052733765</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">0.5201158403787394</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">0.5153881726162662</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">1.1575606913071397</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">6.5609294010638735</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">0.5863922639203323</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">0.1572422158988017</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">1.024283314924862</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">6.595715268312202</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">1.0275976119295231</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">0.5798082670222597</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">0.010406918209102464</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">1.0800666989918228</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">0.04288901248994912</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">0.6254742503672647</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">5.055112555202781</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">6.5200278050758085</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">0.5543703928701548</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.10328945101528053</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">1.1123567222113904</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">1.0411954774050627</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">3.5831437314303067</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">0.010131121135676994</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">0.12236672240622763</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">0.5561980089655708</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">0.5847898723888451</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.059841736228291774</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">5.54585928242188</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">1.0701075710689882</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">1.025365351884365</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5456614614582326</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">1.0152945434912666</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">0.5299101742198145</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">6.0634373187169235</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">0.5337065395436964</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">1.0615804671747584</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">0.7025361466518727</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">5.019382547646547</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">0.5968149689425559</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">0.041443791523049466</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">0.5648437519731633</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">0.5154857556570525</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">0.7648019688806027</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">0.5688032025616436</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">1.0747605994796092</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">5.509627478536338</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">0.08379081754151803</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">0.5688138904034994</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">0.07910932427469</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.5409951996508447</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">0.591576898102071</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">7.043597107724741</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">4.000061170648653</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">0.029132555278440306</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">1.0695436160804042</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">0.09132685870183517</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">1.097447815156205</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">0.040071621073048694</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">0.724342443104317</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">0.5188743642126792</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">4.024003494206628</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">1.1400970630218097</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">0.03362893095562567</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">0.5383153347718684</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">1.0656055253959318</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">0.17980152064964391</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">0.5796802593560326</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">0.6409662174009841</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.09172681640238695</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">1.1069533616132807</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">0.5102997095736775</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">1.0474800794992907</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">3.1420821950914495</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">3.6106051949730955</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">1.0551776809332436</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">1.0596390279939414</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">0.6891030045916317</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">0.06424600468488857</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">0.5491942401626542</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">0.021275541733058127</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.11532004024488582</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">1.1177929569428795</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">0.10372518105853702</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">1.1228427213189658</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">0.5785486187339586</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">1.0219193017574222</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">0.6337911743818503</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">0.5675411315849332</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">1.1588236434530828</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">5.017541001043043</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">0.7310151606027413</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">0.6637189654801311</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">0.07382181738619016</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">1.0057699295057314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">1.0508674478349096</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">0.51916434083647</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">0.5143412243230076</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">0.6575273700959798</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.12238090355175126</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">1.2184833850398975</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">1.0974230871163848</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">1.015716182717267</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.623847612891851</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">0.5864174108354953</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">0.009693632895467104</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.057140800311544906</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">1.0386431940648657</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">2.6209591968543</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">6.568391709116379</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">3.094736393185339</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">2.103758892500718</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">0.18597222946898262</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">1.5379561120330558</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">6.111091910348708</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.6437352598764512</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">0.0008671018536247419</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">0.6219455198545412</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">1.046654776405013</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.5675441857101626</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">1.090105734872786</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">0.11001265885260046</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">0.5596217480952262</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">0.5124004934570959</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">0.5549499572258193</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">3.654755045805335</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">0.5185207230151762</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">1.067890242796053</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">0.5631644927759586</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">0.629600325620444</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">0.5444300602629277</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">0.7405405252412581</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">0.5411518595202911</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">0.5156717915417757</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">1.0675100827362447</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">2.5564367662702296</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">1.0407466096511941</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">0.1472166191957405</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">0.6169392965953574</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">0.5642092831040513</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">1.103968349721466</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">0.08397854647018971</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">6.023564480917732</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">0.6358944396691981</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">0.049273059981834774</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">7.521242871512548</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">1.1020196016669719</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">2.501514629751725</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">5.58244636400142</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">2.63966920375092</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">1.059276380801183</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">7.524552727399894</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">0.61278929802066</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.6134560877141184</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">5.512231816691592</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">0.6122880847408649</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">1.082156837937289</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">0.022957401376513694</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">1.0293028488628533</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">1.1057698145103014</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">0.5243623634247796</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">1.1657184301470083</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">0.5217458979379132</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">0.648951948535123</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.7164586750070631</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">6.556334758685861</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.0642227240529876</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">0.5291009165335873</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">0.12182456778782412</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">1.0075768942969163</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.12390721139341168</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">1.0250434714502727</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">1.282136451999094</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">1.0690972907469636</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">2.0341779930547252</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">3.5488936418296375</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">1.012628864403976</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">1.068134322176979</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">1.0251282436963456</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">0.03943279684721854</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">1.0187241086996128</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">0.020261303945389487</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">0.5956146551714055</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">0.5450121651786703</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">6.0048487151364025</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">1.0094102846173223</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">1.0724376803033486</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">0.7005836371795188</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">1.0305623688314232</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">0.5825576417179801</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">1.0450899053163587</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">0.5911043404622999</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">0.556550743923476</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">0.08157195779416901</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">0.06376759324110678</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">0.13051672477262344</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">0.006462012420397782</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.5135865159195803</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">0.18694196339141497</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">1.1753003061248697</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">0.1047602234926338</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">0.1003606654584516</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.5017525663888103</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">0.00919104003287786</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.6510834422843516</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">0.01903311519558271</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">1.1304313524815865</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">1.1135402320050019</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.029887383195874844</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.09426280836576144</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">1.0182244672245935</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">5.597415618538173</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">1.0254384505966723</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">1.1671963442174937</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">0.525313286454661</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">1.060621949914985</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">0.08107336078932283</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">0.04386434224070769</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">2.0599439549550382</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">1.1522298077005475</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">5.166195002029509</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">0.09409734305638845</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">0.6135654941701524</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">0.13637613351893577</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">1.0364026718663297</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">1.1619464893128537</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">4.583502951628466</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">6.566512214770567</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.000405912301317222</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">0.5845475887439571</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">0.05368457978846169</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.016397260187779476</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">0.5182570398863672</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">0.019528874582131896</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">0.6741070180764112</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">0.5969137906293422</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.5456841595770676</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">7.000339049825598</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.5396572384438161</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">1.0512978895066092</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">2.1095566778641355</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.528028272020875</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">1.0736344953922083</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">0.0929860331984419</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.04882114442891061</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">0.01629010970748072</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">0.16448971515098684</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">0.5555663415672939</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">1.0939494000179366</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">1.0818356052269453</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">0.5897636757659874</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">0.6033806012166901</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">2.5515905173990876</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">0.01939413999749528</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">0.1270121684749948</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">3.0315778503392314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">0.084414602563109</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">0.22565210776095002</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">0.5393565735397572</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">0.6171975183845059</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.00024056806520433347</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">0.030731809524387962</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">0.14245872883416297</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.236765596339784</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">0.7273131536796703</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">1.0886084499256485</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">1.0233309175350105</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">0.019687981585817537</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">1.0247259826478785</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">5.086725752129661</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">3.350846082628469</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">1.0448503072721342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">0.20578357587621374</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">3.634030535458345</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">1.0655490474039593</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">0.05028288534172663</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">3.026987213008829</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">0.5796584498741789</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">0.043279036426920776</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">1.044663147187477</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">2.1075899527006916</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">1.0257860879614853</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">1.0692282289255348</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">1.0452253784656242</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">0.0670684219364707</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">0.5897676393523537</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">1.0899969911007579</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">1.0993742748154613</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">0.023555850599987882</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">1.1359136660408928</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">0.5114345219764174</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">0.6466482091819227</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">3.511193670635102</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.08284660325992894</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">0.5631223667293223</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">0.5147306706601369</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">0.5619082507542053</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.5066463278454079</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">0.5751261186141561</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">0.006267428261189617</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">5.142240047243049</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">0.23191790545855498</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">0.3338112822780985</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">0.5203897179212464</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">1.0707514319784508</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">1.1229888559486958</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">0.07467408818233974</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">1.1775648361709785</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.7043416023918767</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">1.0361773582452376</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">1.5621979734757647</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.5186536545535152</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">1.0616922985039765</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">2.113524188748551</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">0.5014613991161924</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.6430092084632104</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">0.5225786964699441</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">0.5148412701502828</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">0.5026046241698228</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">1.109931592706112</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">0.6620402665028272</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">1.0072367007371539</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.0430186971552742</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">1.0426657524643348</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">0.5398961019783614</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.5946675417319398</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">1.0996522509896158</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">0.7153515529262077</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.05076597417744255</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">0.528378988708643</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">0.5892670813561894</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.5659196084979918</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">0.012484528666760733</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">1.0181170015810228</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">1.043491499034276</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">3.50571247436734</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">0.07886530925423861</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">0.6838039715345826</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">6.528634778445977</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">1.2095569539475501</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">1.2349549768587234</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.6044239884815135</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">0.07337106874006433</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">1.066057570781451</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">1.1803259601118055</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">6.59122116898011</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.6641887625517146</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.5181200147823568</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.5280786105857316</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">0.0836911677612623</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.6308974404243185</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">1.0668113789655376</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">0.6260782986005895</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">1.056626670365634</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">2.110733660558016</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">0.012893733263796097</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">0.5797392607016988</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">0.030382488384572574</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">0.5353689325570387</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">5.09856537762959</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">6.197899503757985</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">2.6115059768351934</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">0.7378402382364633</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">0.05022793836421747</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">1.037939754708477</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">1.1171849296997705</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">0.5821074369454293</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">1.0136359638993575</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">1.0239782825221697</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">0.06444887546554359</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">0.021881133444211723</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">0.21818221145118574</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">1.144514988998441</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">0.5569028419453138</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">1.026824853367671</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">1.0919898722784815</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.03773445015279126</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">0.6647528548428043</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">0.08581234916079261</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">1.0701600853519386</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">1.0034337371047224</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">1.0486128355500075</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">0.19641333879472223</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">1.0573839242314036</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">0.5692804516991787</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">7.564930115935192</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">0.06193643740801022</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">0.5039152589966663</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">1.0400763632783867</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">1.1408139545470948</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">6.060378979656209</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">0.7085108995595614</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">0.057801556222922594</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">1.2083265831709866</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">6.506256204274824</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">0.5547731830880275</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">1.1370302029573454</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">0.6126498677804368</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">0.05644337804648041</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">0.12313838739993233</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">0.06415241797078342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">0.19072937652914262</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">0.6300674071457937</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">1.1246857988542738</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">7.5203833658898995</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">1.0581904421950366</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">1.0841570708255277</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">1.0198170986375867</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">1.1312946808646676</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.5315627302891668</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">1.0458854731234921</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">1.087957617778776</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.07257674453628568</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.5676524739229705</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">0.04224905454843469</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">1.102885174405043</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">0.5709935003200781</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">2.6576856198978382</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">3.023853743519901</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">5.527197643229978</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">6.6584647817340485</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">6.746003647413524</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">5.599850899402086</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">0.5594222610566122</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.6838402405213162</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">0.6191083256051123</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">0.033048574384923965</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">3.0160257448813734</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">0.11498835761935115</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.5642637739522562</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">7.046445777681378</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">0.5437028823500694</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">1.0048331717722947</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.17968081264941774</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">0.5150567651163271</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">1.0626144655990803</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">1.0041113888399202</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">0.5268676471126971</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.633098737464456</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">1.0087890972522406</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">1.0681877874507417</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">5.511107158048168</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">1.073665901195842</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">1.020060876189795</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">6.005165080423503</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">0.08926201757996859</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">0.5148390997978828</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.09179558174761303</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">0.5205551293434355</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">0.04408646772300406</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">1.0068295147457573</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.5902050251265756</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">1.0324682467358166</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">1.1116350738985692</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">1.08432216422174</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">5.240344492922272</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">0.0018267053643294946</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">1.0088921714289978</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">0.5076007335964245</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">0.5172131252928345</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">1.1186448450631432</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">1.0735776967637176</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">1.0051684662446458</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">1.1253716937440248</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">1.0401210706819937</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">1.0643445739131685</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">0.06647910534267515</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">0.22291733977111333</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">0.5989923097148995</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">0.5597491267981645</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">1.0233429139196955</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">0.551323805045052</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">1.0044124998930033</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">0.6258710680575562</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">1.0351758576088876</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">0.6193365801056723</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">5.634007261998692</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">7.6246128782934495</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">0.05934515673735002</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">0.08299952283927846</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">0.023020941413459207</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.6090936288017332</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">1.022839686893287</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.17952788554324195</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">1.098484578352119</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">2.5826408827980876</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">0.1595020311609093</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">1.536251312928312</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">0.5810477819121229</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">0.14495070145553568</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">0.029264161694183062</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">1.132758402038672</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.6901129511729578</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">0.04213362208905741</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">1.0692529707164595</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.6171597282919643</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">1.0138782460647724</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">1.0321646407140739</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.5680334882378719</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">6.613459895978186</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">0.6059498479468567</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">0.05870482018013745</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">1.0122082613886856</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">0.08528165226821095</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">0.08420432438727068</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">1.0522705568895288</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">4.511609181193536</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">1.012666642859598</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">6.60419912157373</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">0.08507172532460285</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">0.09672323217580431</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">0.04668568583047501</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">0.08580397368492351</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">1.070187007699896</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.044285535012002664</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">0.04217910769195292</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">1.100435854851781</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">1.028024590290501</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">4.517032134131011</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">1.041410735245553</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">0.618713904129582</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">0.6208083442219681</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">0.5884416236395147</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">1.0876929105130289</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.5936683512220533</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">1.0246148559792958</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">2.5426296538737874</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">1.0469427503998239</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">0.5908361969731067</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">3.116417782032991</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">1.0952842386266755</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">0.003305703680808968</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">1.1516120507915568</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">1.0244015627638636</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">1.1093775144874614</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.04580592339034849</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">0.167146905172547</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.5786376594168138</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">0.1931016911332194</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">1.067054627006057</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">0.0504593653216053</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">1.0517887252345428</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.5315316002077675</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">1.0202798679511489</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">1.0382079963295394</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">0.0421992781476818</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.5358250894547324</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">0.5624542950205736</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">7.064560576300087</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">1.0056253385169514</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">7.501363855586805</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">0.0878320693217412</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">6.540608488506714</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">0.5983806353567365</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">1.1141399112860577</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">0.05058810232902026</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">0.5678338830492944</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">1.0046169868725587</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">0.05505494016357187</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.10375105943253934</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">1.1167867763401103</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">0.543453268332596</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">0.5305027378823729</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">0.5012032916586435</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">0.5681462985340003</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.22102077791299013</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">0.05840047076529705</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">5.027813547665496</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">0.6055356900839369</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">1.046406213844425</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">5.576545596422949</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">7.038145708869803</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">1.1124690233091832</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">6.016868880288092</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">0.6244131350149839</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">0.6253739681026007</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">0.08018978921855001</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">0.6920163558898456</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">1.0341012402468552</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">1.0479999373422892</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">2.511210388001708</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.5206142502270955</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.5674389488295826</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">0.08983601556892327</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">1.008960941700551</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">0.5930841909977022</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">0.6343750476782091</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">0.01605781938888472</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">1.071666191867769</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">0.6360143076676718</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.01506528837213795</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">0.04549106416384551</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">1.1786414029614842</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.6378993675544522</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">1.0695998872289472</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.5234347655857954</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.020925815264674942</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">3.662454361108263</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">0.009796956182586119</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">3.5992447869591055</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">0.569154777862872</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">0.571919573758232</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">1.1482969894447645</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">1.572605073856099</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.53638343262877</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">0.055000259814203235</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">0.0043014830252546</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">1.0211783477463712</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">0.10115840996215494</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">0.02719695609840402</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">1.0510448002916115</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.5140866848849144</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">0.1164356030423179</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">1.108654936600727</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">0.5347493224588237</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">1.103384921812066</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">0.6045862639831538</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">1.0003037013084137</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">0.18957119225253427</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">0.5498259178740236</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">0.15382583537195893</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">1.014866257120841</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">0.5476364238816297</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">6.624701394091771</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.5386205058312852</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">0.1832701346684972</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">0.5093041236474044</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">1.0857679204966961</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">0.6093383538766456</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">1.0427796969498038</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">3.007179492247059</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">1.0185500788958737</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">0.09707201606221803</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">0.03739924998601831</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.1253706795614753</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">4.060569943448249</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">0.0102146076485455</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.5693253071094266</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">0.5954158675329073</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">1.177569878792429</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.05558477029390543</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">1.1466890089703283</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">1.024490224947818</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">0.016657304658616208</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">0.5621010361818103</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">0.5851514617858807</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">1.0063760959123975</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">0.6112987588564995</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">1.0307107102055124</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">1.023887075571385</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">1.0528574113217406</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">1.0574494612767165</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">0.6083841240543278</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">0.5995303082536911</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">1.047129720608153</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">1.0252217419496517</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.07630262646942926</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">2.0293112178133015</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">0.566192118907604</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">0.5243903413758382</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">0.036125950734399934</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">5.56128017111286</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">1.5114406580023667</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">0.504073363298742</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">4.044522469185448</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">1.138516971654637</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">0.6088380066048791</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">0.5212963121453901</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">0.5447999479403592</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">1.0096113514162164</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">0.04019627386915124</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">3.0552793926101707</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">0.024665860988023303</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.11258442337107663</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">0.5708127724338332</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.5692212000473784</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">1.1046514386272064</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">5.563967359560382</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.6203029712995115</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">0.05166549961133287</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">6.042962288170785</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">6.045508895723062</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">3.022658037859976</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">0.019102828074579567</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">4.030154004628589</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">5.1764821413585205</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">1.0202416816508977</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.02629645518702601</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">0.5766462955289907</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">0.11227909898928215</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">1.0339212787939012</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">0.5154949622499945</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">1.0603289220079177</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">0.5185771447082299</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">0.6408979141778912</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">0.11765741951612957</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.02013682377893036</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">0.0996923362831539</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">3.0532368075672074</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">1.005012030345805</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">3.5590638123277776</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">4.591348533791118</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">1.0569019539921345</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">0.5424365494510427</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">1.139979852291941</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">0.0003062285031045871</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">0.18087566460370624</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">0.552628550060724</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">0.5672591638642104</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.5082342207796235</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">0.5234597362817931</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">0.5379780009685057</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">1.1729882326049896</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">0.5865180778823446</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">1.194388276938021</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">0.07147524845956146</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">0.5653197626079065</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">0.023393755258487543</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">0.5687446614402449</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">7.560512925977498</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">0.0454016530611366</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.017726225800111118</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">1.008406513261886</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">0.5177136531743307</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.057821310746263115</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">0.6845913919783158</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.5370020533077284</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">0.5760859880435976</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.6330862366625154</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">0.04503277689726927</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">5.037008490082958</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">0.6193478366075413</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">1.0082130333309054</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">0.5564604823361047</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">7.501923900397822</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">0.04572188141637514</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">0.5298116101842094</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">0.628130566273541</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">0.18509382813139244</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">1.2292116357034006</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">0.14286968161432137</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">0.5220653941364584</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">1.1520819851233863</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">1.054928476725074</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">1.1146259096457816</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">5.552056103135607</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">0.6137821922905358</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">6.528872456152203</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">3.604379495346767</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">0.6330857986501047</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">0.011705587647781776</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">1.0076012101764988</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.09058766780569419</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">0.04399466422777262</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">1.0081881933487202</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">1.1625026583877711</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">0.6123595844859764</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">1.1064762833453918</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">1.1002572309594618</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">7.690800759895833</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">3.0930946671295834</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">1.5536755414428405</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">0.04591269936054089</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">0.523754200056218</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">0.5975555206747067</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">1.0694314265910345</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.1358363895880506</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">0.0002136543307753291</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">1.0526522144739907</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.06943620570743178</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">0.10578048999421633</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">0.0948164662554365</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">0.5155650962765693</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">0.5059067976023945</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">0.06293424129236051</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">0.5509299256184073</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">0.5678754531845628</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">0.6148149840062228</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">1.002065417279528</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">0.6169234948496687</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.53238136756343</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">1.0347019759620126</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">0.7485266504618444</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">1.053878502917254</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">0.019852749113034925</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">1.0341414796986763</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">1.0584680365024643</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">1.06468226336117</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.6690539158611944</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">0.07984764701011267</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.017053628083457183</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">0.7152793819209392</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">1.0508163157953787</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">1.039585066114894</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.6503055027690066</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">0.5043132640134798</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">0.588103792805929</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">1.05161259481405</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.5717253230817594</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">0.5539766952097394</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">1.0963265095325185</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">0.0363318257524689</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">1.2059585460475613</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">0.028086803622935485</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">0.7117197069090105</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">1.1365091189607766</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">3.097854483451</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">7.03711236909947</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">0.56749358653282</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">0.6163763666053451</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">7.621274669136189</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">0.09807458512888478</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">5.568754345981156</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">6.513006493195035</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">1.0756536350753114</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">0.5911691997995535</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">1.1721617924099688</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">7.001674033305923</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">7.684988399115845</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">1.0498054653145434</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">6.0991706186837105</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">0.5406598816310004</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">0.13141584107412468</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">1.0267723746864745</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">0.054067002689409456</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">2.129244020819816</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">1.1156203476298778</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">3.0033820058911904</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">0.5202196662588783</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">0.003442430427177317</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">0.5748165830158276</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">7.506974705447298</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.07863216185001573</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">0.5764540946997717</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">1.5287756405448174</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">0.575498852008894</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">1.0476863329852342</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">4.130034568138176</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">0.001304206762427904</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">0.520714430404729</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">0.5942105773526054</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">4.080561174378566</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">0.5173387616343182</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">0.08239326110239702</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">0.6195712601034475</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">7.7034191921986315</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">6.115319548562727</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.6085619251214236</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">0.5480666938498303</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">0.5062715877854314</data>
+  <data key="d4">2021</data>
+  <data key="d5">Year 2021</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">6.545687571346677</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">1.0281045317376936</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">6.52371272405489</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">1.1674949722003727</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">3.5416636589715056</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">3.1655667012339057</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">1.5239175112664927</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">7.52013679618891</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">5.031535345931532</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">0.11758869813311452</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">0.6109667328307995</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.6808865255276251</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">1.004771213498167</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">1.1438575060237883</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">0.513375942755211</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">0.0654987298298105</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">0.02393659425130372</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">5.650228571712046</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">0.0008963660838219291</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">0.5078143891261504</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">6.021893963429734</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">5.002618778494113</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">0.09753215949597273</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">7.517016203271536</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">1.0783368470393335</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">1.0454234215575162</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">0.17500333323396797</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">0.635291302036628</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">7.525555782610609</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">0.5728064952757587</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">0.6157239167404176</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">0.56542884070966</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">0.11009257656848082</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">1.0947697261467975</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">1.1125022792199855</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">0.04391190316261622</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">1.0422516654147997</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">0.5474192651954856</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">0.5022633151919745</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">1.1648640451876642</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">0.014223169235955006</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">1.0344507681169828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">0.5896928232346027</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.6292056768820947</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.01616406547569348</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.09083852192163468</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">7.181288469827153</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">0.0569697561458651</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">0.5174100507322064</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">0.5597574631214925</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">7.632291423626144</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">0.6014780615364106</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">5.113827798918883</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">1.0045826198238594</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">0.018953572478728434</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">0.07205724567604173</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">1.050175464095838</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">0.13990969017848173</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.5904903812462869</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">0.6047336947067344</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.5271843886699239</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">0.610367887846454</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">0.5082237413047049</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">1.2364758996240581</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">0.06683632813013773</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">5.067000931701697</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">0.1310376232350565</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">2.0564080694207427</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">3.50578847934734</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">1.0937254266525422</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">1.2916163320568121</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">0.5568598863330828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">1.0997046127968155</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">0.5812292219845124</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">1.0149442989120947</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">6.525185454147273</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">1.5295626533650852</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">1.0734546604294803</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">0.11888195459219764</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">0.021790229196041084</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">0.6433570136148477</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">1.0531044080703538</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">1.1100989823937242</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">0.5906113114679062</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">1.0740542223713185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">6.031342892410306</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">0.16626888641464482</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.6073040022544294</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.5268414640554712</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">1.0367110518073042</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">0.5940373473090848</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">0.6510524664616416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">0.1034597852514692</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">0.15639391322048646</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">0.01870864149755017</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">1.0100246458386217</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">1.1365384382965424</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">3.02438388558369</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">0.5363741014138359</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">4.1659751329613055</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">0.5206349995709397</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">1.5345224954285652</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">0.5511996615230241</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">1.0396144373135998</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">0.09821960836398085</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">1.121072095317018</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">0.5538181792525579</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">6.544089952578749</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.5331753701050334</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.02489043124003022</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.5934406198010407</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">1.034776059627569</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">0.02838051008829318</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.23270207275865132</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">0.2144518447069188</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">1.1083732859943813</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">0.00265696096877786</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">1.1613310830265604</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">3.0508004992547977</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">0.5313003851946184</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">3.5443929649496653</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">7.00017356820526</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">3.615948673560679</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">0.5056729378607404</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">0.06304785647874335</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">4.041586428643456</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">4.613198437326672</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">0.534786867853716</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">0.5635475600993639</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">0.009862477075436684</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">1.0120746081707175</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">3.072545753225421</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">0.09755763538973061</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">0.6545163315737028</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">0.0014067932128279518</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.5233284971033252</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">1.086823395224392</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">0.058570587920202005</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.09376825515083634</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">0.20840131439692736</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">1.0829160965041185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">1.017811270693783</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">0.020394499696236728</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.0745459956752825</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">0.011421788264266505</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">2.0139613791671342</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">1.0777551836199428</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">0.6032298699539529</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">3.03047846954859</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">5.551920387090479</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">0.6298554032553599</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">0.7104168674319926</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">5.59136398369286</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.15750231726891203</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">0.5810004333296124</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">1.1379065600994436</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">0.023836583592858014</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">0.010127575009514495</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">0.19970108266124495</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">3.535289410001185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">1.1377059723831935</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">0.05142914644683535</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.030475349153882197</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">1.1429372025376328</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">0.6903344663256581</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">0.5458482460239376</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">0.06966514182674853</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">0.5559160739966705</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">0.5790766673563994</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">0.05218008191498364</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">1.0328311740319762</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">7.135243739561481</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">1.1882610639523576</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">1.0999340536343725</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.020170033005338782</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">0.5113773453977042</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.6000541458706984</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">6.058622873216124</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">0.08708342252147219</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">0.586726527051361</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">4.68979976928138</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">0.08725972982631013</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">1.0138049962980646</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">0.04032881476870318</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.0891805382875055</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">1.0933157811769103</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">0.5337733784569242</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">0.020255753082806267</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">1.0732956463733518</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">0.5321100676934581</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">4.0423011920864695</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">0.5395096195415078</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">0.5129595452484247</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">2.5045205729769275</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">5.549487534688626</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">6.161826136521017</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">3.6784557264586564</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">0.007929823670663938</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.020751280002655303</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">0.5114411242688685</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">3.5615005224135747</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.11021671589443056</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">1.0289256454422104</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">1.085142842429769</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">0.01376114094497271</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">0.6273095670435507</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">0.5650255721149099</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">6.075359679700977</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">5.547291698012106</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">1.0978392314910637</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">0.11713388158925529</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">5.0669313400104015</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">6.111739035982608</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">4.579546941283608</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">1.0225380768418517</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">0.5003852936552556</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">0.0031189185879955876</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">1.0146662538160416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">0.6273507658293277</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">1.1574402391212895</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">1.103337119291067</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">1.0594948689983414</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">1.0457947975021336</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">1.0208545084249792</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">1.1307634504077466</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.5544042008759948</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">1.0550149738900925</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">1.062319527025178</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">0.1629454879174195</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">1.019585751910505</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">1.0109993968000182</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">0.5497018373373413</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">0.026232335412837555</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">0.002509798504524653</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.12577762087006708</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">4.53858811747575</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">0.546887747163495</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">1.5551993912276625</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">0.017882816312148005</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">0.5336467139642239</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">0.5109340643944131</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">0.03883773931010731</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">0.008682828823714552</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.04990482786041387</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">0.5516057666588141</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">0.6207627662527132</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">0.5001838479906796</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">1.023286500951123</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">6.5777039770686585</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">4.019988830542156</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.7418366706309076</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">2.5571935244341018</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">0.5841736125466955</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">4.531451008579232</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">1.0064279107158907</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">0.025536900912970832</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">5.529911416191319</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">7.648122912533131</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">2.629789970157437</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">5.507020530401454</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.5343638239701769</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">1.004757828667369</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.029521233802895525</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">1.0362333222005762</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.5672724498761141</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">0.5081281549890975</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">1.015676359525921</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">0.030606660091129573</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">1.0059376341933586</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">1.0786026245497438</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">1.1233601534333817</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">0.07574437907915266</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">1.2001296422578165</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">0.5164536735408493</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">0.6190810235159402</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">1.0846050421023365</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.6271815654520633</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.121157985077848</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">0.6268566229078637</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">5.528063036635814</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">0.5081008952089338</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">7.556605936329988</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.004517267832623703</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">3.069567160408163</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.5128125374130323</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">0.6097356981313764</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">1.248455122438513</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">4.573847997775455</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">1.0997369720705075</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">0.5889964132047207</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">0.16388568479843232</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">7.6517230011946165</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">2.198059213404339</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">0.5332028337227356</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">0.5219364381997313</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">0.10794812254736245</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">0.5344348613508093</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">0.053784764601964595</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">0.19298952837805217</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">0.09207895016036514</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">3.0747978062241406</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">1.0777900615871119</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">0.04125822971398156</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.10128835935524934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">0.6376052622681706</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">1.0229473384422432</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">0.6437910948306407</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.11387319127633545</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">1.0230803998305986</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">0.5141557446677137</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">0.5111697339587716</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">1.101701103690172</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">0.5248081278813801</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">0.6296738751416863</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">0.5824323372995123</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">1.113343324630528</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">1.094030260626308</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">0.00895975318756703</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">1.072467940311524</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">1.0460638144069412</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">0.09741517759928918</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">0.10555934565515934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">0.5052076724702176</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">2.52559295579886</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">1.0988430472363138</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">4.5899840144049096</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">1.0304994320967311</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">0.5259330588448259</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">0.18166582600833056</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">0.028511677938428816</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">5.5421325994896655</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">0.5790056580787954</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">0.594716566126994</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">0.673594143117275</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">1.2070766999481537</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">0.03921518221281398</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.5488973628922974</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">3.6118955883461177</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">0.6203271075610148</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">0.5435148232301666</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">2.1735141200177894</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">7.0435392331161415</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">0.04059671230114042</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">1.0290821595462192</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">0.04030838412573134</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">0.7034184655071938</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">0.5513688537411637</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">0.018416676112490992</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">0.04685836638559956</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.5889974770042659</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">0.032654125952895616</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">3.6138632761032974</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">0.5665577975703342</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">0.5197833171102718</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">1.035866326446807</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">1.063428875862329</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.06049798399801914</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">0.05479770904562122</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">0.034588499343605396</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">0.023523132491176185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">0.022666006727295577</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">0.6589756501628388</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">0.19227535314955682</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">0.0656000814592968</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">1.0934399492576357</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">0.6127962769895788</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">2.6308502442820516</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">5.012989459105647</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">0.5078508004794383</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">1.1904234489547934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">0.2634542982816286</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">7.528899176107597</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">0.7350143409396273</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">0.6010235332473871</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">1.1094179500805321</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">0.10761218548741046</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">1.7375416352270332</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">0.514392692416699</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">0.5840074572184134</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">0.5685460705795649</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">0.5143471508118258</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">1.1039343778954342</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">1.0390386436441479</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">2.0064066353653502</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">0.6818102699567997</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">0.7531995789044481</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">7.52403854957835</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">0.044283610507564054</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">5.041609243432541</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">0.23251832181161686</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">0.07047265264395094</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">0.031690176394004864</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">5.607403350222335</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">7.656307402064339</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.009921007048055918</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">1.0908710094382872</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">0.5375428982544858</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">1.0273038077253078</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">1.006703436564936</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">0.5299958576201051</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">0.5201193094303325</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">0.034476919313332466</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.5238609387900862</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">0.5614697663214007</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">0.5133998524119917</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">1.6187331213517568</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5853097021535618</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">1.0506117679214455</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">1.2611500038756356</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">0.5787537426125771</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">0.6368684413085416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">0.01247215274256536</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">0.5067659593763091</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.18958666824100948</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">0.13584515356215046</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">5.155648753533494</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">5.571056656656842</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">0.6377662295712715</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">0.06432834168333224</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">0.24312379164570727</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">6.57893082274776</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">0.010327011817473282</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">0.06884181979756285</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">1.1413960184483907</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">0.07372238959864391</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.5014320922778148</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">0.5588260376092661</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">0.6318047675774526</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">1.0283993835387306</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">2.0717741133987144</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">3.567543333891424</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">1.0616397361887158</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">1.0020633322064678</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">7.637306848819444</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">1.0024546875320308</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">1.1302835814949375</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">1.0727095226942818</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">1.09050438286651</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">1.0343315097344816</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">0.5056655434895344</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">0.5703711716241078</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">1.100395594407099</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">1.1446123279868916</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">1.0198093142290823</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.029958230727666714</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">1.5079350731476289</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">4.071706542145123</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">1.1390488797706224</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">0.627781673245493</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">2.6344212331328385</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">1.047334159929278</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">3.14549806355312</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">0.5035031757016829</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">0.061751447903084</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">0.03809562199409996</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">5.577470763130476</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.15197279075080086</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">3.5438208356721543</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">0.09015695348551157</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">1.0148385723298854</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">0.29432070376995906</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">6.08790798213578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">0.2010146259025875</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">1.1112174149251617</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">0.09338404538078827</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">0.045838156727445144</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">2.1977838839943415</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">0.06945685083040438</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">0.03526638977599477</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">0.012094422034251347</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">0.04345241644806444</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">0.1796985331109381</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">0.04137152892644602</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">1.1151397738884727</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.020630403599370222</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">0.5890341356628143</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">0.18723658979232533</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">1.0246134666562103</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.0032157366448022262</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">6.5306251710396275</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">0.03199730528050381</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.0021623186835121088</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">0.503560307011884</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">1.0432873741668822</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">3.536687747778426</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">5.00936090213436</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">6.572396518278655</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">6.52930112908161</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">6.088486368548795</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">0.1618187855742011</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">7.1811666117987505</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">1.1338793052873744</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">0.01888518555094841</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">2.1259659561629327</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.018615749722329177</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">2.0983292199053705</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">0.6693149633863813</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">1.102112769232037</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">0.21076106107594048</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">1.0706324648024326</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.5630281240535094</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">0.03242564746070962</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">0.7322523019435578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">0.5597069595958004</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">0.6309510143351416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">0.16078382155574703</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">1.0759534572906737</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">1.128549441754829</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">0.5027499415592527</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">0.023763065182665348</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">0.15725433096611396</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">0.1574211832938097</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">1.1967466927362587</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">0.008170928847123367</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">0.5495241170604825</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">0.06391689461364745</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">0.513078470625651</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">6.088503137983033</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">4.5300399934456275</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">1.0194108349404707</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">1.5053473762684466</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">0.6364205457756944</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">6.080974769161182</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">0.5255292876891355</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">0.5489860302880842</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">1.1264577794961208</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">7.119434576131198</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">1.1057151995239567</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.0003221236621949433</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">0.5601407788670661</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">0.11399701279100051</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">0.10369524532967259</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">6.561689856917126</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">1.0440982233308516</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">0.6431386561799026</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">0.5474684082491145</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">0.5047174905593997</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">1.144750629472288</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">0.5627098543116966</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">1.1221568636532406</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">0.014734705968311685</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.0479397179893055</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">0.198035417841017</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">1.010647319380078</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">0.0020075139784402583</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.05721716136158878</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">0.015662600790670052</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">0.5280371015638271</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">0.5117958014530866</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">0.199226579590921</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">0.009795478588028636</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">1.1173462376352328</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">0.5438250424708536</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">2.5752539296281594</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">7.026019838023201</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">1.0095492132783512</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">1.0108236662456833</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">1.1029223960012497</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">7.002560882963576</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">4.17217386410185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">0.5237172169898101</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">3.0633524999453186</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">1.0168181512566432</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">0.5005768583867554</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">0.003506629139947257</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">1.0023300102996322</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">0.5827427264778794</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">0.18400834893962353</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">0.05967463682896905</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">0.568602082506264</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">3.6336870532863905</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">1.1181816256383639</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.12441508565797821</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">0.113382459798557</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">0.542225853817401</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">0.1325462464588894</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">1.0933359012996209</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.004925103200444297</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">1.2794691630179633</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.547153976877381</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">0.7168264076714385</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.07066158228548311</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">1.0498749804277976</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.6165911259348643</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">1.2025696922171065</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">6.053471461522527</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">0.05089058138436407</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">1.0723615438955634</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">1.0537470882649116</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">0.1942865533813768</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">1.1587037134646385</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">1.274305184799092</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">0.026394428213562738</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">0.5340579087134011</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">0.03093935161653889</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">2.5819279280446175</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">6.5938514192084465</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">1.6162064802380232</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">0.03144362112375823</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">1.051261828482431</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">0.023086223929071645</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">0.06446557344322316</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">0.07688903113453799</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.5247461354720736</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">0.6389699252740048</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">0.5090424806294072</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.5077158377501922</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">1.0617348656033723</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">0.6082452523235836</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">1.178768309262571</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">0.3071237491834836</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.501230870997212</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">0.6369848228641075</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.5417627341354448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">0.5553362431403953</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.6001260015044889</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.07175023934102454</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">0.632677962039568</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">1.1092204895545976</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.006668599655670537</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">0.6028226300360403</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">1.0345669735906735</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">0.576058581526313</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">0.5084532996335098</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">0.0021581236760663796</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">0.5993178034932065</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">0.10952719790068194</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">5.5320383715360135</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">0.09092058021453682</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">0.21255542562488658</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">2.026245913262757</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">3.1610681537329426</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">0.08482634359857917</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">0.14259487345826197</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">0.029186087497868392</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.22728355770456857</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">0.5393919264266556</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">0.027245772181030956</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.6218135418438677</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">0.5477253807315364</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">1.059472529604987</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">0.5808014076713</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">1.0337432334857828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">0.09263547699118578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">0.6457170782092307</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">0.02515033565822921</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">0.7018635221294036</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">0.1083812796403894</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">1.0257110621798946</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">0.5461985629989776</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">1.0453679072689017</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">0.025828263160596453</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">1.0039121897181171</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">5.561661687697041</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">1.0559855799623017</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">0.657233650260578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">0.5677495444374676</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">0.5484707583131868</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">0.5097994488560424</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">1.0570596517299828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">1.023152271705985</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">1.0544003542746614</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">0.5002769348548313</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">1.0119215970256512</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">2.0483059126535053</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">0.014238831733554504</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">6.014821190216723</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">0.2567787649758181</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">1.0006429923059377</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">1.1720321981373991</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">1.0528368907994448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">1.0798803201480902</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.5470795962745805</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">0.021512933884395128</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">0.1708111328090871</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">1.111510297601667</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">0.5315212816683642</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">0.561584654189154</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">0.515065072662756</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">0.10154232414641869</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">0.562348966286181</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">0.04519252167008397</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">7.5010114550270215</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.5350050744602539</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">0.6122039398687809</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">0.6945320408742769</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.029357441000148397</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.5779155164581815</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.09340974183220668</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">1.031283894961575</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.04740087074422672</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">2.184161177069405</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">0.1067266277703865</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">0.6024150162952325</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">0.5597786454845304</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">0.13307346326111089</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">1.0840087554822122</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.0212645882199378</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">1.0820314089100065</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">1.5574338274086803</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.6429241687652241</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">1.0557537838168751</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">0.5880207568542586</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">7.583305901364553</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">0.21496740551490148</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">1.14674189054071</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">1.0754562560101295</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">0.5543944115285407</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">1.0524590437239592</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">1.0957150820470918</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">0.7577769726682322</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">0.16285203721216285</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">0.5008464633610398</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">0.5496377101146094</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">1.0249075545422464</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">6.702369022431914</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.5006939461202555</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">1.024741004379148</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">0.6124181999960432</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">1.0548032810889527</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">1.0174142922602019</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.6291289674449336</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.570699229380216</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.08228553013278828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">1.3194142221220824</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.0830969468144218</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.046732615519164425</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">1.0258856237431977</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">5.099925673342197</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">7.001043926386401</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">0.6198996077733293</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">7.0660721952963</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">6.055746153628683</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">5.045938291990134</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">7.199854750129836</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">3.0054282327201913</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">0.07042846266955173</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">0.5223365072222281</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">1.2550556240690611</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">7.076887703101824</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">0.019313837462931444</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">1.140710917909428</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">4.225121746489201</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">0.045552019040883004</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">1.0459670964563186</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">0.6492024340630784</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">1.0447046616514797</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">0.631276323273507</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">0.576318572653351</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">0.5104379489707662</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">0.3623456854140635</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.570115607628709</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">0.5626392667538723</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">0.06311859367450116</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">1.0301503164338157</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">1.0401902037101842</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">1.0184073968990999</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">0.08043842172685625</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">0.07219083725328668</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">1.0389841750872548</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">5.540539334836148</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">4.002802923210255</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">6.519534967730114</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">6.082934172364784</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">5.168782221127835</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">3.1478184985055098</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">0.5451075719189657</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">0.5507087201488607</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">1.077188979680034</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">3.6922132781416606</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">0.6200274497365904</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">0.5123030013778237</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">0.6106957345576842</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">0.5567260284215036</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">0.2468027139586405</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">0.08462647890949725</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">1.1364463498664674</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">1.0886748186803348</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">0.211095185693576</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">0.5384091577284014</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">7.505783964715096</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">0.06070537952310121</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">7.00756879300001</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">0.6951704284549446</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.6362410247972778</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">0.03724679014616473</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">6.058732561999304</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.018716224525125648</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.0497423035848895</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">0.5772499679097183</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">7.073339777681537</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">0.5519972687099179</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">0.027609786509153217</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">2.0242160349459573</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">3.6338030060201794</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">0.5275708648328401</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">1.1188086805985764</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">1.0761214260417638</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">0.0015399720463031457</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.06544041946880642</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">1.0812587940206453</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">1.0430359867762098</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.6756553959497754</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">2.1087550458443243</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.720076124626663</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">0.5728227194114589</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">2.093075913795578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">3.059856551286996</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.09208135420812132</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">0.11211106841470171</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">1.1934444337039631</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">0.05699435302140523</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">2.161054207929722</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.5801887939228927</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">0.5811356794722611</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">0.09311328347134051</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">1.164700536646314</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">0.04889923071399269</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">0.5553072754337833</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">1.0937737496413433</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">4.534899312448304</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">2.0008670419327257</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.54887142618588</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">7.63021628583966</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">0.6112363572051922</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">0.5080609612070073</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.5119318825238302</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">0.08239712846404043</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">1.021163142660598</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">1.0550308647462263</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">0.5924700375444283</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">1.0010489433092127</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">1.0828226303198711</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">1.0248282195014906</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">0.10910623616295188</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">0.01068356567360395</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">1.0991683060079416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">1.1266702468385663</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">0.042172679394076894</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">0.03942093911651696</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">1.0626542894757356</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">1.0678738585958345</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">0.08230235201407007</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">0.5876934663983991</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">0.016195182579478655</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">1.0244933073109128</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">1.022781737909875</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">0.04076253535553467</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">4.568273303522442</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">7.557505455794382</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">0.5213609491846364</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">5.594947413635945</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">1.1102156193698525</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">0.5325179889783601</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">0.09502392469776763</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">4.585673352651117</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.508270305109618</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">1.0475641233480872</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.5765669639858289</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">1.0444211180577156</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">0.07442043673705977</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">2.506690540687185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">1.1645274301590418</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">0.5689710990424928</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">1.1263130497263143</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">1.1930055170604246</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">0.5077322600993234</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.11313693092054113</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">0.15326871154492</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">0.6443218230227825</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.566114488504662</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">1.0819936257891452</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">0.7070913967472297</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.5125554996196007</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">0.05707994443872367</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">0.8101827579588041</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">6.585344107766888</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">1.1033573390886149</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">1.113649702612872</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">2.545758215884361</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">1.0042433094326442</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">1.0265718456516997</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">4.573387477220247</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">1.0065645672867756</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">0.5717952599205538</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">0.10361800272179147</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">0.5374751080293627</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">1.0141945018033363</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">0.009743198542751422</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.736172465313724</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">1.064153663703766</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">1.1314146730821792</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">0.022260197901760575</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">0.5586089183945792</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">5.038039746484146</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">0.5598056741381303</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">0.5327577857913504</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">0.04424922682789756</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">0.5836551568682345</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.038446868839347864</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">0.5922220746904722</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">4.514041891973317</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">4.017898235445419</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">1.5523872338143845</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">1.5675457763791527</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">0.5074290354865317</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">0.5390586639234789</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">0.5243739834926381</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">0.08891890796612606</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">0.013357772536904814</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.004377098440555604</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">1.0562113800036854</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.5671115216178024</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">0.5800644728146022</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">0.00961245678598215</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">0.5228912050984572</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">1.0756279921794802</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.5774186040603869</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">1.0845934850772934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">0.06672589423690448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">0.5384807688747704</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.5767436206878581</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">1.0202573281816172</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">0.02402286377163773</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">0.5037974613199436</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">2.5269869349393312</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">5.548619459080082</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">0.5407811580296712</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">0.5000316981787888</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">0.06961591681857193</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">0.03269247952649641</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">1.0802850432745847</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">0.06979688372052531</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">5.628601599142659</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.6347120638588799</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">1.021916196021218</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">3.027456642572857</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">0.5569042395708506</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">0.07196018338856423</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">0.027139763890972682</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.5947007222019102</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">1.08158406678625</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">0.5422169232516021</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">0.03963001915059959</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">0.06128345642042037</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">1.018825551281589</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">0.5543363499371075</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">1.0207487158435824</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">0.0020007321947481433</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">0.03350724113836103</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">0.5117077527319712</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">7.563943664935342</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">0.5127350688445407</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">0.09979651727165223</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">0.001770292151853015</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">0.09879222922228394</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.5026669191461286</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.03513823375066636</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">0.07247458533504665</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">1.0057031740051772</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">0.04353677492400097</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">0.5616676042432702</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">1.1578905293912214</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">0.11424831572647257</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">0.5496616425187488</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">1.1195890697257824</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">2.575839762290479</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">0.14098711235235617</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.013636659687234631</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">0.5100819527482432</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.0805028954740732</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">1.0582182086877367</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">6.507974302942816</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">1.5211260927127874</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">1.0734574298479773</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">0.10287151720466482</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">1.041958539672618</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">0.09513383197149292</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">0.535770003073232</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.03316431793046146</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">0.09730853738757009</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">1.0211196241290934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">0.6956681804383531</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">1.0336647458379589</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">0.7535972379695185</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">0.11185585929293747</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.5216807341959849</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">0.05130628076370404</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">0.10465845865332227</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">0.5130265219966393</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">0.05171336777958448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">0.5061364826311805</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">1.0226688046637595</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">3.5644001148003177</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">1.0979888343125799</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">0.5449255714876341</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">2.524642869208355</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">1.0957427359391267</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">1.0639289322012448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.027971838925087946</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">0.5291399331293021</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">7.5441528361326835</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">1.01339003492947</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">0.6245428392437611</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">1.0102027031267755</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">0.6009666223473544</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">1.1755947217728444</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">0.04810673918223952</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">0.5298855228957132</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.09896009565089196</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">0.5066111839604964</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">1.0492342647060964</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.06383728464423734</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">1.141386244205736</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.03244153469634577</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.15707706731832521</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">1.044668019579116</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">0.6571392036196533</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">1.0040580292512087</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">1.104173040012168</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">0.05920210420320578</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">0.11522265548365318</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">2.5767055997201926</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">1.0383384000874258</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">0.6068103745332766</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">0.5922071001289393</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">0.6929068357244328</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">6.090933557137562</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">0.08840841971934416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">0.5522303837227196</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">0.5836730978196316</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.5280757084654626</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">1.0232725177263429</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">0.007392591577904036</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">1.0766644705863417</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">2.090185093569105</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">0.6140268817763596</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">1.0089782007646093</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">0.5496644330952066</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">7.088885381666226</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">0.5579578886759561</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">1.0077959967749186</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">1.0967330312004229</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">0.0418976597438098</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">0.09254262493550515</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">1.0999512641113733</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">0.6241850816584518</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">0.06905191069856707</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.04133855243619182</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">1.1021426680706994</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.06527711224042902</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">0.025107873235668605</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">0.5415751987263692</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.03621020945820286</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">1.07469303714504</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">0.0977380845435679</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">7.765280565080558</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">4.087266008048599</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">0.027130049483242196</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">0.04039086156665881</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">4.528312767525457</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">6.510610700968492</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">4.025187940369945</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">1.020384419088758</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">0.09419939857255427</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">0.5791143095334975</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">1.1614128149225924</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">0.5239628591820356</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">1.0286759776322398</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">5.568628036748129</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">1.0803534965674415</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.08101113808407484</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">1.0209075228717115</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">5.573099398375007</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">3.0819599599410887</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">6.6498651171183045</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">0.5315588396939521</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">1.0628138529513556</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">0.15284695535949272</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">0.6202763043433727</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">1.0170970321008204</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">1.023881685428191</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">1.1152649311436702</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">1.014334474024952</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.02852703749243804</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">1.0749562725562627</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">0.06442737547699194</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">0.0024247487138234413</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">2.592704924323333</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">7.539034574550471</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">1.057080280172798</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">0.5483846870893251</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">0.5212563743382094</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">1.084858436912137</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">0.6653055558958558</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">0.05733905645073357</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.8948124753052333</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">1.0331571717872183</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">0.5932402166877037</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.012679756222726046</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">0.5869987344087799</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.6589875960981832</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">0.03918457781677039</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.6315458387996595</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">0.13330855623874355</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.11563213527403714</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">4.620797172222973</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">0.035913663267850934</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">5.566649199123586</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">3.063540155624048</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">1.2160490006215632</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">1.0657485167010028</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">4.020430119113873</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">0.04069615597453441</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">0.5454758773823443</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">1.071063937170178</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">0.004630557159962111</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">0.647727894043477</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.05874695157531903</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">0.5070733822493615</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">1.0829388701801685</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">0.6355254190273747</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">0.5207021390151488</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">6.5989318364586795</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">0.5223134887768938</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">1.034818837775579</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">0.5266392839619773</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.5458959564950661</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">1.0570750059307799</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">0.10608655361339085</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">1.109912248170671</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">0.6259246461897399</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">0.5213638857002857</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">1.0434768991623855</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">2.1033799257216823</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">1.079271114114575</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">0.5523674657292095</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">0.014707040800728727</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">0.12631000135210113</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">0.09891440550377302</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">0.5556450028812172</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.0791920495435403</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">1.0586606409683015</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">1.0778463772292401</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.07382358662947272</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">1.2078753376841682</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">1.005958920955588</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">6.047859562377516</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">1.1646174489533974</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">4.059893524115265</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">0.5886700591018649</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">0.08657530014034404</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">1.1948239646895835</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">1.0879032758335327</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">0.52183667632222</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">1.0403671110051251</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">1.0016621061264672</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">1.0080196167583793</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">0.016285522904438715</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">0.0895597812478182</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">1.0401668101515587</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">0.6429951550388339</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">0.10026216275890747</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.5247048494598254</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">3.5458528481727623</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.020815338455817577</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">0.1811031180413542</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">0.5561452294270175</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">0.05502021971571315</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.5159089532530388</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">0.547483447859383</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">0.5637137652899232</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">0.5951322841129787</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.048662045816598144</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">1.0582490865373546</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">0.5824432663019891</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">0.07816897834848988</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">1.0912965345372292</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">0.5497345406201963</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">1.0405894968246834</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">0.5582765649307673</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">0.12039076740117448</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">1.0162912406926479</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">0.08608292937945834</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">1.0368130828073416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">0.004804715624067652</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">1.0055076508420933</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">0.594181766516095</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">0.5461748229946932</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">0.5914188720638164</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">0.556676037860548</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">0.06109919040802439</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">5.57401273618037</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">2.0436623860791623</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">2.6515760117038183</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">1.0471416892683805</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">1.6377362611475597</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">1.1537173324133032</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">0.5544090047615828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">5.0740454160354425</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">0.6570310141476082</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">0.04901172406272067</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">0.5692527650299296</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">3.0176337447392516</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">1.0454841392968544</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">1.0388762184903328</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">0.5620678089659505</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.03602716484802084</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">7.173059820821062</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">0.03158356180447171</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">0.5304234916717829</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">0.10030416957949828</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">6.013070621296416</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">5.585373044175467</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">0.5518085947038072</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">4.53968809076355</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">1.061518547031493</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">1.0547649024993169</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">2.0143139612335936</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">0.5133239975331392</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">0.5874116849725093</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">0.5139292509404044</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.1932268424581406</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">1.0472178317952212</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">0.012434845033212797</data>
+  <data key="d4">2022</data>
+  <data key="d5">Year 2022</data>
+</edge>
+</graph></graphml>

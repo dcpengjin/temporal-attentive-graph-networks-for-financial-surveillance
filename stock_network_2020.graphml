@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">1.094641600759682</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">1.0200768790309285</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">1.0300529671406657</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">2.539011719324405</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">5.152768656116737</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">2.0763374365280396</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">5.517073604228228</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">0.10010712779182408</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">7.032983060604387</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">0.6399823967073752</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">2.063849867566359</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.5274342855004722</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">2.0420408351610178</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">7.010945218947439</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">1.0950453067950905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">4.1008673366872905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">0.7612774863774215</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">1.0943618752512179</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">1.1112957678876987</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">2.0524252780844106</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">0.5649539010915821</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">7.208096550756216</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">6.639168699957358</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">2.551725440633463</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">1.0114636165375637</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">5.547069678708201</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">0.01763357368585034</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">6.57656284560718</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">0.1357068884963143</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">0.5442793736712341</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">0.03900992421167453</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">1.2675177463419423</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">1.2836791466021058</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">5.643646655124072</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">0.5612503528274886</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">0.6084647882652731</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">1.0234058924671912</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">0.03207948725847157</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">1.079987176756503</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">1.0212585282256967</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">0.05563571583971657</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">0.26086420469444266</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">0.5839858195479408</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.6004175786783774</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">1.0225450172599664</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.5304982417031258</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">0.004327281378930597</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">1.1128262131183564</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">0.13454655725317144</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">6.523615557691097</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">6.59342949207809</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">7.076789323335195</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">7.63606487249229</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">0.5442483533472173</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">4.519690474628997</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">5.017436121089672</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">2.106108733200381</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">1.0509555118775387</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.0059851494578133674</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">1.060616496594361</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">0.07386728640468873</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">3.522493037927252</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">1.0193810253095306</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">0.10686568639649145</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">1.1106577073580468</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">0.0631963716803568</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">0.5492633924982193</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">0.06040993723042207</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">0.5998114759267944</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">0.6840864938877591</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">0.030874637955611548</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">2.1321266339656053</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">3.060172019968854</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">1.0500067299039009</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.1353469725987766</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">1.0808757870307237</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">0.6174620392874649</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">1.0023071322816353</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">1.0715391693951675</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">0.5610667281695303</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">1.1142547640013039</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">1.1093054533269298</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">0.059978668519069286</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">1.0426440112480488</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">0.01293680805300312</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">1.0639275117343625</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">1.0791474536123047</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.5000937400539168</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.5636572058042252</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">0.07357303594557081</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">0.6141217552906884</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">4.194680482665991</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">1.0403585163695457</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">0.5097011051974887</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">0.09702490079736314</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">0.6338789733147617</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.5166421378083127</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">4.5106547842065305</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">1.5123081020788198</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">2.7662044970292987</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">3.5666550016965437</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">7.664173623392003</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">5.553725063039909</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">5.094184379329318</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">0.6454324618134475</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">0.04789767577264835</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">1.1220923264976699</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">0.7267913178413217</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.5186045586413367</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.011663361389282336</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.12721732613026493</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">3.045131676458444</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">1.122533218569484</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">0.6353463357769997</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">0.5601787555216922</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">0.05483704644052311</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">1.0085794139742774</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">0.6298563409862307</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">7.090211422022342</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">1.1378909744929335</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">2.030602503726802</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">6.7991071666029645</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">1.0178604742631345</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">1.0175893897059187</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">1.0282246181507728</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">1.0529298650186583</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">0.6461360810176862</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">3.574040780643732</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">1.0057161113073045</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">0.014958944108009947</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">1.1083820406509346</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">1.087683522854037</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">1.533953061844871</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">1.1024845920389668</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">0.5975440090734017</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">1.1556658008835665</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">1.0292927431343264</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">5.021149700228065</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.6002054162776128</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">0.51046422233379</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">1.0405011776995075</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">1.0021811215627114</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">1.030040154054177</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.19870776837392784</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">7.059345723890925</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">2.1267895482167716</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">0.5958806300431827</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">0.08250572765774747</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">0.0023403029354408427</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">0.6148522689973</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">0.6055117294633751</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">0.5966483168907905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.514323846532863</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.14057178904396395</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">1.0007017874221111</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">1.0625607953770249</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">1.137602497565804</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">1.018978797751681</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">4.165031722877361</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">5.553139712879917</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">0.02341589077731919</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">0.5280038612406543</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.017988912373620363</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">0.04604786771718852</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">1.0709642594546922</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">0.002119142066441227</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">0.5055255204843492</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">3.664245659422025</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">0.5040862788017042</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">0.013441809073011683</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">1.0429225113886178</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">0.6289807626564463</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">0.06381080784569292</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">0.17486692558541422</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.5449304632679917</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">0.6027919681829734</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.037630696444179976</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">0.05017550855199279</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">3.51633224833248</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">6.121024652570929</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">1.0461391776608533</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">0.5517035012787046</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">0.6183029110736977</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">1.0514424854111108</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.0793839929346025</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">1.0378568803303327</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">0.542132043173232</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">1.5532178559363004</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">1.151670660457208</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">1.0207788337139694</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">6.5863543315601</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">5.642452423308493</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">1.020085721001259</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">2.1255615105073504</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">7.183639713928774</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">0.5600127195821016</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">1.0568177500005753</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">1.1326367046033299</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">2.531658705275759</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">0.5113899562012498</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">0.05599301030512295</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.5944737740037791</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">0.572262123648042</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">6.156995588311748</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">0.1650331415509893</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">0.5415160240906628</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">1.0473312390133733</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">1.0543526003667818</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">0.5117712972557091</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">0.023229948509304196</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">1.1275760725851764</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">0.10689641500744707</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">0.5201661015149573</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">6.061974429415993</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">1.003084477531793</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">0.5419401736188632</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">0.6034553239314973</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">0.11463605648844002</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">1.0056409062369347</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">0.07939745296104132</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">0.548627604190299</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">0.57983769868888</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">1.0014930668245545</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.5709532173927059</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">5.599099880944122</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">0.6052167688647996</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">0.10935091605985227</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">0.5965171024770024</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">0.03961650075856533</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.504753866882204</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">1.080410915864096</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">1.0280856454602183</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">1.1189252434851062</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">0.6141678864118604</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.0487898078110259</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">0.6011443995531114</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">7.506686996490066</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">6.554246693913565</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">0.5478884750312404</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">0.07540924724294333</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">1.1255202772578654</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">1.0984668251938927</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">1.0620684321728828</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.005285812424922885</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">0.07326988945469642</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">0.5127750926765398</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">1.0496048972482792</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">4.136561231570792</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">1.029517941284663</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">0.5609795134205109</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.6420836709203126</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">0.0729311599327419</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">0.5919180572864381</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">1.0045918092914545</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">1.044864013458294</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">0.5709739662196782</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">1.0842131113351052</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">7.569091563224384</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">0.0493653487381123</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">1.0738863111482666</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.5999649273465624</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">0.04046820530903455</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.009804125545739962</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">0.5947539565657427</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.033778266826769494</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">7.515979084080224</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">0.06522932837739456</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">0.509421000684951</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">1.1377377397921438</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">0.5851992515634269</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.06302535960159589</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">1.0209211410877228</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">1.0757262278024302</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">2.145059936371076</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">0.10972586752839546</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">1.100018782738927</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.7159254952137493</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.0046268778307066</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">1.0596131435604683</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">0.05874655764668182</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">4.116179323975352</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">1.0857177197741583</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.6669884771254242</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">1.0081535192592912</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">1.0928850942825996</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">1.0822736762031862</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">0.5290610474803092</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">0.5259261457744425</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">0.618185119377617</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">1.138921587662841</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">0.009243048856230309</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">0.003926750444809815</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">6.0793874939284205</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">1.1010201875163306</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">1.0010946148564155</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">0.034413860108267795</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">1.0656017522245442</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">0.1415874960262917</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">1.147581755984953</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">1.0017706909210486</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">1.0782718683142223</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">4.5319462396667545</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">1.0257635219741033</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.08056892367529109</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">0.05141713524614081</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">1.0803418072564077</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">1.0869862961116978</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.57326713571519</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">0.05975469750598024</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">5.523887277539991</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">1.0533342636518488</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">0.016616774644238556</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">1.1137407905654844</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">0.26062672807830894</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">0.5699009415883224</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">0.0054445612170355645</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">0.07577229376941802</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">0.6033391737784015</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">1.0540736505895878</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">0.6115269174202953</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">0.5170568670625669</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">2.563206993170105</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">6.5205074271444365</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">7.616232185464287</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">0.054840111203859516</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">1.1060415156621444</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">1.007358004973077</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">0.07137372983115296</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">0.5247628095727542</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">0.0479827565966241</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">1.0507474638980074</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">0.6321564508124489</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">0.6235694701806853</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">1.1163277392903055</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">0.001318338178126391</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">0.6274047512453137</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.07345760982256676</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">0.07090312087213806</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">0.20260550453056148</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">1.0092059479376552</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">0.014569773042654015</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">6.546654244285699</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">1.0550562032722204</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">1.02558421341658</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">0.532956473094224</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">0.5124755629641585</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">1.1882328512995866</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">6.535770465684602</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">4.088166074829419</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">0.03581900268457999</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">0.6322238060934042</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">1.0197631889338612</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">0.0044551358558999905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">1.0963561363149736</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">0.15651703810498352</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">0.5393897840048802</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.6811628658045858</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">0.5762996935665863</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">0.022017457362771466</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">0.569964335457426</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">1.0747883382771013</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">1.1213245599875707</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">0.15200827228392466</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">0.620598593053491</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">0.6920351826581908</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">1.2064005410102099</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">0.07472521015279156</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">1.1373985604406587</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">0.5327466367305679</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">0.5801724098267732</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">0.5129296446742464</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">0.06593324269128834</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">0.061614192747382696</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">7.153591107215338</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">3.6516565636986256</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">5.09635922156172</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">7.0317634573900945</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">0.5555427092874412</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">0.6512167243589553</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">0.5151549922106751</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">7.007798514107691</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">0.23191609994561974</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">1.1655533824901367</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">1.1036029863484857</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">0.6532703497951271</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">0.6041437549198369</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">0.6621933488497331</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">0.6473101169241823</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">1.1867965321894127</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">5.0735815494120935</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">1.1070449130936895</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">0.6988291701698109</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">0.5962314231925744</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">0.011870486185181151</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">1.0544257830265735</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">0.5121108491678205</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">3.5485028928645828</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">0.5575880826522996</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">1.0727628486486547</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">0.6097398604585886</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">0.5210110181322727</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">1.0168144873797904</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">0.017275517167543906</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">0.0037947167326236554</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">1.0700699032900414</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">0.6126007603027009</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">2.6335937639775127</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">1.0870942859145771</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">0.20416068299059975</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">0.029901098147909796</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">1.160375743971683</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">1.1760999789646547</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">0.5212538236206807</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.01888731093916634</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">1.0152247029377766</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">3.5010817654112296</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">1.0273886121783893</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">1.0636781577350711</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">0.07429056912120115</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">1.2209737735107857</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">4.025726478148629</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">7.010456104529608</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">6.502779720998667</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">5.561612602056771</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">0.5516024523301467</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">1.0746988584641057</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">6.5581466505022865</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">0.0003692895728705601</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">0.6714063872793492</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">0.515077183038693</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">3.624332340466344</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">5.547246801342465</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">1.0736340349912485</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">7.020784956266422</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">0.5278715100672999</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">1.0762519404243516</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">0.6546758031337006</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">1.1006951926393331</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">0.012607652506608634</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">1.0813641472706697</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">0.20531060486821887</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">0.5388609098833856</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">1.0394666061249282</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">0.1474830476897819</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.04985312682151425</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">2.067349315849544</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">5.003083010259431</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">1.098569651599089</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">5.036439675029565</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">6.093054132169557</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">2.0638657767939184</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">0.5073792062598249</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">1.1215139954345</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">0.5375766895086027</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">0.030797590489649123</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">0.19148698118888374</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.04109505029834145</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">0.018592006985628448</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">0.03478000753431367</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">0.16274141043625795</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">1.041993158159991</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">0.5347045690536331</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">3.0496484814333216</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">0.08657255842623474</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">0.6334182263167607</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">1.0671210010173675</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">1.0374677117976197</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">1.2962140470056212</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">0.5822141514981064</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">0.012790976538456686</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">0.0011835552437215492</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">1.1471827235978678</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">0.5168778570663268</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">0.11581130053833136</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.724626790338591</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">0.026389728806682198</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">3.711726071881255</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">0.013119747848161094</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.013222456054820527</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">0.034432880525458356</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">1.1370252734147168</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">0.06897056714509738</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">0.23600109694883462</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">0.5731729261802554</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">0.6489856866762731</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">1.0618952918435136</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">1.0918563812614999</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">0.5927626713497858</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">0.5887619464758274</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">0.2232013881782986</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.12323684852753869</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">1.0421031126963674</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">1.060656895778813</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">0.6633422734585446</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">1.0821576994994533</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">3.0447354378734897</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">0.5465010287817781</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">0.07176107602361988</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">0.06968061230754755</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">0.0037497059626744058</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.18763291152171754</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">1.1014795114430296</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">0.009313865009468198</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">1.0070960896576582</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">1.0192013798622392</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">1.0138216821654518</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">1.073345718537317</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">0.7369540554810434</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">0.5330069572785606</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">0.5033332104777246</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">1.0149672005638617</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">1.1203992586457852</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">0.04658300470551802</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">3.021945217613375</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">1.110290809182449</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">0.04567852970866585</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">3.04465779451968</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">1.197773202794651</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">0.5072012380488214</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">0.5100665374669435</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">0.5546144343805448</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">1.0581047510104025</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">6.512369270379976</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">0.007531240801318259</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">2.563878909938918</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">6.617111312437333</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">3.6338963390714603</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">1.0398213646187084</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.08666256053023524</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">3.0132151093440704</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">1.0475045051519818</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">0.12526966848750334</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">0.10251340803777492</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">0.5768695944873318</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">0.5114714971409349</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">6.003221286301133</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">1.0662807025491703</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">0.5055728741564204</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">0.6169734604180052</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.06941070038087602</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">0.06307073493675593</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">0.6131180229201236</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">1.0263548083224845</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">1.087406753438673</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">0.5476276883139081</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.03292127859013326</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">1.0476178788951753</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">0.005149250742184571</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">5.005219598449927</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">0.011426296018017848</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">0.12598298809864442</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">0.5154190823687084</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">0.07096290010063237</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">0.5127556882135584</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">0.07327655447449906</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">1.0945642603418646</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">0.5291018159250535</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">0.20083682838946415</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">0.5517949848031788</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">1.0961273909301028</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">5.036255227343813</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">5.573543885831233</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">5.558779719698176</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">0.00814949482500769</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">1.013689081912984</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">0.0706090130981405</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">0.6170710172623455</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">0.003943630658073371</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">0.14893001081077262</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">1.0286352947505801</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">4.532347577355327</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">3.1038337292927265</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">0.5043104604774699</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">5.069312886812249</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">1.2100387887922852</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">0.04823572432707459</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">0.0002610929411517262</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.10491430168440846</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">0.14501788329973023</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.03374758064454477</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">1.0908195505339775</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.585978086319867</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">1.0560582980407116</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">0.00735778818348676</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.5308437616218901</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">1.0299498266619342</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">1.0241340815237456</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">0.5236158787075138</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">0.018899479042420685</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">0.502985453738332</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">0.6170915298372855</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">0.6409264981511433</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">0.6327952033726727</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">1.081327845825112</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">0.5081071378060119</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">1.035573991068806</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">3.0409918740236233</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">0.7051411668893948</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">0.6871124740909531</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">0.8640811440239669</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">1.1561216834062709</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">0.5479676209644292</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">0.7746926726739221</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.09735768568773942</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">3.111965617239188</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">1.0812761997753182</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.09571678039613316</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">0.10134596051873933</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">1.0345941485130128</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">0.05333238333818245</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">0.008671012767792608</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">0.5238911466913704</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">1.06601465449303</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.11131279168341293</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">0.5750421920672276</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.67676403271128</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">0.6355261594783892</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">0.1091858015747006</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">0.05317111520184853</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.12198440675063175</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">0.5805325461723521</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">0.1622793426551747</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">1.107105758292391</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">4.566353442795653</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">0.038759853011118235</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">2.037762961478909</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">0.013668995554992491</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">1.0875672105939471</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">1.2433611018673856</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">1.0690614361199864</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">0.02556004121164208</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">4.652036253220229</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">1.0727277013491994</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">7.542262215960367</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">0.5468162443734236</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.5349300859001361</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">0.007166740157189206</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">6.555410541394012</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">0.16715910753803245</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">0.5144534989628989</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">1.0461547974720187</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">0.6186810342414365</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">0.5839928126196939</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">0.505195354481023</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">1.006806385327387</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">0.5341326987550045</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">0.10102661019167193</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">0.07859965470329468</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">0.1268771796018919</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">0.6371864230759812</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">0.5484184118922103</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">0.10790412288106017</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">0.5131562300459935</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">7.570906030333918</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">0.022955670924224063</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">1.0258675139326159</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">0.1268495169470721</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">0.5792474502109396</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">0.00011742024740634233</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">0.6096180841041392</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">0.5555429440670154</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">1.0903762149284282</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">1.098941229641351</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">4.530971583392457</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">1.1269025498143386</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">2.166817546694134</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">1.020574327235534</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">0.047879945000878416</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.03163424916570794</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">0.6241102411526762</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">0.5976285769182529</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">1.1062616596053088</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">0.5266189261667564</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">1.0418384477103364</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">0.056478783937254126</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">1.0852571809342633</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">6.540438240373962</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">0.014794235700956266</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">1.0185880036635941</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">1.1193451087548432</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">1.0055654316322977</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">0.5458445059225125</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">1.0053837983647327</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">1.0271769640727135</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">7.687105318610027</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">1.0473601873616056</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.09670310353902692</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.005495956507618563</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.10592564830202619</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">4.064620495768947</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.01022792969140214</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">1.1526839986465824</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">0.05386398968146707</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">0.020778204496137122</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">4.0585100482156875</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">0.5571127366375642</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">1.1750328791477456</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.219828067109291</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">0.00173113622616816</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">0.5969967835143658</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.1078097775206602</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">0.6243355301154472</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">0.6425599961687234</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.023495827127815304</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">1.1103765282258062</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">0.5881716576920664</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.025822863656714632</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">1.0896686043389905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">1.018879330670403</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">1.0061618455231884</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">1.0088992261599858</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">1.0570612233357397</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">1.0310284743617328</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">0.5025923271299968</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">1.1380756233738305</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">0.5227578502553296</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">7.6317441356077875</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">0.00711658060429129</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">0.5162153015728312</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">1.1288638024077144</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">1.089408144144153</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.01194988009104689</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">1.1044234393339663</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.0966067830452153</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">0.0200043107366604</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">4.1121752924989945</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.05154025828122564</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">5.066300392574945</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">0.0015478181494474152</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">1.0246253976875457</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">1.7400527721693264</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">0.6650370332554392</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">0.5818744712930456</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">0.03263617379017031</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">0.2190192982538642</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">2.1452374031764068</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">0.1820281382778861</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">1.0303404498830373</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">1.0323361503233548</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">4.064038776033755</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">0.11377161519784491</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">0.07430884802775702</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">0.0796432095148322</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">7.007619711969503</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">1.0190648832286533</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">0.5870516731533424</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">1.170697301964691</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">1.0331277183447825</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">0.09054710485228602</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">0.05738205670344945</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">0.6228092113973956</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.10680860643490425</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">0.014579554952355947</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">0.5031854297390038</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">0.09478220932956828</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">1.0160234302108637</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">1.1053390321444618</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">0.5281824314485307</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">1.0612281576449554</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">0.021780976024503216</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">5.204947865394365</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">1.0303273517754068</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">2.0877347718340413</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">0.568172678008022</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">6.601914891641236</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">5.656728799091895</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">0.08736085063399208</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">0.2028197597452423</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">0.03441769406725398</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">1.0090749983680731</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">0.03009876994326111</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">0.0368878998975071</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">0.06735104930928687</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">1.2098635935670934</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">0.6246091731783616</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">1.052065589008728</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">1.0445749883412834</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">1.029340472938233</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">1.0382126722326377</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">1.0317416858456234</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">1.019043576968909</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">0.574797401225201</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">0.0013783675739119684</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">0.11966488535332984</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.5406295413634123</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">1.033126240396736</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">1.1757830724449814</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">0.5372667705721382</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.12180827571961096</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">1.0351640102876525</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">1.0432166700443415</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">0.1057372903605232</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">4.536888464104012</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">0.1602751037538806</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">7.621562174776526</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">0.01592488711215689</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">0.5265076289189681</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">0.09985269225128518</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">1.0931619024792123</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.1461429935782364</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">1.087840967618535</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">1.0850626420696097</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.5229549926326483</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">0.5024264990580026</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">0.026570279502976815</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">0.06551452942260796</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">0.5561810968404259</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">0.20528289985999829</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.5702591953347795</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">1.0054507883308421</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">1.149859728260132</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">1.1664338207928497</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">0.5706290395390905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.6194622138421554</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">1.1192553638614127</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">7.791896372366793</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">0.0028092956118370522</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">1.1551292576286043</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">1.01036446480047</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">0.015189006860280855</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">0.6079895804661332</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">5.513065073318738</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.06955121225096271</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">1.092782261642444</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">1.0251600537510923</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">0.5492191470509786</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.5273881674367629</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">0.6047081892229572</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">3.6979096863595857</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">4.126383002717548</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">1.043580840044308</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">0.6335267275628367</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">0.6001546675303252</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">4.73581036015311</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">1.0656309157937869</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">0.5002104697124956</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">0.6347432401285642</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">0.11720327115890705</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">0.658867786073793</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">1.0350599498581663</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">0.0604061928464359</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">0.11304360224597305</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">1.0166526911586842</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">0.5533744933920145</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">1.029648776489575</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">3.061961164103664</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">0.5101151095174685</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">1.0941396154667378</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">0.5165905425233009</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">0.5112751054828197</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">1.0559752410778305</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">5.666894105652569</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">0.09189666362455302</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">1.0646304743230124</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">0.5570439554463613</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">0.07047325206856991</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.06737636838547446</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">0.04425922065070049</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.5255551640905325</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">7.592114665986555</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">0.5345501717320239</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">1.1154374945669845</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">7.038514653519556</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">0.05660891287707146</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">0.5473739378634634</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">1.008264791085756</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">1.0568141853945177</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.023300203770212594</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">0.03171733068718079</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">0.6638955264963116</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">0.14692997646906747</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">7.541605626550113</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">0.09883492103317087</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.08618548240579917</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">4.022385299535279</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">7.502036835651913</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">2.1194570357951603</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">1.0172530309199692</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">2.6213350781018385</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">0.5126592029594771</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">0.19118183192660781</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">0.526405871149881</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">0.010235836190430128</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">1.0125815087096464</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">0.10281468847549866</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">1.0474456350588248</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">1.526268179425672</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">0.05511252737494934</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">0.6588476095962629</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.04634054588045613</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">1.2020067231780214</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">1.042203951247345</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">1.0189770722008265</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">1.032084213053299</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">0.12903036304480597</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">1.0745542794124037</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">1.0330334269039692</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">1.066899062351434</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">0.6225818471283413</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">1.065725008081457</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">7.188172802943671</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">0.5609025882486836</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">0.5976552120239255</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">4.530298892666826</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">1.0828473646893402</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">0.5529720042810514</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">0.5837862404360341</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">3.0148279251639654</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">0.052091624105450936</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">0.015461753345492282</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">0.5300576528233331</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">1.2956501877391546</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.0937088827502051</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">1.105394119967768</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">0.1445622956422417</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">1.104357554492295</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">1.1015504988971805</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.05268497389032822</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">0.6805902103232278</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">0.027680629269484853</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">7.053276151655756</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.5396140376496709</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">1.1361310365953454</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">0.13028068861825537</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">0.07310255432942715</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">1.1957118477408766</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">0.019331388649722097</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">0.09757490532488412</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">4.0748350135462</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">6.5092161699926905</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">0.047025629727840156</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">0.620140354341454</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">0.1093609431610242</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">0.01471369592172612</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.5227002993383622</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">1.17477797185174</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">0.07084162906915713</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">1.0780576214832924</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">0.15062907862041033</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">0.10337615754487856</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.5910465306976016</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">7.592490634975666</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">6.074479584532117</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">1.0511724421642494</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">5.13893967008222</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">1.0647614154859917</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">0.5924206976831099</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">0.13289132946664173</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">1.1529795917440713</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">2.5262810734638763</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">7.678649036666164</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">0.5330817871977007</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">0.5065319476763243</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">0.5051985510237559</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">0.0538414775625173</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">1.1486215989947928</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.6978675389678864</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.5738271348837601</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">1.0257847289066306</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">0.05578498179399233</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">1.1122348001806832</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">0.0686950385783572</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">0.05716237570950739</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">0.5257799920632574</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">0.052479970587759654</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.6346786178512229</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">0.06487475435366627</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">0.5852172058830666</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.023254306206254145</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">0.5435962367885048</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.6897558347392849</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.6406768190550448</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">1.018901579809125</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">2.1429753057892693</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">1.0017482996461866</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">0.5013805455909937</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">0.5636207160967124</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">0.08944156501961972</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">0.027843490482492943</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.547648119810296</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">0.6136191121763261</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">1.0414642209553808</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">0.5487895343649749</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">0.00027910619187662315</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">1.0238033234397168</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">0.5560956822084279</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.015419591972430887</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">0.08102014133170864</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">0.5141101380008738</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">3.006789930969908</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">0.17722054841654974</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">0.04186743979186973</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">0.011407788389612525</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">0.01588827821861549</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">4.576751989272608</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">0.502362420115315</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">0.5124964461681313</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">0.6138904100213041</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">1.0530904339374059</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.0202339502760283</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">0.14888206164557696</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">0.5774395593107843</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">0.007298277978862297</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">0.5782177396008766</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">0.6664745790985371</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">1.030214314054677</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">0.07943576942333457</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">0.7042494739220326</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">0.5555673444559235</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.024056931794987992</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">1.041677774095817</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">1.0390477106637355</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.12003966130175016</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">1.0044626923643396</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.563604184529259</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">1.0378120966894422</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">1.1357389672200962</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">0.005800259616607815</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">0.5905795756425</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">0.03540684548187047</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">0.6954779194224753</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">0.6371929418045552</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">0.5532160934033313</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">0.0425826452250559</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">0.15708958010577437</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">1.025435090279493</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">0.560081604605405</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">0.0891689321637031</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">0.2015882337857059</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">0.6081947983816105</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">4.6234636058649645</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.5018180045273187</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">1.0671878285295522</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">3.52723846173972</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">1.0466822725868568</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">0.023175496902118335</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">0.5868963921581016</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">1.010323841096554</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">3.0246538965653103</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">0.08069080852470001</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">0.534064883259289</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">3.1207499135134755</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">0.5171295980076368</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">2.529933470010952</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">0.5032853715049981</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">0.5581736388939759</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">1.0330393204726311</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">5.508249902927955</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.585390555801571</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">1.0133332568575704</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.5658588162712082</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">1.0930002155505967</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">1.010680690776998</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.5616108686902677</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">7.044796154523977</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">0.5110031628288019</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">2.6028896892016737</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">0.5487533780813467</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">7.057058326220804</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">4.502650150937426</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">3.122494430792354</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">7.764226843761305</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.03930561281891934</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">0.05108798935777234</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">1.1111781753042318</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">3.540780948034261</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">1.0989535995829836</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">7.606374811675617</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">0.051415633364853885</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">6.021174567983527</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">0.648457346060378</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.5236201978576376</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">6.7774681188250065</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">4.539697467601559</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">7.067662553796828</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">5.571581462098236</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">1.0059629129338021</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">7.10387129205914</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">0.510988696051428</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">5.608554465228569</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">0.0904376650213985</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">5.075858631861742</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">1.0252290802246589</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">1.1104456980348267</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.5857485380019526</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">0.6952423936694597</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">0.5649639952896068</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">0.021282381056615708</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">0.038105100161027416</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">1.0861278306467026</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">0.051493761218624166</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">1.1466846927698715</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">3.077098023106279</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">2.103237245314847</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">1.1925700396669465</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">0.7370739239016048</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">1.0429948309244497</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">0.5267270419944833</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">2.5761346008001302</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">0.06121445158005913</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">1.0832527167653077</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">1.1400118089936804</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">0.10485865971288956</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.5434405092867424</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">2.024028855917575</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.5085951632989842</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">0.529760517489671</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">0.708990616435598</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">0.10952194071706235</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">0.04966647990069395</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">1.014122816506264</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">0.021676115913452976</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">1.0066322661711495</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">1.0202848623559335</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">1.1091570181076322</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">1.1743578971202435</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">0.09499914560906818</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">1.5411923762688593</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.5196450768722918</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">1.0523159488665688</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">0.6265034891928226</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">1.059442609281738</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">0.07668105395265883</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">0.0909854157209872</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">4.595063600426924</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">0.5201717824133358</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">1.0584937942083934</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.09687904068271062</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">0.05959268836666841</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">0.011058386701337464</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">0.6365803944302403</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">0.5759543563254121</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">1.0406226388993298</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">0.02032785142130391</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">4.514217667201043</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">0.16396797160069382</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">3.5824335875913187</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">1.1348837941914378</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">0.5730103996814537</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">6.24623957035931</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">0.6453383539112691</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.0140617614651193</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">0.10052892976120242</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">0.5545879632038003</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.5576244149824041</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">0.5230522902815389</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">3.0002089186739243</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">1.0490913602318757</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">0.595914324153825</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">0.004379430863660365</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">0.5241702284893675</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">1.0669208584372198</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">0.0717719830659162</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">0.5091285024047972</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">1.1193217374468545</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.5523221486827564</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">0.6286528854372961</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">0.5912983595686676</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">0.5180392135724804</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">2.528249654248209</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">0.01026180968410946</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">1.094001544797571</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">0.07147057251705342</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.12859900368469687</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">0.06547959217849152</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.5290782298598703</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">0.10432834478825508</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">2.0893724192698455</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">0.6022831783880603</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">1.0650707736455136</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">1.0601729290311925</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">0.1190388489492802</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">1.0575768401779486</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.018893898475235413</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">1.1693772897045982</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">0.047194368331646794</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">1.04543539565225</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">0.7339639334867604</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">0.008045799422810614</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">0.03011643888233651</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">1.1045431080048573</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">1.1250598914925298</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">7.191747924926188</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">0.027854361686606724</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">3.5840965121114747</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">5.086638248715086</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">1.0133055483469848</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">0.566497605614878</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">7.102556773092304</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">4.5496592234012185</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">0.5195347251913057</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">1.533680796027231</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">0.009649469590479713</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">0.06657379248172013</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">0.5553795143306526</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">0.122092618393552</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">0.04623944000011915</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">0.5336569748907544</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">4.046169737202679</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">1.0440729319762436</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">0.049482245626686676</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">1.5396910910783044</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">0.16019627634600292</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">6.026791499638806</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">1.0154245994236162</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">1.089697786417225</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">5.59608942824053</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.0004361038540359687</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">1.095012449035519</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">2.5143373086641914</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">1.0008183142505185</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">0.07539525431438125</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">0.21560339059572237</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">0.0871308530600702</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">0.009043973546524297</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">0.002569568848953847</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">3.5638887684746132</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">0.5596498772214914</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">0.059795761078251373</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">4.021610046132486</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">0.5321682746842392</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">0.5004610950186082</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.05928976376944384</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">0.14028373012103582</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">4.0108385230181245</data>
+  <data key="d4">2020</data>
+  <data key="d5">Year 2020</data>
+</edge>
+</graph></graphml>

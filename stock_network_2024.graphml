@@ -1,0 +1,6383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="label" attr.type="string"/>
+<key id="d4" for="edge" attr.name="time" attr.type="long"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="float"/>
+<key id="d2" for="node" attr.name="volatility" attr.type="float"/>
+<key id="d1" for="node" attr.name="industry" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="STK01">
+  <data key="d0">股票01</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.2950467543399926</data>
+</node>
+<node id="STK02">
+  <data key="d0">股票02</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31648681544602175</data>
+</node>
+<node id="STK03">
+  <data key="d0">股票03</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.33692886324757454</data>
+</node>
+<node id="STK04">
+  <data key="d0">股票04</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3157377623495195</data>
+</node>
+<node id="STK05">
+  <data key="d0">股票05</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31368443039424243</data>
+</node>
+<node id="STK06">
+  <data key="d0">股票06</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32641375925292304</data>
+</node>
+<node id="STK07">
+  <data key="d0">股票07</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.3396941329313565</data>
+</node>
+<node id="STK08">
+  <data key="d0">股票08</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.32599945579365763</data>
+</node>
+<node id="STK09">
+  <data key="d0">股票09</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.31509986774636856</data>
+</node>
+<node id="STK10">
+  <data key="d0">股票10</data>
+  <data key="d1">Tech</data>
+  <data key="d2">0.30555003286644855</data>
+</node>
+<node id="STK11">
+  <data key="d0">股票11</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2726400987841627</data>
+</node>
+<node id="STK12">
+  <data key="d0">股票12</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29050500555862263</data>
+</node>
+<node id="STK13">
+  <data key="d0">股票13</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.26358299234027743</data>
+</node>
+<node id="STK14">
+  <data key="d0">股票14</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2631869740268472</data>
+</node>
+<node id="STK15">
+  <data key="d0">股票15</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.29508502868465736</data>
+</node>
+<node id="STK16">
+  <data key="d0">股票16</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.2828453790610249</data>
+</node>
+<node id="STK17">
+  <data key="d0">股票17</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.28621702349829786</data>
+</node>
+<node id="STK18">
+  <data key="d0">股票18</data>
+  <data key="d1">Finance</data>
+  <data key="d2">0.25986368765257084</data>
+</node>
+<node id="STK19">
+  <data key="d0">股票19</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3073343109844323</data>
+</node>
+<node id="STK20">
+  <data key="d0">股票20</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.2974733391494283</data>
+</node>
+<node id="STK21">
+  <data key="d0">股票21</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31014398302164514</data>
+</node>
+<node id="STK22">
+  <data key="d0">股票22</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.305775388221353</data>
+</node>
+<node id="STK23">
+  <data key="d0">股票23</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.30803989231380474</data>
+</node>
+<node id="STK24">
+  <data key="d0">股票24</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3109178289026759</data>
+</node>
+<node id="STK25">
+  <data key="d0">股票25</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3122626921321578</data>
+</node>
+<node id="STK26">
+  <data key="d0">股票26</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.31046129168788655</data>
+</node>
+<node id="STK27">
+  <data key="d0">股票27</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3272134882797593</data>
+</node>
+<node id="STK28">
+  <data key="d0">股票28</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3128036067690845</data>
+</node>
+<node id="STK29">
+  <data key="d0">股票29</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.32354483726072036</data>
+</node>
+<node id="STK30">
+  <data key="d0">股票30</data>
+  <data key="d1">Consumer</data>
+  <data key="d2">0.3118036157522525</data>
+</node>
+<node id="STK31">
+  <data key="d0">股票31</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31977996880758675</data>
+</node>
+<node id="STK32">
+  <data key="d0">股票32</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.31647900560916686</data>
+</node>
+<node id="STK33">
+  <data key="d0">股票33</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.30955001886126604</data>
+</node>
+<node id="STK34">
+  <data key="d0">股票34</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3257370907636108</data>
+</node>
+<node id="STK35">
+  <data key="d0">股票35</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3055514249586466</data>
+</node>
+<node id="STK36">
+  <data key="d0">股票36</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3129186025508055</data>
+</node>
+<node id="STK37">
+  <data key="d0">股票37</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3232971058145614</data>
+</node>
+<node id="STK38">
+  <data key="d0">股票38</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3180407373007531</data>
+</node>
+<node id="STK39">
+  <data key="d0">股票39</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3112002195668743</data>
+</node>
+<node id="STK40">
+  <data key="d0">股票40</data>
+  <data key="d1">Energy</data>
+  <data key="d2">0.3318468203630109</data>
+</node>
+<node id="STK41">
+  <data key="d0">股票41</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34356092712829484</data>
+</node>
+<node id="STK42">
+  <data key="d0">股票42</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3346460621554357</data>
+</node>
+<node id="STK43">
+  <data key="d0">股票43</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3174056183531521</data>
+</node>
+<node id="STK44">
+  <data key="d0">股票44</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.33606507503993277</data>
+</node>
+<node id="STK45">
+  <data key="d0">股票45</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3335870490012591</data>
+</node>
+<node id="STK46">
+  <data key="d0">股票46</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3546999269486541</data>
+</node>
+<node id="STK47">
+  <data key="d0">股票47</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3181395665140443</data>
+</node>
+<node id="STK48">
+  <data key="d0">股票48</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.34933099001829154</data>
+</node>
+<node id="STK49">
+  <data key="d0">股票49</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3033341395010614</data>
+</node>
+<node id="STK50">
+  <data key="d0">股票50</data>
+  <data key="d1">Healthcare</data>
+  <data key="d2">0.3233665023734981</data>
+</node>
+<edge source="STK01" target="STK02">
+  <data key="d3">0.5875112237630166</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK03">
+  <data key="d3">4.0644062307769895</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK04">
+  <data key="d3">6.097102880514646</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK05">
+  <data key="d3">1.0764802472999875</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK06">
+  <data key="d3">6.525191909022577</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK07">
+  <data key="d3">1.2085447348360978</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK08">
+  <data key="d3">6.071199700380107</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK09">
+  <data key="d3">3.0494933155512762</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK10">
+  <data key="d3">5.0741747580901135</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK11">
+  <data key="d3">1.0528346481536908</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK12">
+  <data key="d3">1.24926359140424</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK13">
+  <data key="d3">0.5638274224005809</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK14">
+  <data key="d3">4.708340621515531</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK15">
+  <data key="d3">0.07786244565547858</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK16">
+  <data key="d3">0.579230266827213</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK17">
+  <data key="d3">1.1070746024827618</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK18">
+  <data key="d3">1.0059313821162126</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK19">
+  <data key="d3">0.6479566885157937</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK20">
+  <data key="d3">1.0936799202494711</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK21">
+  <data key="d3">0.6424881922363863</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK22">
+  <data key="d3">1.0461220850724842</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK23">
+  <data key="d3">0.6066519507551735</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK24">
+  <data key="d3">0.0066413715988770175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK25">
+  <data key="d3">5.06017173010857</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK26">
+  <data key="d3">1.0682540839466057</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK27">
+  <data key="d3">3.096827390804329</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK28">
+  <data key="d3">0.09187658861458954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK29">
+  <data key="d3">1.17849914919099</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK30">
+  <data key="d3">0.10097906757346156</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK31">
+  <data key="d3">0.5918363836675997</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK32">
+  <data key="d3">0.06261596820284644</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK33">
+  <data key="d3">2.6084566625729613</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK34">
+  <data key="d3">1.042497966902492</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK35">
+  <data key="d3">7.1337591572138574</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK36">
+  <data key="d3">1.0422991360069611</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK37">
+  <data key="d3">1.098069324460623</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK38">
+  <data key="d3">0.04764184393664779</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK39">
+  <data key="d3">5.115704757225974</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK40">
+  <data key="d3">0.04923674973486258</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK41">
+  <data key="d3">0.004612171930533004</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK42">
+  <data key="d3">0.5680142805359636</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK43">
+  <data key="d3">1.0568537590625873</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK44">
+  <data key="d3">0.6151621700102355</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK45">
+  <data key="d3">0.520653710339173</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK46">
+  <data key="d3">0.518194927255677</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK47">
+  <data key="d3">0.7435973162976035</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK48">
+  <data key="d3">1.0100439125892031</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK49">
+  <data key="d3">0.14156847573988565</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK01" target="STK50">
+  <data key="d3">0.5691388711189266</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK03">
+  <data key="d3">1.0232849264431652</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK04">
+  <data key="d3">0.0526868777442849</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK05">
+  <data key="d3">2.00113787904841</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK06">
+  <data key="d3">0.6438274722885182</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK07">
+  <data key="d3">0.5693381413495235</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK08">
+  <data key="d3">5.528885858531806</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK09">
+  <data key="d3">0.13601646650451127</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK10">
+  <data key="d3">0.5377520792954127</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK11">
+  <data key="d3">0.07205081467334407</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK12">
+  <data key="d3">0.6965245411671014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK13">
+  <data key="d3">5.555911202548422</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK14">
+  <data key="d3">1.0772793221535422</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK15">
+  <data key="d3">0.6275150333900239</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK16">
+  <data key="d3">1.0758712926464364</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK17">
+  <data key="d3">1.001150293252588</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK18">
+  <data key="d3">0.05053623546510168</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK19">
+  <data key="d3">0.6150724058055782</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK20">
+  <data key="d3">1.0654094591416714</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK21">
+  <data key="d3">1.0030292825543425</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK22">
+  <data key="d3">0.11333237759698878</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK23">
+  <data key="d3">0.5383786474000729</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK24">
+  <data key="d3">0.5776235058607362</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK25">
+  <data key="d3">1.0910508623899184</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK26">
+  <data key="d3">3.019510841305181</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK27">
+  <data key="d3">3.6060588114640257</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK28">
+  <data key="d3">0.16292676586954044</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK29">
+  <data key="d3">5.0223096192027805</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK30">
+  <data key="d3">7.502426004517921</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK31">
+  <data key="d3">0.631577457697506</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK32">
+  <data key="d3">1.0080569634328036</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK33">
+  <data key="d3">1.0009503446875405</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK34">
+  <data key="d3">0.6922265227224262</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK35">
+  <data key="d3">0.5269128390261462</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK36">
+  <data key="d3">1.1149856097036106</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK37">
+  <data key="d3">0.037682787163571735</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK38">
+  <data key="d3">6.615740913525013</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK39">
+  <data key="d3">0.06754044359690761</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK40">
+  <data key="d3">0.14064177561164476</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK41">
+  <data key="d3">0.5107911120181396</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK42">
+  <data key="d3">0.5180422929901916</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK43">
+  <data key="d3">0.6823228153591396</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK44">
+  <data key="d3">0.06027862287657914</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK45">
+  <data key="d3">0.044776826434263624</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK46">
+  <data key="d3">0.5787837799790532</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK47">
+  <data key="d3">1.0147374164728231</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK48">
+  <data key="d3">0.501131930979512</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK49">
+  <data key="d3">0.16957073113762544</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK02" target="STK50">
+  <data key="d3">0.03149964843286308</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK04">
+  <data key="d3">1.117647244981556</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK05">
+  <data key="d3">7.0484578973625585</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK06">
+  <data key="d3">2.084715330340837</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK07">
+  <data key="d3">7.113505388231439</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK08">
+  <data key="d3">1.0473697156188935</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK09">
+  <data key="d3">0.06633944897993965</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK10">
+  <data key="d3">4.551299915447646</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK11">
+  <data key="d3">6.546062196066117</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK12">
+  <data key="d3">0.19410236145031537</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK13">
+  <data key="d3">0.12374963713463706</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK14">
+  <data key="d3">0.5977471161125272</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK15">
+  <data key="d3">0.6774382389052043</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK16">
+  <data key="d3">0.05316603687610179</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK17">
+  <data key="d3">0.03370120278440597</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK18">
+  <data key="d3">0.6142224113236563</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK19">
+  <data key="d3">0.5614052020207084</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK20">
+  <data key="d3">7.015791156378436</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK21">
+  <data key="d3">0.08836326963608833</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK22">
+  <data key="d3">0.6249705173334964</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK23">
+  <data key="d3">0.5404029043783198</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK24">
+  <data key="d3">0.0021523701332282776</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK25">
+  <data key="d3">0.6861616669179705</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK26">
+  <data key="d3">0.04838921171054872</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK27">
+  <data key="d3">7.073003852716521</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK28">
+  <data key="d3">5.029392282684539</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK29">
+  <data key="d3">0.038387666983593506</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK30">
+  <data key="d3">0.5532014921418595</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK31">
+  <data key="d3">1.063626104543793</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK32">
+  <data key="d3">7.045206723440166</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK33">
+  <data key="d3">1.0266494746553412</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK34">
+  <data key="d3">0.002702024694637082</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK35">
+  <data key="d3">0.060262783979660374</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK36">
+  <data key="d3">0.0028116829219459395</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK37">
+  <data key="d3">0.5244813620134543</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK38">
+  <data key="d3">0.5738473411056965</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK39">
+  <data key="d3">0.16339928239454743</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK40">
+  <data key="d3">0.6106828224433248</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK41">
+  <data key="d3">1.1101505641001173</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK42">
+  <data key="d3">0.06823210181627742</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK43">
+  <data key="d3">0.5090710057377101</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK44">
+  <data key="d3">0.10669920987807126</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK45">
+  <data key="d3">0.15346257779360528</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK46">
+  <data key="d3">0.5911353761151175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK47">
+  <data key="d3">0.5639873355741858</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK48">
+  <data key="d3">0.004067080284955335</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK49">
+  <data key="d3">1.0524697927975368</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK03" target="STK50">
+  <data key="d3">0.5909159303030758</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK05">
+  <data key="d3">0.5502242225026412</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK06">
+  <data key="d3">0.07293156766759318</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK07">
+  <data key="d3">5.643049753927579</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK08">
+  <data key="d3">0.5366464531279778</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK09">
+  <data key="d3">4.148659261299107</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK10">
+  <data key="d3">6.089108387723545</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK11">
+  <data key="d3">6.510126636275005</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK12">
+  <data key="d3">0.04223901699403931</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK13">
+  <data key="d3">0.18454705427570067</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK14">
+  <data key="d3">0.5199450997132928</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK15">
+  <data key="d3">0.5929793042342228</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK16">
+  <data key="d3">1.1122934497881076</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK17">
+  <data key="d3">1.2931571473832606</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK18">
+  <data key="d3">0.1268685741180642</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK19">
+  <data key="d3">0.6648344960526988</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK20">
+  <data key="d3">1.1827682908147568</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK21">
+  <data key="d3">1.0321536127888478</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK22">
+  <data key="d3">1.082214035297254</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK23">
+  <data key="d3">0.5275652711858737</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK24">
+  <data key="d3">0.5737584309400009</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK25">
+  <data key="d3">1.0809589689688701</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK26">
+  <data key="d3">6.501891742305294</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK27">
+  <data key="d3">0.621772551088332</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK28">
+  <data key="d3">0.009640872616643969</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK29">
+  <data key="d3">0.007221848437476582</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK30">
+  <data key="d3">1.1037398371269425</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK31">
+  <data key="d3">0.5939018575917248</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK32">
+  <data key="d3">0.5091846946986859</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK33">
+  <data key="d3">0.09577589853525906</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK34">
+  <data key="d3">1.0520559600742314</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK35">
+  <data key="d3">0.077157905180898</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK36">
+  <data key="d3">1.036894314721726</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK37">
+  <data key="d3">0.10734466674287955</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK38">
+  <data key="d3">0.014555643689060338</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK39">
+  <data key="d3">1.053498252936697</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK40">
+  <data key="d3">0.03444955767288779</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK41">
+  <data key="d3">0.603153346924333</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK42">
+  <data key="d3">1.0392441525267115</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK43">
+  <data key="d3">0.15260909626155322</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK44">
+  <data key="d3">0.03274597512724072</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK45">
+  <data key="d3">0.5242114103204089</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK46">
+  <data key="d3">1.001025201299206</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK47">
+  <data key="d3">7.162297141799796</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK48">
+  <data key="d3">0.5897678744597262</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK49">
+  <data key="d3">1.085363045909162</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK04" target="STK50">
+  <data key="d3">1.0320062645757688</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK06">
+  <data key="d3">2.537634496578747</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK07">
+  <data key="d3">1.0607334666529893</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK08">
+  <data key="d3">0.6664641837625112</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK09">
+  <data key="d3">0.5969282242409476</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK10">
+  <data key="d3">0.5965390237207967</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK11">
+  <data key="d3">0.05682330669790564</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK12">
+  <data key="d3">2.527391279100071</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK13">
+  <data key="d3">0.5187465105064875</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK14">
+  <data key="d3">0.0467892100995811</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK15">
+  <data key="d3">1.0381199146908837</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK16">
+  <data key="d3">0.04345756899271372</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK17">
+  <data key="d3">0.0998325888083401</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK18">
+  <data key="d3">5.126081080721876</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK19">
+  <data key="d3">0.06318068107746788</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK20">
+  <data key="d3">0.02640408031947078</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK21">
+  <data key="d3">1.1208551074016044</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK22">
+  <data key="d3">0.0885081407471287</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK23">
+  <data key="d3">0.07142710508186265</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK24">
+  <data key="d3">3.6653807657827135</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK25">
+  <data key="d3">0.10190076377504555</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK26">
+  <data key="d3">3.6321887325646194</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK27">
+  <data key="d3">0.5404564490993681</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK28">
+  <data key="d3">0.5201809517041006</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK29">
+  <data key="d3">2.5665149563814436</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK30">
+  <data key="d3">0.5596603502547646</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK31">
+  <data key="d3">1.052299062257113</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK32">
+  <data key="d3">1.0568837966599367</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK33">
+  <data key="d3">0.5189661806117082</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK34">
+  <data key="d3">0.02989276829851722</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK35">
+  <data key="d3">1.0833838479966527</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK36">
+  <data key="d3">0.5308497572706982</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK37">
+  <data key="d3">0.65854815799948</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK38">
+  <data key="d3">0.550868281855441</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK39">
+  <data key="d3">0.5503433974482954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK40">
+  <data key="d3">0.5684402533584789</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK41">
+  <data key="d3">1.0004309333257315</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK42">
+  <data key="d3">0.03735093434702133</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK43">
+  <data key="d3">1.0179141241124048</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK44">
+  <data key="d3">0.06921430123190539</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK45">
+  <data key="d3">0.00842871576295761</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK46">
+  <data key="d3">6.0574076853052965</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK47">
+  <data key="d3">1.145127697717321</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK48">
+  <data key="d3">0.019753631661965025</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK49">
+  <data key="d3">1.091262550706793</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK05" target="STK50">
+  <data key="d3">0.563365053293771</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK07">
+  <data key="d3">7.65384749200237</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK08">
+  <data key="d3">0.06349563192229024</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK09">
+  <data key="d3">0.612154091406887</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK10">
+  <data key="d3">5.568801391624919</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK11">
+  <data key="d3">0.001379343004538894</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK12">
+  <data key="d3">0.09642166636924572</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK13">
+  <data key="d3">5.572438246154554</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK14">
+  <data key="d3">1.210663970144259</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK15">
+  <data key="d3">0.02797741948624513</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK16">
+  <data key="d3">0.0506479075868315</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK17">
+  <data key="d3">0.1142426022819447</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK18">
+  <data key="d3">0.604337618235131</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK19">
+  <data key="d3">1.1004496705426767</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK20">
+  <data key="d3">0.5333181959006679</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK21">
+  <data key="d3">0.5724906184787011</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK22">
+  <data key="d3">0.5780782681835817</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK23">
+  <data key="d3">1.207784158724739</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK24">
+  <data key="d3">0.5579361327732593</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK25">
+  <data key="d3">0.005852336915906884</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK26">
+  <data key="d3">3.008534064017587</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK27">
+  <data key="d3">0.5238942608533936</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK28">
+  <data key="d3">0.10569442873854537</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK29">
+  <data key="d3">5.109145507421924</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK30">
+  <data key="d3">4.513020772347558</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK31">
+  <data key="d3">1.0797564254327567</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK32">
+  <data key="d3">0.029362216269538666</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK33">
+  <data key="d3">0.037368921327271515</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK34">
+  <data key="d3">0.5175088758337472</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK35">
+  <data key="d3">1.5461827143594475</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK36">
+  <data key="d3">0.5456933511875525</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK37">
+  <data key="d3">6.514202755480404</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK38">
+  <data key="d3">0.5212565549107224</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK39">
+  <data key="d3">3.518078910569912</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK40">
+  <data key="d3">0.08712876224614942</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK41">
+  <data key="d3">0.02399105543955754</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK42">
+  <data key="d3">0.5101920978448319</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK43">
+  <data key="d3">1.101682490520068</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK44">
+  <data key="d3">1.0068699514513144</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK45">
+  <data key="d3">0.5107851630659477</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK46">
+  <data key="d3">1.1385336575631804</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK47">
+  <data key="d3">0.05609029171590735</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK48">
+  <data key="d3">0.12281103117792637</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK49">
+  <data key="d3">1.0288040310909834</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK06" target="STK50">
+  <data key="d3">0.5929841221509556</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK08">
+  <data key="d3">0.5123751295740983</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK09">
+  <data key="d3">1.0095758894798712</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK10">
+  <data key="d3">1.0433921266171473</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK11">
+  <data key="d3">0.554055572087433</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK12">
+  <data key="d3">0.5798817439104503</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK13">
+  <data key="d3">0.00769270586941346</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK14">
+  <data key="d3">1.0601357722766453</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK15">
+  <data key="d3">1.0166490759896503</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK16">
+  <data key="d3">4.052169995943808</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK17">
+  <data key="d3">0.09519923877794165</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK18">
+  <data key="d3">1.0204503620239649</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK19">
+  <data key="d3">1.0248041901962432</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK20">
+  <data key="d3">4.101015644276014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK21">
+  <data key="d3">5.5215859645567535</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK22">
+  <data key="d3">0.5496727135580926</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK23">
+  <data key="d3">0.011952173321009648</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK24">
+  <data key="d3">0.5161952785030978</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK25">
+  <data key="d3">6.533081872904631</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK26">
+  <data key="d3">5.5297680910626115</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK27">
+  <data key="d3">1.169022431533469</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK28">
+  <data key="d3">0.5101570431168805</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK29">
+  <data key="d3">4.51192282100789</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK30">
+  <data key="d3">1.1207470994525361</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK31">
+  <data key="d3">0.1287962491030241</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK32">
+  <data key="d3">0.08899822895327798</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK33">
+  <data key="d3">1.014741708439176</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK34">
+  <data key="d3">0.007251129082938181</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK35">
+  <data key="d3">1.1507181090853182</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK36">
+  <data key="d3">0.5666694530089236</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK37">
+  <data key="d3">1.2271470918226004</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK38">
+  <data key="d3">1.1360266665324872</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK39">
+  <data key="d3">0.5586147527190164</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK40">
+  <data key="d3">0.5808745516241602</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK41">
+  <data key="d3">7.151241361161973</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK42">
+  <data key="d3">0.6006899070743472</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK43">
+  <data key="d3">1.0429139340821798</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK44">
+  <data key="d3">1.0479697909451617</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK45">
+  <data key="d3">0.6250791160077358</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK46">
+  <data key="d3">0.006115729220428867</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK47">
+  <data key="d3">7.534525566777668</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK48">
+  <data key="d3">1.0794276185912752</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK49">
+  <data key="d3">2.1147817624425502</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK07" target="STK50">
+  <data key="d3">0.5674669461190541</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK09">
+  <data key="d3">1.5665660994282455</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK10">
+  <data key="d3">3.0310550842082447</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK11">
+  <data key="d3">1.0306334079142336</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK12">
+  <data key="d3">1.0010252473504415</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK13">
+  <data key="d3">6.545425328052599</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK14">
+  <data key="d3">0.5142745304065498</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK15">
+  <data key="d3">0.2503777204511449</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK16">
+  <data key="d3">1.0146794069533005</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK17">
+  <data key="d3">0.7159601542978262</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK18">
+  <data key="d3">0.6126244568411172</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK19">
+  <data key="d3">5.1346465061701165</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK20">
+  <data key="d3">0.6149026714057482</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK21">
+  <data key="d3">1.086327584599053</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK22">
+  <data key="d3">7.049097166319508</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK23">
+  <data key="d3">0.09448711229476282</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK24">
+  <data key="d3">1.037891969755057</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK25">
+  <data key="d3">3.586203555141152</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK26">
+  <data key="d3">1.1231852276147523</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK27">
+  <data key="d3">0.022775293433522987</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK28">
+  <data key="d3">5.508293898953056</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK29">
+  <data key="d3">3.0903771382518403</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK30">
+  <data key="d3">0.6994031868724695</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK31">
+  <data key="d3">0.5253581039838932</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK32">
+  <data key="d3">1.027740912176906</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK33">
+  <data key="d3">0.5466458417703954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK34">
+  <data key="d3">0.02737912047797588</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK35">
+  <data key="d3">0.023254807843144078</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK36">
+  <data key="d3">1.1144213353051255</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK37">
+  <data key="d3">1.0613465642252151</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK38">
+  <data key="d3">0.5566061161268705</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK39">
+  <data key="d3">0.11476833743613613</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK40">
+  <data key="d3">0.03067924601910098</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK41">
+  <data key="d3">1.0345073076374327</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK42">
+  <data key="d3">0.125767077596366</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK43">
+  <data key="d3">0.0030617415258516515</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK44">
+  <data key="d3">0.6534640916362116</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK45">
+  <data key="d3">1.0218195643717305</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK46">
+  <data key="d3">0.5658646992214174</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK47">
+  <data key="d3">0.11816680614572214</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK48">
+  <data key="d3">0.8017597424915042</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK49">
+  <data key="d3">0.06032903431524934</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK08" target="STK50">
+  <data key="d3">0.5711363311334582</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK10">
+  <data key="d3">7.597077974733783</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK11">
+  <data key="d3">1.078080032665765</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK12">
+  <data key="d3">1.0029752405448003</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK13">
+  <data key="d3">1.1195026414305898</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK14">
+  <data key="d3">1.1035015575715514</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK15">
+  <data key="d3">0.5296424492815874</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK16">
+  <data key="d3">1.0766568604021096</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK17">
+  <data key="d3">0.5403291463426305</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK18">
+  <data key="d3">1.0277868989258092</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK19">
+  <data key="d3">1.0348454037929078</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK20">
+  <data key="d3">6.1299067431594825</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK21">
+  <data key="d3">0.017732072051198186</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK22">
+  <data key="d3">6.069814853532479</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK23">
+  <data key="d3">1.1052515347256933</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK24">
+  <data key="d3">0.5235118847285593</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK25">
+  <data key="d3">6.093680014147666</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK26">
+  <data key="d3">0.02867119438046933</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK27">
+  <data key="d3">7.045226792638872</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK28">
+  <data key="d3">1.0132375110769873</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK29">
+  <data key="d3">5.065950924519361</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK30">
+  <data key="d3">0.07498432932161038</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK31">
+  <data key="d3">0.01732906514931854</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK32">
+  <data key="d3">1.0389778013209652</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK33">
+  <data key="d3">1.0964969464980026</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK34">
+  <data key="d3">0.1139525097949601</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK35">
+  <data key="d3">0.5319638256020666</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK36">
+  <data key="d3">1.0882028130240002</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK37">
+  <data key="d3">1.0195252915945594</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK38">
+  <data key="d3">5.076629265585517</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK39">
+  <data key="d3">0.6323249796067377</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK40">
+  <data key="d3">0.015664542531372425</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK41">
+  <data key="d3">0.5494447754934104</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK42">
+  <data key="d3">0.5577850776214309</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK43">
+  <data key="d3">0.061739745977282726</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK44">
+  <data key="d3">0.5319847279404227</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK45">
+  <data key="d3">1.1271498436987675</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK46">
+  <data key="d3">6.074882321397492</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK47">
+  <data key="d3">1.072539216386691</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK48">
+  <data key="d3">1.0276087572398522</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK49">
+  <data key="d3">0.09035131561570488</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK09" target="STK50">
+  <data key="d3">0.5401233514297258</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK11">
+  <data key="d3">0.6741936604233036</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK12">
+  <data key="d3">0.5500885179731666</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK13">
+  <data key="d3">0.56846213490487</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK14">
+  <data key="d3">1.0922962398839131</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK15">
+  <data key="d3">0.042670617415239344</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK16">
+  <data key="d3">0.0011064371316897644</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK17">
+  <data key="d3">0.5169034761344761</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK18">
+  <data key="d3">1.051574444163472</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK19">
+  <data key="d3">0.6066186204655356</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK20">
+  <data key="d3">0.5699964012230087</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK21">
+  <data key="d3">0.5470262991316124</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK22">
+  <data key="d3">0.540005550953348</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK23">
+  <data key="d3">3.5153451523319803</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK24">
+  <data key="d3">1.0011866413553263</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK25">
+  <data key="d3">0.012899690088259206</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK26">
+  <data key="d3">4.5907926090264555</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK27">
+  <data key="d3">1.121157498411618</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK28">
+  <data key="d3">0.5818143072899812</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK29">
+  <data key="d3">0.521389719866061</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK30">
+  <data key="d3">5.042702926619233</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK31">
+  <data key="d3">0.11073894852729453</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK32">
+  <data key="d3">1.047020847846669</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK33">
+  <data key="d3">0.5387877182627594</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK34">
+  <data key="d3">0.5366429525963176</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK35">
+  <data key="d3">0.511929337088592</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK36">
+  <data key="d3">0.525846839157632</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK37">
+  <data key="d3">0.06598440235350175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK38">
+  <data key="d3">1.0739779008764012</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK39">
+  <data key="d3">0.5496511016313126</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK40">
+  <data key="d3">0.7219138848642479</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK41">
+  <data key="d3">1.0605302756061175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK42">
+  <data key="d3">0.014351776377401862</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK43">
+  <data key="d3">5.237291009337033</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK44">
+  <data key="d3">1.1694635299722984</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK45">
+  <data key="d3">0.04594219837448852</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK46">
+  <data key="d3">0.026421652438363828</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK47">
+  <data key="d3">0.5131650690151313</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK48">
+  <data key="d3">0.03877951645731135</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK49">
+  <data key="d3">0.13912921785815413</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK10" target="STK50">
+  <data key="d3">0.05516359948550094</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK12">
+  <data key="d3">0.5739421538520431</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK13">
+  <data key="d3">2.0308531948432478</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK14">
+  <data key="d3">5.516408683225363</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK15">
+  <data key="d3">0.5647357724425925</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK16">
+  <data key="d3">1.1107072502774156</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK17">
+  <data key="d3">3.53440055241629</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK18">
+  <data key="d3">0.5729666706901121</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK19">
+  <data key="d3">3.547922935854459</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK20">
+  <data key="d3">0.06533751838533539</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK21">
+  <data key="d3">0.6224723298233745</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK22">
+  <data key="d3">1.033679610411495</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK23">
+  <data key="d3">0.5527629179037852</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK24">
+  <data key="d3">1.0778999130091713</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK25">
+  <data key="d3">1.0318603894651766</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK26">
+  <data key="d3">3.538590143756122</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK27">
+  <data key="d3">6.557977033434373</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK28">
+  <data key="d3">4.015029192433942</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK29">
+  <data key="d3">0.5513483067659936</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK30">
+  <data key="d3">1.098362132554027</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK31">
+  <data key="d3">0.11639069967194503</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK32">
+  <data key="d3">0.5705452236464217</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK33">
+  <data key="d3">1.0159801293151411</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK34">
+  <data key="d3">1.0146931641059287</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK35">
+  <data key="d3">1.100677264855747</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK36">
+  <data key="d3">2.5745892818627127</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK37">
+  <data key="d3">1.553535119385252</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK38">
+  <data key="d3">0.1267057235374339</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK39">
+  <data key="d3">1.0541191609443146</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK40">
+  <data key="d3">3.5668961397544434</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK41">
+  <data key="d3">0.06710342881565017</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK42">
+  <data key="d3">1.0164174545031885</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK43">
+  <data key="d3">1.0356433839913888</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK44">
+  <data key="d3">1.0086639827362305</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK45">
+  <data key="d3">0.06969066185343073</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK46">
+  <data key="d3">1.0301212278399212</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK47">
+  <data key="d3">0.5919547244503682</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK48">
+  <data key="d3">1.1039747231062382</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK49">
+  <data key="d3">1.6022614700166096</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK11" target="STK50">
+  <data key="d3">0.19429133866881756</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK13">
+  <data key="d3">6.557512050932636</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK14">
+  <data key="d3">6.640562533451901</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK15">
+  <data key="d3">7.568452387807316</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK16">
+  <data key="d3">0.004926238893994901</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK17">
+  <data key="d3">4.548420721447958</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK18">
+  <data key="d3">1.043832371777386</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK19">
+  <data key="d3">0.5218915944243921</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK20">
+  <data key="d3">0.028808025103016166</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK21">
+  <data key="d3">0.0135818796441769</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK22">
+  <data key="d3">1.1235192594440717</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK23">
+  <data key="d3">0.5147373928780551</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK24">
+  <data key="d3">0.6087891336890203</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK25">
+  <data key="d3">1.182974381479481</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK26">
+  <data key="d3">0.5452263559360679</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK27">
+  <data key="d3">1.0738172828086925</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK28">
+  <data key="d3">0.5696921122351086</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK29">
+  <data key="d3">0.6305015110341345</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK30">
+  <data key="d3">0.5352203173095338</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK31">
+  <data key="d3">1.5059743432497694</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK32">
+  <data key="d3">1.0042543882571455</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK33">
+  <data key="d3">0.5899586498853406</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK34">
+  <data key="d3">1.0148699271862316</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK35">
+  <data key="d3">0.15336893942217542</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK36">
+  <data key="d3">0.5857780606579471</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK37">
+  <data key="d3">1.030141021634868</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK38">
+  <data key="d3">1.1050406508171957</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK39">
+  <data key="d3">1.1552971503381306</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK40">
+  <data key="d3">0.5045128101141576</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK41">
+  <data key="d3">0.6164052645395706</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK42">
+  <data key="d3">0.5008441645109705</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK43">
+  <data key="d3">1.0277156480731044</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK44">
+  <data key="d3">0.20876805671580817</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK45">
+  <data key="d3">0.5365961934503802</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK46">
+  <data key="d3">1.0797377541863633</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK47">
+  <data key="d3">0.615892711662253</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK48">
+  <data key="d3">1.5338449745212395</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK49">
+  <data key="d3">0.5363095197477795</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK12" target="STK50">
+  <data key="d3">1.0259221775367293</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK14">
+  <data key="d3">4.098256759322148</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK15">
+  <data key="d3">0.16049801968119928</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK16">
+  <data key="d3">5.1350960051799674</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK17">
+  <data key="d3">6.085150247171639</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK18">
+  <data key="d3">0.004769929202299076</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK19">
+  <data key="d3">1.1617210797409232</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK20">
+  <data key="d3">0.5959576554782863</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK21">
+  <data key="d3">0.15953897315721863</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK22">
+  <data key="d3">0.11012139025809563</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK23">
+  <data key="d3">0.07740866831702826</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK24">
+  <data key="d3">0.06401626147175632</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK25">
+  <data key="d3">0.010616693824808022</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK26">
+  <data key="d3">1.0783254953676709</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK27">
+  <data key="d3">0.010659430095781741</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK28">
+  <data key="d3">0.05575792786176866</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK29">
+  <data key="d3">0.11622992137270907</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK30">
+  <data key="d3">1.2072845707252433</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK31">
+  <data key="d3">0.5221630774209255</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK32">
+  <data key="d3">1.1035631985847443</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK33">
+  <data key="d3">1.2026753534778296</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK34">
+  <data key="d3">0.5195260408470118</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK35">
+  <data key="d3">3.0216571267211343</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK36">
+  <data key="d3">1.0682163263982094</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK37">
+  <data key="d3">0.5259315746965059</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK38">
+  <data key="d3">0.538543521547989</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK39">
+  <data key="d3">1.0720130640321586</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK40">
+  <data key="d3">0.14171357193954184</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK41">
+  <data key="d3">0.10331100989869718</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK42">
+  <data key="d3">1.074178110242055</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK43">
+  <data key="d3">1.029226266957042</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK44">
+  <data key="d3">1.1235535838271171</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK45">
+  <data key="d3">0.6708941439813421</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK46">
+  <data key="d3">0.0034095825058060593</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK47">
+  <data key="d3">1.5161689244543999</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK48">
+  <data key="d3">0.03145877430938041</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK49">
+  <data key="d3">1.151963342267969</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK13" target="STK50">
+  <data key="d3">0.012479301233172218</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK15">
+  <data key="d3">0.03682464033740308</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK16">
+  <data key="d3">0.07178476340815068</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK17">
+  <data key="d3">5.02930992431856</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK18">
+  <data key="d3">3.67698494514681</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK19">
+  <data key="d3">0.11867689433363485</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK20">
+  <data key="d3">1.0028992834413961</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK21">
+  <data key="d3">0.5729274139753618</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK22">
+  <data key="d3">1.0872180705587204</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK23">
+  <data key="d3">5.610821186419526</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK24">
+  <data key="d3">0.6246923929767815</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK25">
+  <data key="d3">0.6873291471843685</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK26">
+  <data key="d3">0.03664736519478285</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK27">
+  <data key="d3">0.579489440550406</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK28">
+  <data key="d3">1.1328696279081591</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK29">
+  <data key="d3">1.0316544094180693</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK30">
+  <data key="d3">0.5804734303056724</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK31">
+  <data key="d3">0.0163974340469054</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK32">
+  <data key="d3">0.5189867671967651</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK33">
+  <data key="d3">0.6500856212480258</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK34">
+  <data key="d3">1.055153802903826</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK35">
+  <data key="d3">0.027108221868137487</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK36">
+  <data key="d3">1.0630950140638533</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK37">
+  <data key="d3">0.05210984072280618</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK38">
+  <data key="d3">0.21383346722838403</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK39">
+  <data key="d3">1.0378562288379958</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK40">
+  <data key="d3">0.555229523658004</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK41">
+  <data key="d3">1.0464909679997232</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK42">
+  <data key="d3">0.06797836317925444</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK43">
+  <data key="d3">0.031415143475435545</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK44">
+  <data key="d3">0.5144332774156928</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK45">
+  <data key="d3">1.1249687331527418</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK46">
+  <data key="d3">0.17904271534309338</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK47">
+  <data key="d3">0.022605417863923775</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK48">
+  <data key="d3">1.0097692460488348</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK49">
+  <data key="d3">0.03427954449582586</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK14" target="STK50">
+  <data key="d3">1.0100722423230937</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK16">
+  <data key="d3">0.031687316891573995</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK17">
+  <data key="d3">6.546239362582564</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK18">
+  <data key="d3">5.535845923192736</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK19">
+  <data key="d3">6.602336981795336</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK20">
+  <data key="d3">0.6363000680447967</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK21">
+  <data key="d3">1.0024928532202328</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK22">
+  <data key="d3">1.2403768788993235</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK23">
+  <data key="d3">2.026599362487817</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK24">
+  <data key="d3">0.5012342145112619</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK25">
+  <data key="d3">1.5742906031500494</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK26">
+  <data key="d3">1.0714454368602944</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK27">
+  <data key="d3">0.5203870083180716</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK28">
+  <data key="d3">1.0130186987843937</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK29">
+  <data key="d3">4.052191582620831</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK30">
+  <data key="d3">5.142748899604107</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK31">
+  <data key="d3">1.1183842437347444</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK32">
+  <data key="d3">1.0548342789954233</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK33">
+  <data key="d3">0.6157102434944015</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK34">
+  <data key="d3">0.046306833074760516</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK35">
+  <data key="d3">0.7216384932278154</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK36">
+  <data key="d3">0.2770769290801581</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK37">
+  <data key="d3">1.0479036121042824</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK38">
+  <data key="d3">2.0889596212568824</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK39">
+  <data key="d3">5.612029801217501</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK40">
+  <data key="d3">0.09118180238287352</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK41">
+  <data key="d3">0.07866102639294809</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK42">
+  <data key="d3">0.5034200383334994</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK43">
+  <data key="d3">4.030714550363148</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK44">
+  <data key="d3">0.0061473176494414306</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK45">
+  <data key="d3">1.017633616757489</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK46">
+  <data key="d3">0.09575027890470914</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK47">
+  <data key="d3">0.11675345133810838</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK48">
+  <data key="d3">1.0690817738293399</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK49">
+  <data key="d3">1.0452343333866914</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK15" target="STK50">
+  <data key="d3">1.5897625351523201</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK17">
+  <data key="d3">0.0205252125801126</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK18">
+  <data key="d3">2.537861775076742</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK19">
+  <data key="d3">1.156879802582712</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK20">
+  <data key="d3">0.021260881659086548</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK21">
+  <data key="d3">0.12752975691869933</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK22">
+  <data key="d3">0.09447115346104665</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK23">
+  <data key="d3">1.171285937873221</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK24">
+  <data key="d3">4.619756625981046</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK25">
+  <data key="d3">2.5808984457679505</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK26">
+  <data key="d3">1.0903104740546044</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK27">
+  <data key="d3">0.5000605059503158</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK28">
+  <data key="d3">0.027920386439941255</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK29">
+  <data key="d3">1.1008446395849467</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK30">
+  <data key="d3">0.03146501475673092</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK31">
+  <data key="d3">0.02406786585897748</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK32">
+  <data key="d3">3.6236178195170567</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK33">
+  <data key="d3">1.0302558006094567</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK34">
+  <data key="d3">1.015483974821852</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK35">
+  <data key="d3">0.5987018068912623</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK36">
+  <data key="d3">0.5497932862932825</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK37">
+  <data key="d3">0.014461011786388329</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK38">
+  <data key="d3">1.0340106975684897</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK39">
+  <data key="d3">4.050230197441405</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK40">
+  <data key="d3">0.5283548262961473</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK41">
+  <data key="d3">0.0383664540331188</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK42">
+  <data key="d3">1.0293803411339657</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK43">
+  <data key="d3">0.5778917673291452</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK44">
+  <data key="d3">0.02518366093984569</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK45">
+  <data key="d3">0.5392963952458366</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK46">
+  <data key="d3">0.5261859558364491</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK47">
+  <data key="d3">0.6703792845707383</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK48">
+  <data key="d3">0.558431758698236</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK49">
+  <data key="d3">0.5067821669309975</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK16" target="STK50">
+  <data key="d3">1.0378320163344548</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK18">
+  <data key="d3">5.007568840461986</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK19">
+  <data key="d3">0.022228211774719966</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK20">
+  <data key="d3">1.0453497665332645</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK21">
+  <data key="d3">1.1181725614197184</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK22">
+  <data key="d3">0.6272333535284559</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK23">
+  <data key="d3">1.518576680818282</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK24">
+  <data key="d3">0.13090111050670178</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK25">
+  <data key="d3">0.6994325049383482</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK26">
+  <data key="d3">4.084970725951386</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK27">
+  <data key="d3">6.712579907558261</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK28">
+  <data key="d3">1.018636699610158</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK29">
+  <data key="d3">1.112729539625237</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK30">
+  <data key="d3">0.06674011769301068</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK31">
+  <data key="d3">1.0643469408884096</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK32">
+  <data key="d3">1.0393209957721017</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK33">
+  <data key="d3">0.6244493836395227</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK34">
+  <data key="d3">0.029615672650420883</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK35">
+  <data key="d3">0.0300595966405495</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK36">
+  <data key="d3">0.582157868538756</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK37">
+  <data key="d3">0.5407209376233113</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK38">
+  <data key="d3">0.5086808993630194</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK39">
+  <data key="d3">0.06815401555987327</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK40">
+  <data key="d3">0.6522278970668766</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK41">
+  <data key="d3">0.02343933954264967</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK42">
+  <data key="d3">0.5796854754217615</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK43">
+  <data key="d3">0.5202029006094842</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK44">
+  <data key="d3">0.1666851349537189</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK45">
+  <data key="d3">1.0065984072873744</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK46">
+  <data key="d3">1.1847831731600724</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK47">
+  <data key="d3">0.5314255269096441</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK48">
+  <data key="d3">0.6591338732288452</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK49">
+  <data key="d3">0.12497098061333879</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK17" target="STK50">
+  <data key="d3">0.6991112873707241</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK19">
+  <data key="d3">1.0861236066797346</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK20">
+  <data key="d3">1.1444505574623662</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK21">
+  <data key="d3">1.009425351620683</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK22">
+  <data key="d3">0.5993537686329327</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK23">
+  <data key="d3">0.5653343028968754</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK24">
+  <data key="d3">1.003520085627263</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK25">
+  <data key="d3">0.5695548167743019</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK26">
+  <data key="d3">0.04111676796638993</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK27">
+  <data key="d3">1.1392344421978302</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK28">
+  <data key="d3">0.6448932148414668</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK29">
+  <data key="d3">2.518389396183389</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK30">
+  <data key="d3">0.11021651940662369</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK31">
+  <data key="d3">0.010676800550302942</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK32">
+  <data key="d3">1.0666359151551466</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK33">
+  <data key="d3">2.626037976502032</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK34">
+  <data key="d3">4.04628452237047</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK35">
+  <data key="d3">1.0822972720146113</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK36">
+  <data key="d3">0.03173299961390309</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK37">
+  <data key="d3">1.18715290385571</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK38">
+  <data key="d3">0.06941019795699901</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK39">
+  <data key="d3">1.053408484162783</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK40">
+  <data key="d3">1.0058172488279975</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK41">
+  <data key="d3">1.0785452388417622</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK42">
+  <data key="d3">2.0317634564097546</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK43">
+  <data key="d3">0.06679002188498229</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK44">
+  <data key="d3">0.09174446510957944</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK45">
+  <data key="d3">0.5833146132266348</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK46">
+  <data key="d3">0.5628262874385254</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK47">
+  <data key="d3">0.5428587821748051</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK48">
+  <data key="d3">0.00530331243277695</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK49">
+  <data key="d3">1.0326571492245833</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK18" target="STK50">
+  <data key="d3">0.5156537913667797</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK20">
+  <data key="d3">0.03761840573450243</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK21">
+  <data key="d3">0.052490254550000344</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK22">
+  <data key="d3">4.065842870900003</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK23">
+  <data key="d3">5.67388042403303</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK24">
+  <data key="d3">7.52973100138957e-05</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK25">
+  <data key="d3">0.5907293038448033</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK26">
+  <data key="d3">4.045783038487854</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK27">
+  <data key="d3">1.052092458451861</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK28">
+  <data key="d3">1.133215617276099</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK29">
+  <data key="d3">0.16004398651584067</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK30">
+  <data key="d3">6.616986008831287</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK31">
+  <data key="d3">0.5493491212088677</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK32">
+  <data key="d3">0.10455464446365634</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK33">
+  <data key="d3">4.0769377236285385</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK34">
+  <data key="d3">0.20519392132324163</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK35">
+  <data key="d3">0.5450807933089463</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK36">
+  <data key="d3">1.1634987697794537</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK37">
+  <data key="d3">0.6642784753210653</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK38">
+  <data key="d3">0.19197880735603018</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK39">
+  <data key="d3">1.0545422952918708</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK40">
+  <data key="d3">0.6489224289414383</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK41">
+  <data key="d3">0.0028000577521203646</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK42">
+  <data key="d3">0.5278343822592796</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK43">
+  <data key="d3">0.025464909192371564</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK44">
+  <data key="d3">1.0796000955907024</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK45">
+  <data key="d3">0.5472055817894117</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK46">
+  <data key="d3">0.23281846568239756</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK47">
+  <data key="d3">0.13742413646887727</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK48">
+  <data key="d3">1.0406664231852334</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK49">
+  <data key="d3">0.5034633183962014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK19" target="STK50">
+  <data key="d3">0.04226229804525791</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK21">
+  <data key="d3">5.0283748108146105</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK22">
+  <data key="d3">2.0940171343993064</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK23">
+  <data key="d3">0.08264520699801527</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK24">
+  <data key="d3">0.1228432668913001</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK25">
+  <data key="d3">0.04776416002360617</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK26">
+  <data key="d3">0.07613375767332685</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK27">
+  <data key="d3">0.6199399063285714</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK28">
+  <data key="d3">0.12772552761695782</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK29">
+  <data key="d3">2.5764097123604266</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK30">
+  <data key="d3">0.575742174907539</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK31">
+  <data key="d3">0.5570021369977464</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK32">
+  <data key="d3">0.006352814498159339</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK33">
+  <data key="d3">1.0342383501418724</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK34">
+  <data key="d3">0.5578969084590372</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK35">
+  <data key="d3">0.5895656113753536</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK36">
+  <data key="d3">1.0429951455179984</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK37">
+  <data key="d3">0.5819069407382299</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK38">
+  <data key="d3">0.592687175816792</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK39">
+  <data key="d3">4.016203771813716</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK40">
+  <data key="d3">1.0355945432353273</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK41">
+  <data key="d3">1.0583105321616009</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK42">
+  <data key="d3">0.12195166491779073</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK43">
+  <data key="d3">0.03052606784200115</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK44">
+  <data key="d3">0.13093681807265792</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK45">
+  <data key="d3">0.04517298989550958</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK46">
+  <data key="d3">0.044307489527050194</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK47">
+  <data key="d3">0.588533380796045</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK48">
+  <data key="d3">3.712902882592519</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK49">
+  <data key="d3">0.6261663727858493</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK20" target="STK50">
+  <data key="d3">0.02544669124624919</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK22">
+  <data key="d3">1.0134273869550516</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK23">
+  <data key="d3">0.01982546241154093</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK24">
+  <data key="d3">3.0824702291886</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK25">
+  <data key="d3">0.15742120352394892</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK26">
+  <data key="d3">1.0915597452374666</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK27">
+  <data key="d3">1.1000042153508816</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK28">
+  <data key="d3">4.0232779917246875</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK29">
+  <data key="d3">0.05144360506921569</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK30">
+  <data key="d3">1.0364153800172218</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK31">
+  <data key="d3">0.6587472556975258</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK32">
+  <data key="d3">0.5189152657782811</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK33">
+  <data key="d3">0.05428953616120197</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK34">
+  <data key="d3">0.6052145739988714</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK35">
+  <data key="d3">1.2141644047779634</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK36">
+  <data key="d3">6.002766569232791</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK37">
+  <data key="d3">1.1351484974254953</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK38">
+  <data key="d3">0.0909329465316764</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK39">
+  <data key="d3">0.03298813620129102</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK40">
+  <data key="d3">0.5413864720591612</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK41">
+  <data key="d3">0.062261680079758124</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK42">
+  <data key="d3">0.09179901794860698</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK43">
+  <data key="d3">0.011298717492362206</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK44">
+  <data key="d3">1.2768879467008913</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK45">
+  <data key="d3">0.16536777584283954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK46">
+  <data key="d3">1.012013465827746</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK47">
+  <data key="d3">0.5640693987789964</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK48">
+  <data key="d3">0.017298619806781313</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK49">
+  <data key="d3">1.0343660284524472</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK21" target="STK50">
+  <data key="d3">1.0332418191735986</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK23">
+  <data key="d3">0.08665930696394591</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK24">
+  <data key="d3">1.0810403034162002</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK25">
+  <data key="d3">1.001191627156538</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK26">
+  <data key="d3">0.5448338761139812</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK27">
+  <data key="d3">5.029787635635218</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK28">
+  <data key="d3">0.5849173479029909</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK29">
+  <data key="d3">4.6556340679806905</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK30">
+  <data key="d3">0.020561759947950103</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK31">
+  <data key="d3">0.013126553568565954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK32">
+  <data key="d3">5.6285146824218115</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK33">
+  <data key="d3">1.1499603676491048</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK34">
+  <data key="d3">1.057372269429505</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK35">
+  <data key="d3">0.014602362298999525</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK36">
+  <data key="d3">0.15812294859923695</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK37">
+  <data key="d3">0.5917760162844091</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK38">
+  <data key="d3">0.5198126414591406</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK39">
+  <data key="d3">0.5318632792973891</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK40">
+  <data key="d3">0.5886545803729437</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK41">
+  <data key="d3">0.6569223880270216</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK42">
+  <data key="d3">0.07678351285233878</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK43">
+  <data key="d3">0.5452167217387226</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK44">
+  <data key="d3">1.105467876680716</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK45">
+  <data key="d3">0.5935725086900029</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK46">
+  <data key="d3">0.5524014057282277</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK47">
+  <data key="d3">1.0363605774204931</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK48">
+  <data key="d3">1.0898749447463627</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK49">
+  <data key="d3">1.643897689694606</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK22" target="STK50">
+  <data key="d3">1.01067344919013</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK24">
+  <data key="d3">2.571713044481574</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK25">
+  <data key="d3">1.0168065268985822</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK26">
+  <data key="d3">3.078668521567081</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK27">
+  <data key="d3">0.6419513892914014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK28">
+  <data key="d3">0.10533302296272391</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK29">
+  <data key="d3">3.739396970191792</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK30">
+  <data key="d3">6.525299394768077</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK31">
+  <data key="d3">3.0108867094172305</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK32">
+  <data key="d3">0.12730545760143847</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK33">
+  <data key="d3">0.1431707445158101</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK34">
+  <data key="d3">1.064775252458561</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK35">
+  <data key="d3">0.5664327529934781</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK36">
+  <data key="d3">1.064787354654753</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK37">
+  <data key="d3">1.069648896488735</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK38">
+  <data key="d3">0.15886910936782062</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK39">
+  <data key="d3">1.105304175433629</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK40">
+  <data key="d3">0.014155754778042462</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK41">
+  <data key="d3">0.009913152747100721</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK42">
+  <data key="d3">0.15909609261629637</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK43">
+  <data key="d3">0.00491580838540079</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK44">
+  <data key="d3">0.6413666972445812</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK45">
+  <data key="d3">1.0740614266172217</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK46">
+  <data key="d3">1.0571134079171136</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK47">
+  <data key="d3">3.5158009214648067</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK48">
+  <data key="d3">6.62789130858197</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK49">
+  <data key="d3">1.0478598296512702</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK23" target="STK50">
+  <data key="d3">0.5089802198083286</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK25">
+  <data key="d3">2.1335893866570177</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK26">
+  <data key="d3">3.2227962893687176</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK27">
+  <data key="d3">1.1519598151320751</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK28">
+  <data key="d3">0.6956705396411424</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK29">
+  <data key="d3">5.566811774324488</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK30">
+  <data key="d3">6.5082071171335185</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK31">
+  <data key="d3">1.0932181198819886</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK32">
+  <data key="d3">0.5096251560338789</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK33">
+  <data key="d3">1.0020845267361855</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK34">
+  <data key="d3">0.5324770531120511</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK35">
+  <data key="d3">0.5315980954721151</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK36">
+  <data key="d3">1.0139414627608954</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK37">
+  <data key="d3">0.018275625011745705</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK38">
+  <data key="d3">6.567332420140501</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK39">
+  <data key="d3">0.5707902337603256</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK40">
+  <data key="d3">0.5451909276105127</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK41">
+  <data key="d3">4.021594228315069</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK42">
+  <data key="d3">7.0226548802627216</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK43">
+  <data key="d3">1.0896783934397172</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK44">
+  <data key="d3">1.0325100092536046</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK45">
+  <data key="d3">0.6947047960238015</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK46">
+  <data key="d3">1.1136223358529675</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK47">
+  <data key="d3">1.0998120804658897</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK48">
+  <data key="d3">1.0671375941065848</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK49">
+  <data key="d3">0.5164020993930112</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK24" target="STK50">
+  <data key="d3">0.5828989122723329</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK26">
+  <data key="d3">1.06182353916478</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK27">
+  <data key="d3">2.5317067184633695</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK28">
+  <data key="d3">4.153065708973348</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK29">
+  <data key="d3">7.08231006706639</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK30">
+  <data key="d3">7.517587784695126</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK31">
+  <data key="d3">1.0008735410566458</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK32">
+  <data key="d3">0.6190064410373369</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK33">
+  <data key="d3">1.0413132252765083</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK34">
+  <data key="d3">6.066074795413416</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK35">
+  <data key="d3">5.043096482169917</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK36">
+  <data key="d3">1.2507390211874132</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK37">
+  <data key="d3">0.06672635487493486</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK38">
+  <data key="d3">0.16016509523386457</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK39">
+  <data key="d3">1.0572330936702492</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK40">
+  <data key="d3">0.07342917730456862</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK41">
+  <data key="d3">1.0158239030795488</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK42">
+  <data key="d3">0.014231848142643451</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK43">
+  <data key="d3">0.07186665212479883</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK44">
+  <data key="d3">1.0116357232386552</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK45">
+  <data key="d3">0.041597842166097604</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK46">
+  <data key="d3">1.0318957395897468</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK47">
+  <data key="d3">0.59724726670633</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK48">
+  <data key="d3">1.0535101931341286</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK49">
+  <data key="d3">0.2814303540204965</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK25" target="STK50">
+  <data key="d3">1.0519656402277247</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK27">
+  <data key="d3">2.1042626818274743</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK28">
+  <data key="d3">1.0490369467669929</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK29">
+  <data key="d3">1.0174132838213101</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK30">
+  <data key="d3">1.0881027124862885</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK31">
+  <data key="d3">0.6114578621126051</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK32">
+  <data key="d3">1.186747209501169</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK33">
+  <data key="d3">0.6076452840611271</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK34">
+  <data key="d3">1.11755119160071</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK35">
+  <data key="d3">0.033819292444975335</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK36">
+  <data key="d3">0.06366121079971812</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK37">
+  <data key="d3">0.5485036088157482</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK38">
+  <data key="d3">1.1301592043434268</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK39">
+  <data key="d3">1.0655577295683494</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK40">
+  <data key="d3">1.007766921747565</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK41">
+  <data key="d3">1.059880466498939</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK42">
+  <data key="d3">0.11340771404850161</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK43">
+  <data key="d3">1.0468016757241825</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK44">
+  <data key="d3">0.6031704709725625</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK45">
+  <data key="d3">0.09406078278684311</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK46">
+  <data key="d3">0.09331569209679913</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK47">
+  <data key="d3">0.07005077761442591</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK48">
+  <data key="d3">1.0107216950461417</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK49">
+  <data key="d3">0.09908205169671372</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK26" target="STK50">
+  <data key="d3">0.5107890774290388</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK28">
+  <data key="d3">6.1035298688831965</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK29">
+  <data key="d3">7.518909438350134</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK30">
+  <data key="d3">1.0627954113016553</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK31">
+  <data key="d3">0.5510186433570246</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK32">
+  <data key="d3">0.5909046020503884</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK33">
+  <data key="d3">0.5523736012179826</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK34">
+  <data key="d3">1.0219559218775585</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK35">
+  <data key="d3">0.5387522169558903</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK36">
+  <data key="d3">0.04260226042756296</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK37">
+  <data key="d3">0.5073271662704234</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK38">
+  <data key="d3">0.0024523078697789077</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK39">
+  <data key="d3">0.5806859967037633</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK40">
+  <data key="d3">0.10079788345204434</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK41">
+  <data key="d3">1.0326811539250984</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK42">
+  <data key="d3">1.0553836043822913</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK43">
+  <data key="d3">0.5547215214298177</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK44">
+  <data key="d3">0.5437984441870929</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK45">
+  <data key="d3">1.0157774597076554</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK46">
+  <data key="d3">1.1189342095077093</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK47">
+  <data key="d3">0.5682531865082465</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK48">
+  <data key="d3">0.10396188721015102</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK49">
+  <data key="d3">0.541588252875314</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK27" target="STK50">
+  <data key="d3">0.6788923814827328</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK29">
+  <data key="d3">0.5086143188105431</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK30">
+  <data key="d3">0.10214196358937701</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK31">
+  <data key="d3">0.6233625040236334</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK32">
+  <data key="d3">0.5588809796564188</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK33">
+  <data key="d3">0.0528916524470414</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK34">
+  <data key="d3">1.0404937893085073</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK35">
+  <data key="d3">0.0018579185930457601</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK36">
+  <data key="d3">0.11335337051877306</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK37">
+  <data key="d3">6.664410578949155</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK38">
+  <data key="d3">0.0479666711997766</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK39">
+  <data key="d3">0.5823632067988458</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK40">
+  <data key="d3">0.21839317564840857</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK41">
+  <data key="d3">1.1114217069618875</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK42">
+  <data key="d3">0.5905213007478887</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK43">
+  <data key="d3">0.0020456546028564614</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK44">
+  <data key="d3">3.0849413846410343</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK45">
+  <data key="d3">1.0898875475455307</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK46">
+  <data key="d3">0.653386090115067</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK47">
+  <data key="d3">0.058481071898072313</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK48">
+  <data key="d3">1.0547049822273424</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK49">
+  <data key="d3">0.5201578415547152</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK28" target="STK50">
+  <data key="d3">0.5962301122845595</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK30">
+  <data key="d3">2.209760214854676</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK31">
+  <data key="d3">1.1576530552507112</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK32">
+  <data key="d3">1.0434679959398634</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK33">
+  <data key="d3">0.17606737420484384</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK34">
+  <data key="d3">0.5495433473149881</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK35">
+  <data key="d3">0.6733089338447216</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK36">
+  <data key="d3">1.0556924284438238</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK37">
+  <data key="d3">0.09182410703408515</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK38">
+  <data key="d3">0.15531572072178515</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK39">
+  <data key="d3">1.0822953769333947</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK40">
+  <data key="d3">0.5663896765677311</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK41">
+  <data key="d3">0.043247990120268455</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK42">
+  <data key="d3">0.020928925154897773</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK43">
+  <data key="d3">1.02301120358102</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK44">
+  <data key="d3">1.1811214348183336</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK45">
+  <data key="d3">0.5201467065389992</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK46">
+  <data key="d3">0.5743273605762464</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK47">
+  <data key="d3">0.03017773084552908</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK48">
+  <data key="d3">0.6016586491675285</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK49">
+  <data key="d3">0.011881649571576273</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK29" target="STK50">
+  <data key="d3">0.11653042028588884</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK31">
+  <data key="d3">0.09804282842627761</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK32">
+  <data key="d3">1.011423411686221</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK33">
+  <data key="d3">6.582410646094759</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK34">
+  <data key="d3">0.6884939841257484</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK35">
+  <data key="d3">1.0732310646252647</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK36">
+  <data key="d3">1.2026491945331828</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK37">
+  <data key="d3">1.009178378068372</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK38">
+  <data key="d3">0.5179064602911206</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK39">
+  <data key="d3">6.518795432025049</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK40">
+  <data key="d3">1.0986859647015075</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK41">
+  <data key="d3">1.0160219379714293</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK42">
+  <data key="d3">2.0864273881513333</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK43">
+  <data key="d3">1.0753076450784842</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK44">
+  <data key="d3">1.7672959179164425</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK45">
+  <data key="d3">0.64235927128994</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK46">
+  <data key="d3">1.1228983997057493</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK47">
+  <data key="d3">0.07423185514844537</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK48">
+  <data key="d3">1.1299867617322714</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK49">
+  <data key="d3">0.7351467417349833</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK30" target="STK50">
+  <data key="d3">0.06253212131643553</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK32">
+  <data key="d3">0.5485974931645489</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK33">
+  <data key="d3">0.03872516920779051</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK34">
+  <data key="d3">6.527443150605196</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK35">
+  <data key="d3">1.0170597934646057</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK36">
+  <data key="d3">1.022261730332204</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK37">
+  <data key="d3">1.0186276812767994</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK38">
+  <data key="d3">0.12712757508678013</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK39">
+  <data key="d3">0.05315005302446339</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK40">
+  <data key="d3">1.0009857963628086</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK41">
+  <data key="d3">0.03137628559195743</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK42">
+  <data key="d3">0.10010031113709615</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK43">
+  <data key="d3">1.0141080061844014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK44">
+  <data key="d3">1.1167528910335396</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK45">
+  <data key="d3">0.02642565017754237</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK46">
+  <data key="d3">1.0335045300924006</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK47">
+  <data key="d3">0.03975668506550203</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK48">
+  <data key="d3">1.5668679997534727</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK49">
+  <data key="d3">0.5222389999432925</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK31" target="STK50">
+  <data key="d3">0.6143012278676072</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK33">
+  <data key="d3">0.07516954498099498</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK34">
+  <data key="d3">0.013524702387103701</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK35">
+  <data key="d3">1.0241684877837784</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK36">
+  <data key="d3">2.6259177819658737</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK37">
+  <data key="d3">4.292802955418228</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK38">
+  <data key="d3">5.640425105645264</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK39">
+  <data key="d3">6.202379015163378</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK40">
+  <data key="d3">5.094858986594377</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK41">
+  <data key="d3">0.674516210650393</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK42">
+  <data key="d3">1.1108644265703402</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK43">
+  <data key="d3">0.14102522035141588</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK44">
+  <data key="d3">6.511415733402669</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK45">
+  <data key="d3">0.6019444403226857</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK46">
+  <data key="d3">0.6632086175580132</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK47">
+  <data key="d3">1.18387033650624</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK48">
+  <data key="d3">1.093682680270216</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK49">
+  <data key="d3">0.6004239608610571</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK32" target="STK50">
+  <data key="d3">0.10384749814365411</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK34">
+  <data key="d3">5.6805845386759115</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK35">
+  <data key="d3">1.2424856005269063</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK36">
+  <data key="d3">0.5461853886541997</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK37">
+  <data key="d3">1.0861674396406953</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK38">
+  <data key="d3">0.6165079677422256</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK39">
+  <data key="d3">5.534650197597999</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK40">
+  <data key="d3">0.05653453753096238</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK41">
+  <data key="d3">0.6215485003809653</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK42">
+  <data key="d3">0.08906558358916784</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK43">
+  <data key="d3">0.5558544488168302</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK44">
+  <data key="d3">0.5768783063572963</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK45">
+  <data key="d3">0.014350582022909994</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK46">
+  <data key="d3">0.5787049120298204</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK47">
+  <data key="d3">0.04579932394194856</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK48">
+  <data key="d3">1.0833267501217196</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK49">
+  <data key="d3">1.1422765844759846</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK33" target="STK50">
+  <data key="d3">0.5502093992287828</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK35">
+  <data key="d3">0.5478267433829737</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK36">
+  <data key="d3">1.0467366494575614</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK37">
+  <data key="d3">1.5000164204621427</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK38">
+  <data key="d3">7.000667649245067</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK39">
+  <data key="d3">1.078175157470211</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK40">
+  <data key="d3">7.611165278161355</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK41">
+  <data key="d3">1.0302634216980573</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK42">
+  <data key="d3">0.021658791427356706</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK43">
+  <data key="d3">0.024360547586769237</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK44">
+  <data key="d3">1.032376794878595</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK45">
+  <data key="d3">1.2175819316067469</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK46">
+  <data key="d3">1.215426183448752</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK47">
+  <data key="d3">0.0025083604512832103</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK48">
+  <data key="d3">1.0331198136462645</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK49">
+  <data key="d3">0.7077609703486988</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK34" target="STK50">
+  <data key="d3">1.0785565847460334</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK36">
+  <data key="d3">0.5565019533128499</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK37">
+  <data key="d3">0.003926062884303228</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK38">
+  <data key="d3">0.05152477694687989</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK39">
+  <data key="d3">0.12455168858512349</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK40">
+  <data key="d3">1.0155557109303945</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK41">
+  <data key="d3">0.0867719002996408</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK42">
+  <data key="d3">1.1319418692491428</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK43">
+  <data key="d3">5.5479871802909395</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK44">
+  <data key="d3">0.6536302928182484</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK45">
+  <data key="d3">0.0213940758339084</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK46">
+  <data key="d3">1.1432239314426886</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK47">
+  <data key="d3">1.173034206227411</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK48">
+  <data key="d3">0.5456160976636091</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK49">
+  <data key="d3">0.668948899536559</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK35" target="STK50">
+  <data key="d3">1.0193701808177102</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK37">
+  <data key="d3">5.049159398574122</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK38">
+  <data key="d3">4.036159349825614</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK39">
+  <data key="d3">0.0860556000411224</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK40">
+  <data key="d3">0.5118576812013014</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK41">
+  <data key="d3">0.0774607407585677</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK42">
+  <data key="d3">1.0380727866673787</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK43">
+  <data key="d3">0.6921985703252278</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK44">
+  <data key="d3">0.5794095372001175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK45">
+  <data key="d3">0.08293073491793035</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK46">
+  <data key="d3">1.0845900079249855</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK47">
+  <data key="d3">0.5958657317303393</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK48">
+  <data key="d3">1.054373762233134</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK49">
+  <data key="d3">0.5285258434675043</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK36" target="STK50">
+  <data key="d3">0.10436261462055003</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK38">
+  <data key="d3">6.613441823253318</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK39">
+  <data key="d3">1.0365258344733626</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK40">
+  <data key="d3">1.1593833612173423</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK41">
+  <data key="d3">0.09546302421986387</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK42">
+  <data key="d3">0.12222165275774168</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK43">
+  <data key="d3">0.11046106173973884</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK44">
+  <data key="d3">3.506123924259196</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK45">
+  <data key="d3">1.050969235065941</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK46">
+  <data key="d3">0.0679233236751453</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK47">
+  <data key="d3">0.08590429162250574</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK48">
+  <data key="d3">0.7697757927574138</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK49">
+  <data key="d3">0.1360909925389889</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK37" target="STK50">
+  <data key="d3">1.1410856077306242</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK39">
+  <data key="d3">0.51240880513629</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK40">
+  <data key="d3">1.2030316641085927</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK41">
+  <data key="d3">1.0831870873048326</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK42">
+  <data key="d3">0.016418449454571972</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK43">
+  <data key="d3">1.2476512384194365</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK44">
+  <data key="d3">1.0909370347627934</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK45">
+  <data key="d3">2.5434424592882396</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK46">
+  <data key="d3">0.21033243183538952</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK47">
+  <data key="d3">0.579449796791851</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK48">
+  <data key="d3">1.1005884056083735</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK49">
+  <data key="d3">0.04315656576346116</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK38" target="STK50">
+  <data key="d3">0.5589570703992888</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK40">
+  <data key="d3">1.0692246535300527</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK41">
+  <data key="d3">1.0074932601257551</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK42">
+  <data key="d3">3.539235645182123</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK43">
+  <data key="d3">1.089876030968435</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK44">
+  <data key="d3">0.6858422804301516</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK45">
+  <data key="d3">4.625942141764036</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK46">
+  <data key="d3">0.5158449129793363</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK47">
+  <data key="d3">1.083250629724836</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK48">
+  <data key="d3">5.566549845534368</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK49">
+  <data key="d3">0.008097105147590612</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK39" target="STK50">
+  <data key="d3">0.5493330200622909</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK41">
+  <data key="d3">0.5002894694050958</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK42">
+  <data key="d3">1.0369491229383252</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK43">
+  <data key="d3">1.032693405412153</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK44">
+  <data key="d3">0.6410062603355055</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK45">
+  <data key="d3">1.0063062154480817</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK46">
+  <data key="d3">2.645153832550826</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK47">
+  <data key="d3">0.08328770599150573</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK48">
+  <data key="d3">0.09990172746106356</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK49">
+  <data key="d3">0.01633801782532845</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK40" target="STK50">
+  <data key="d3">0.10409581041507307</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK42">
+  <data key="d3">0.1149267376819202</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK43">
+  <data key="d3">0.029676141156291663</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK44">
+  <data key="d3">1.0164579981662802</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK45">
+  <data key="d3">1.01828098038103</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK46">
+  <data key="d3">0.08915574325866106</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK47">
+  <data key="d3">0.5872997614789285</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK48">
+  <data key="d3">4.085156454810003</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK49">
+  <data key="d3">7.56127779702951</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK41" target="STK50">
+  <data key="d3">0.0073167582477591175</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK43">
+  <data key="d3">0.5249483234300287</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK44">
+  <data key="d3">1.0436903866003304</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK45">
+  <data key="d3">2.517360910044101</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK46">
+  <data key="d3">0.01687352028552453</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK47">
+  <data key="d3">4.035768350674059</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK48">
+  <data key="d3">1.0247296312861538</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK49">
+  <data key="d3">0.06330472286252625</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK42" target="STK50">
+  <data key="d3">0.1250315330295544</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK44">
+  <data key="d3">6.026555106429421</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK45">
+  <data key="d3">2.0527528388536243</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK46">
+  <data key="d3">0.5628267457236511</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK47">
+  <data key="d3">1.1567504268995346</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK48">
+  <data key="d3">5.527842510912959</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK49">
+  <data key="d3">1.1693349444770755</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK43" target="STK50">
+  <data key="d3">1.0905345876263857</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK45">
+  <data key="d3">2.6779320132396403</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK46">
+  <data key="d3">0.6139921112779823</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK47">
+  <data key="d3">0.03594276075868334</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK48">
+  <data key="d3">0.0931884294160941</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK49">
+  <data key="d3">0.030341350807521983</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK44" target="STK50">
+  <data key="d3">0.13830830458744733</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK45" target="STK46">
+  <data key="d3">2.51457584446972</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK45" target="STK47">
+  <data key="d3">3.656570292762378</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK45" target="STK48">
+  <data key="d3">5.52060450754361</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK45" target="STK49">
+  <data key="d3">0.542326036445543</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK45" target="STK50">
+  <data key="d3">0.06599830936280286</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK46" target="STK47">
+  <data key="d3">1.6240078401837705</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK46" target="STK48">
+  <data key="d3">6.111239102244853</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK46" target="STK49">
+  <data key="d3">4.052540938139732</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK46" target="STK50">
+  <data key="d3">3.597467282856271</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK47" target="STK48">
+  <data key="d3">0.04325213274488911</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK47" target="STK49">
+  <data key="d3">1.024726639428166</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK47" target="STK50">
+  <data key="d3">5.003942704098627</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK48" target="STK49">
+  <data key="d3">0.0074905092332176754</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK48" target="STK50">
+  <data key="d3">0.5579354698059421</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+<edge source="STK49" target="STK50">
+  <data key="d3">0.043072063404135746</data>
+  <data key="d4">2024</data>
+  <data key="d5">Year 2024</data>
+</edge>
+</graph></graphml>
